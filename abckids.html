@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ABC Kids Club — Uşaq Bağçası</title>
+<meta name="description" content="ABC Kids Club — məktəbəqədər təhsil, təhlükəsiz və sevgi dolu mühit. Dövlət ödənişi 350 AZN, valideyn ödənişi 150 AZN." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://adonisdigital.pro/abckids.html" />
+<meta name="theme-color" content="#1A1F3A" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ABC Kids Club — Uşaq Bağçası" />
+<meta property="og:description" content="Təhlükəsiz mühit, keyfiyyətli təhsil, 24/7 kamera izləmə. Qeydiyyat başladı." />
+<meta property="og:locale" content="az_AZ" />
+<meta property="og:url" content="https://adonisdigital.pro/abckids.html" />
+<meta property="og:image" content="https://adonisdigital.pro/assets/img/abc.jpeg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FFFFFF'/%3E%3Ctext x='50' y='62' font-family='Arial Black' font-size='34' font-weight='900' fill='%23E63946' text-anchor='middle'%3EA%3C/text%3E%3Ctext x='50' y='88' font-family='Arial Black' font-size='30' font-weight='900' fill='%2300B4D8' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Preschool","name":"ABC Kids Club","url":"https://adonisdigital.pro/abckids.html","telephone":"+994514300315","email":"info@abckids.az","address":{"@type":"PostalAddress","streetAddress":"ABC KİDSCLUB 105 Mir Cəlal","addressLocality":"Bakı","addressCountry":"AZ"},"openingHours":"Mo-Fr 08:00-19:00"}
+</script>
+<style>
+/* ---------- RESET ---------- */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+img,svg{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit;background:none;border:0;outline:0}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:8px}
+
+/* ---------- TOKENS ---------- */
+:root{
+  --red:#E63946;--orange:#F77F00;--sky:#00B4D8;--blue:#2E86DE;--yellow:#FFD93D;--purple:#7B2CBF;--green:#06D6A0;
+  --navy:#1A1F3A;--navy-2:#252B4D;
+  --ink:#1A1F3A;--text:#3A3F5C;--muted:#6B7091;
+  --bg:#FAFAF7;--surface:#fff;--tint:#F3F4F9;
+  --line:rgba(26,31,58,.1);
+  --font-display:Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --font:'Manrope',system-ui,-apple-system,"Segoe UI",sans-serif;
+  --container:1200px;--gutter:clamp(18px,4vw,36px);
+  --r-sm:12px;--r-md:20px;--r-lg:28px;--pill:999px;
+  --sh-sm:0 1px 2px rgba(26,31,58,.06),0 4px 12px rgba(26,31,58,.05);
+  --sh-md:0 2px 4px rgba(26,31,58,.04),0 18px 40px -16px rgba(26,31,58,.18);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+
+/* ---------- BASE ---------- */
+body{font-family:var(--font);font-size:16px;line-height:1.65;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(64px,9vw,112px);content-visibility:auto;contain-intrinsic-size:auto 700px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:var(--pill);z-index:200;font-weight:700}
+.skip:focus{left:12px}
+
+h1,h2,h3{font-family:var(--font);color:var(--ink);font-weight:800;letter-spacing:-.025em;line-height:1.12}
+.h2{font-size:clamp(1.75rem,3.6vw,2.7rem);max-width:20ch}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.lead{color:var(--muted);max-width:56ch;font-size:1.05rem}
+.sec-head{display:grid;gap:18px;margin-bottom:48px}
+.sec-head--center{text-align:center;justify-items:center}
+.sec-head--center .h2{max-width:22ch}
+
+/* ---------- LOGO (dəyişməyib) ---------- */
+.logo{display:flex;align-items:center;gap:10px;min-width:0}
+.logo__icon{width:46px;height:46px;flex-shrink:0;border-radius:50%;background:#fff;display:grid;place-items:center;padding:4px;box-shadow:0 2px 8px rgba(26,31,58,.08);overflow:hidden}
+.logo__icon svg{width:100%;height:100%;display:block}
+.logo__text{display:flex;flex-direction:column;line-height:1;min-width:0}
+.logo__text strong{font-family:var(--font-display);font-weight:900;font-size:1.1rem;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo__text strong span:nth-child(1){color:var(--red)}
+.logo__text strong span:nth-child(2){color:var(--orange)}
+.logo__text strong span:nth-child(3){color:var(--sky)}
+.logo__text strong .kids{color:var(--blue);margin-left:4px}
+.logo__text small{font-size:.58rem;font-weight:900;letter-spacing:.06em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+
+/* ---------- TOPBAR ---------- */
+.topbar{background:var(--navy);color:rgba(255,255,255,.85);font-size:.8rem;font-weight:600}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:9px}
+.topbar b{color:var(--yellow);font-weight:800}
+.topbar a{color:#fff;font-weight:700}
+.topbar__r{display:none}
+
+/* ---------- NAV ---------- */
+.nav{position:sticky;top:0;z-index:90;background:rgba(250,250,247,.85);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.is-scrolled{border-color:var(--line);box-shadow:0 6px 24px -14px rgba(26,31,58,.2)}
+.nav__inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.nav__links{display:none;gap:4px}
+.nav__links a{padding:9px 14px;border-radius:var(--pill);font-size:.9rem;font-weight:700;color:var(--ink);transition:background .25s,color .25s}
+.nav__links a:hover{background:var(--tint);color:var(--red)}
+.nav__right{display:flex;align-items:center;gap:10px}
+.nav__phone{display:none;font-weight:800;color:var(--ink);font-size:.92rem}
+.burger{width:44px;height:44px;border-radius:50%;background:var(--navy);display:grid;place-content:center;gap:4.5px;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:#fff;border-radius:2px;transition:transform .3s var(--ease),opacity .2s}
+.burger.is-open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.is-open span:nth-child(2){opacity:0}
+.burger.is-open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mobile{position:fixed;inset:0;z-index:80;background:var(--navy);padding:130px var(--gutter) 32px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .35s var(--ease),transform .35s var(--ease),visibility .35s;overflow-y:auto}
+.mobile.is-open{opacity:1;visibility:visible;transform:none}
+.mobile__list a{display:block;color:#fff;font-size:1.6rem;font-weight:800;letter-spacing:-.02em;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.mobile__foot{display:grid;gap:8px;margin-top:32px}
+.mobile__foot a{color:#fff;font-weight:700}
+.mobile__foot p{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+
+/* ---------- BUTTONS ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;min-height:50px;border-radius:var(--pill);font-weight:800;font-size:.95rem;cursor:pointer;white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background .25s,color .25s,border-color .25s}
+.btn svg{width:16px;height:16px;transition:transform .25s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+.btn--primary{background:var(--red);color:#fff;box-shadow:0 10px 24px -10px rgba(230,57,70,.6)}
+.btn--primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px rgba(230,57,70,.65)}
+.btn--dark{background:var(--navy);color:#fff}
+.btn--dark:hover{background:var(--navy-2);transform:translateY(-2px)}
+.btn--outline{border:1.5px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn--outline:hover{border-color:var(--ink)}
+.btn--light{background:#fff;color:var(--ink)}
+.btn--light:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
+.btn--lg{padding:17px 32px;min-height:56px}
+.btn--sm{padding:10px 20px;min-height:42px;font-size:.88rem}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,100px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 90% 0%,rgba(123,44,191,.09),transparent 70%),radial-gradient(50% 50% at 0% 30%,rgba(0,180,216,.09),transparent 70%);pointer-events:none}
+.hero__grid{position:relative;display:grid;gap:48px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border:1px solid var(--line);background:var(--surface);border-radius:var(--pill);font-size:.8rem;font-weight:700;color:var(--ink);box-shadow:var(--sh-sm);margin-bottom:24px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(6,214,160,.55)}50%{box-shadow:0 0 0 7px rgba(6,214,160,0)}}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.2rem);letter-spacing:-.035em;line-height:1.05;margin-bottom:22px;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero h1 em.b{color:var(--sky)}
+.hero__lead{font-size:1.08rem;color:var(--muted);max-width:48ch;margin-bottom:30px}
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.price-card{display:inline-grid;grid-template-columns:1fr 1px 1fr;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);box-shadow:var(--sh-sm);max-width:420px;width:100%}
+.price-card>div{padding:18px 22px}
+.price-card hr{width:1px;height:50%;border:0;background:var(--line)}
+.price-card small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.price-card strong{font-size:2rem;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1}
+.price-card strong span{font-size:.75rem;font-weight:800;color:var(--muted);margin-left:4px;letter-spacing:.02em}
+.price-card .st strong{color:var(--sky)}
+.price-card .pr strong{color:var(--red)}
+
+.hero__visual{position:relative}
+.ph{position:relative;display:grid;place-items:center;text-align:center;overflow:hidden;color:var(--navy);font-weight:800;line-height:1.4;border-radius:var(--r-lg)}
+.ph--hero{display:block;border-radius:var(--r-lg);background:radial-gradient(circle at 20% 15%,rgba(255,217,61,.55),transparent 45%),radial-gradient(circle at 85% 20%,rgba(230,57,70,.28),transparent 45%),radial-gradient(circle at 15% 90%,rgba(6,214,160,.32),transparent 45%),linear-gradient(150deg,#D6F2FA,#EAD9F9);box-shadow:var(--sh-md)}
+.ph--hero img{display:block;width:100%;height:auto}
+.ph--hero span{background:rgba(255,255,255,.75);backdrop-filter:blur(8px);padding:14px 22px;border-radius:var(--pill);font-size:.95rem}
+.float{margin-top:14px;display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:14px 20px;box-shadow:var(--sh-md)}
+.float b{font-size:1.5rem;font-weight:800;color:var(--green);letter-spacing:-.03em;line-height:1}
+.float span{display:grid;line-height:1.3}
+.float strong{font-size:.92rem;color:var(--ink);font-weight:800}
+.float small{font-size:.74rem;color:var(--muted);font-weight:600}
+
+/* ---------- TRUST ---------- */
+.trust{border-block:1px solid var(--line);background:var(--surface)}
+.trust__grid{display:grid;grid-template-columns:repeat(2,1fr)}
+.trust__item{padding:26px 18px;text-align:center;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust__item:nth-child(2n){border-right:0}
+.trust__item:nth-last-child(-n+2){border-bottom:0}
+.trust__item b{display:block;font-size:clamp(1.6rem,3vw,2.1rem);font-weight:800;color:var(--ink);letter-spacing:-.03em;line-height:1.1}
+.trust__item:nth-child(1) b{color:var(--red)}
+.trust__item:nth-child(2) b{color:var(--orange)}
+.trust__item:nth-child(3) b{color:var(--sky)}
+.trust__item:nth-child(4) b{color:var(--purple)}
+.trust__item span{font-size:.8rem;font-weight:700;color:var(--muted)}
+
+/* ---------- ABOUT ---------- */
+.about__grid{display:grid;gap:48px;align-items:center}
+.about p{color:var(--muted);margin-bottom:14px;max-width:54ch}
+.ticks{display:grid;gap:12px;margin-top:26px}
+.ticks li{display:flex;gap:12px;align-items:center;font-weight:700;color:var(--ink)}
+.ticks li::before{content:"";width:22px;height:22px;flex-shrink:0;border-radius:50%;background:var(--green) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/60% no-repeat}
+.ph--about{display:block;background:radial-gradient(circle at 30% 20%,rgba(255,217,61,.4),transparent 50%),radial-gradient(circle at 80% 80%,rgba(123,44,191,.18),transparent 50%),linear-gradient(150deg,#D6F7EA,#D6F2FA);box-shadow:var(--sh-md)}
+.ph--about img{width:100%;height:auto}
+
+/* ---------- FEATURES ---------- */
+.features{background:var(--tint)}
+.cards{display:grid;gap:16px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:26px;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sh-md);border-color:transparent}
+.ico{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:20px}
+.ico svg{width:24px;height:24px}
+.c1{background:var(--red)}.c2{background:var(--orange)}.c3{background:var(--green)}.c4{background:var(--sky)}.c5{background:var(--purple)}
+.card h3{font-size:1.12rem;margin-bottom:8px;letter-spacing:-.02em}
+.card p{font-size:.92rem;color:var(--muted)}
+.card .n{position:absolute;top:22px;right:24px;font-size:.78rem;font-weight:800;color:rgba(26,31,58,.25)}
+
+/* ---------- PROGRAM ---------- */
+.program .card{display:flex;flex-direction:column}
+.program .card h3{font-size:1.2rem}
+.freq{margin-top:auto;padding-top:20px;display:flex;justify-content:space-between;align-items:center;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.freq b{padding:5px 12px;border-radius:var(--pill);color:#fff;font-size:.72rem;letter-spacing:.04em}
+.freq .c1{background:var(--red)}.freq .c2{background:var(--orange)}.freq .c3{background:var(--green)}.freq .c4{background:var(--sky)}.freq .c5{background:var(--purple)}
+.card--all{background:var(--navy);border-color:var(--navy);color:#fff}
+.card--all h3{color:#fff}.card--all p{color:rgba(255,255,255,.7)}
+.card--all .ico{background:var(--yellow);color:var(--ink)}
+.card--all .freq{color:rgba(255,255,255,.6)}
+.card--all .freq b{background:var(--yellow);color:var(--ink)}
+
+/* ---------- SECURITY ---------- */
+.security{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.security::before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(0,180,216,.22),transparent 70%);top:-30%;right:-15%;pointer-events:none}
+.security__grid{position:relative;display:grid;gap:48px;align-items:center}
+.security h2{color:#fff}
+.security .eyebrow{color:var(--yellow)}
+.security .lead{color:rgba(255,255,255,.75);margin:20px 0 28px}
+.security .ticks li{color:#fff;padding:14px 18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-sm)}
+.security .ticks{margin:0 0 32px}
+.cam{position:relative;aspect-ratio:1;max-width:380px;width:100%;margin-inline:auto;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.04);display:grid;place-items:center}
+.cam::before{content:"";position:absolute;inset:20px;border-radius:50%;border:1.5px dashed rgba(255,217,61,.35);animation:spin 50s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cam__core{width:42%;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--yellow),var(--orange));display:grid;place-items:center;color:var(--ink);box-shadow:0 0 0 16px rgba(255,217,61,.14),0 0 60px rgba(255,217,61,.4)}
+.cam__core svg{width:50%;height:50%}
+.cam__rec{position:absolute;top:22px;left:22px;display:flex;align-items:center;gap:8px;font-size:.7rem;font-weight:800;letter-spacing:.1em;color:var(--yellow);background:rgba(255,217,61,.14);padding:6px 12px;border-radius:var(--pill)}
+.cam__rec::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.cam__t{position:absolute;bottom:26px;right:26px;font-size:1.2rem;font-weight:800;color:var(--yellow);letter-spacing:-.03em}
+
+/* ---------- FINANCING ---------- */
+.fin-grid{display:grid;gap:16px;max-width:860px;margin:0 auto 40px}
+.fin{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:34px 30px;position:relative;overflow:hidden;border-top:4px solid;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.fin:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.fin--st{border-top-color:var(--sky)}.fin--pr{border-top-color:var(--red)}
+.fin small{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:var(--pill);color:#fff;margin-bottom:22px}
+.fin--st small{background:var(--sky)}.fin--pr small{background:var(--red)}
+.fin strong{display:flex;align-items:baseline;gap:8px;font-size:clamp(3.4rem,9vw,5.2rem);font-weight:800;letter-spacing:-.045em;line-height:.95;margin-bottom:16px}
+.fin--st strong{color:var(--sky)}.fin--pr strong{color:var(--red)}
+.fin strong span{font-size:.95rem;letter-spacing:.04em;color:var(--muted)}
+.fin p{font-size:.95rem;color:var(--muted);max-width:34ch}
+.fin-cta{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.urgent{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--red);padding:9px 18px;border:1px solid rgba(230,57,70,.3);background:rgba(230,57,70,.06);border-radius:var(--pill)}
+.urgent::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.6s infinite}
+
+/* ---------- GALLERY ---------- */
+.gallery{background:var(--tint)}
+.g-grid{display:grid;gap:14px}
+.g{position:relative;aspect-ratio:4/3;border-radius:var(--r-md);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.g:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.g:nth-child(1){background:linear-gradient(150deg,#D6F2FA,#EAD9F9)}
+.g:nth-child(2){background:linear-gradient(150deg,#FFE0E2,#FFF7D1)}
+.g:nth-child(3){background:linear-gradient(150deg,#D6F7EA,#D6F2FA)}
+.g:nth-child(4){background:linear-gradient(150deg,#FFF7D1,#FFE8CC)}
+.g__ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:800;color:var(--ink);line-height:1.5;padding:20px}
+.g figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);padding:7px 14px;border-radius:var(--pill);font-size:.78rem;font-weight:800;color:var(--ink)}
+.g-cta{text-align:center;margin-top:36px}
+
+/* ---------- FORM ---------- */
+.reg{background:var(--navy);position:relative;overflow:hidden}
+.reg::before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(230,57,70,.25),transparent 70%);bottom:-25%;left:-10%;pointer-events:none}
+.reg__grid{position:relative;display:grid;gap:44px}
+.reg .eyebrow{color:var(--yellow)}
+.reg h2{color:#fff}
+.reg__p{color:rgba(255,255,255,.75);margin:20px 0 28px;max-width:44ch}
+.lines{display:grid;gap:10px}
+.lines a{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-sm);color:#fff;transition:background .25s,transform .25s var(--ease)}
+.lines a:hover{background:rgba(255,255,255,.12);transform:translateX(4px)}
+.lines span{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.55);flex-shrink:0}
+.lines strong{font-weight:800;text-align:right;font-size:.98rem}
+.form{background:var(--surface);color:var(--text);padding:28px 24px;border-radius:var(--r-lg);box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.form__head{padding-bottom:18px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.form__head h3{font-size:1.35rem;margin-bottom:4px}
+.form__head p{font-size:.88rem;color:var(--muted)}
+.field{margin-bottom:16px}
+.row{display:grid;gap:16px}
+.field label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;padding:13px 16px;background:var(--tint);border:1.5px solid transparent;border-radius:var(--r-sm);font-weight:600;color:var(--ink);transition:border-color .25s,background .25s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--navy);background:#fff}
+.field textarea{resize:vertical;min-height:70px}
+.field .is-invalid{border-color:var(--red);background:#FFF0F1}
+.error{display:block;font-size:.74rem;font-weight:700;color:var(--red);margin-top:6px;min-height:14px}
+.form__btn{width:100%;margin-top:6px}
+.form__btn:disabled{opacity:.65;cursor:wait}
+.spin{width:18px;height:18px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite;display:none}
+.is-loading .spin{display:block}.is-loading svg{display:none}
+.form__alt{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);text-align:center;font-size:.85rem;color:var(--muted)}
+.form__alt a{color:var(--red);font-weight:800}
+.form__status{margin-top:12px;font-size:.88rem;font-weight:700;text-align:center;min-height:20px}
+.form__status.is-success{color:#0a9d77}.form__status.is-error{color:var(--red)}
+
+/* ---------- CONTACT ---------- */
+.contact__grid{display:grid;gap:40px;align-items:stretch}
+.clist{display:grid;gap:10px;margin-top:28px}
+.clist li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:16px 20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-sm);transition:border-color .25s}
+.clist li:hover{border-color:var(--ink)}
+.clist span{font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);flex-shrink:0}
+.clist strong,.clist a{font-weight:800;color:var(--ink);text-align:right}
+.clist a:hover{color:var(--red)}
+.map{height:400px;border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--sh-md);background:var(--tint)}
+.map iframe{display:block;width:100%;height:100%;border:0}
+
+/* ---------- FINAL ---------- */
+.final{padding-block:clamp(72px,10vw,120px);text-align:center;background:linear-gradient(135deg,var(--red),var(--orange));color:#fff;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.25),transparent 70%);top:-30%;right:-8%;pointer-events:none}
+.final .container{position:relative}
+.final h2{color:#fff;font-size:clamp(1.9rem,4.6vw,3.4rem);max-width:18ch;margin:0 auto 18px}
+.final p{color:rgba(255,255,255,.92);max-width:48ch;margin:0 auto 32px;font-size:1.05rem}
+.final__a{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.final .btn--outline{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.final .btn--outline:hover{background:#fff;color:var(--ink);border-color:#fff}
+
+/* ---------- FOOTER ---------- */
+.footer{background:var(--navy);color:#fff;padding:60px 0 26px}
+.footer__grid{display:grid;gap:34px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+.footer__brand{display:grid;gap:16px;max-width:34ch}
+.footer__brand p{font-size:.88rem;color:rgba(255,255,255,.6)}
+.footer h4{font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow);margin-bottom:16px}
+.footer li{font-size:.9rem;color:rgba(255,255,255,.75);margin-bottom:9px}
+.footer li a:hover{color:var(--yellow)}
+.footer__bottom{padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.78rem;color:rgba(255,255,255,.45)}
+
+/* ---------- FLOATING ---------- */
+.floating{position:fixed;right:16px;bottom:16px;display:grid;gap:10px;z-index:70}
+.floating a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.35);transition:transform .25s var(--ease)}
+.floating a:hover{transform:scale(1.08)}
+.floating svg{width:24px;height:24px}
+.floating .wa{background:#25D366;color:#fff}
+.floating .call{background:#fff;color:var(--ink)}
+
+/* ---------- REVEAL ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.is-visible{opacity:1;transform:none}
+.d1{transition-delay:.08s!important}.d2{transition-delay:.16s!important}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (min-width:640px){
+  .topbar__r{display:block}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:1fr 1fr}
+  .fin-grid{grid-template-columns:1fr 1fr}
+  .g-grid{grid-template-columns:repeat(2,1fr)}
+  .footer__grid{grid-template-columns:2fr 1fr 1fr}
+  .form{padding:36px 34px}
+}
+@media (min-width:900px){
+  .nav__links{display:flex}
+  .nav__phone{display:inline}
+  .burger,.mobile{display:none}
+  .hero__grid{grid-template-columns:1fr 1.12fr;gap:60px}
+  .hero__visual{max-width:570px;margin-left:auto;width:100%}
+  .ph--hero{left:calc(8px + 2cm);transform:scale(1.1)}
+  .float{position:absolute;left:-28px;bottom:28px;margin-top:0;z-index:2}
+  .trust__grid{grid-template-columns:repeat(4,1fr)}
+  .trust__item,.trust__item:nth-child(2n),.trust__item:nth-last-child(-n+2){border-right:1px solid var(--line);border-bottom:0}
+  .trust__item:last-child{border-right:0}
+  .about__grid{grid-template-columns:1fr 1fr;gap:72px}
+  .cards{grid-template-columns:repeat(3,1fr);gap:20px}
+  .security__grid{grid-template-columns:1.1fr .9fr;gap:72px}
+  .g-grid{grid-template-columns:repeat(4,1fr)}
+  .reg__grid{grid-template-columns:1fr 1.05fr;gap:72px;align-items:start}
+  .contact__grid{grid-template-columns:1fr 1fr;gap:56px}
+  .floating{right:24px;bottom:24px}
+}
+@media (max-width:639px){
+  .map{height:clamp(360px,90vw,440px)}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<a class="skip" href="#main">Məzmuna keç</a>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <span><b>Qeydiyyat başladı</b> · Yerlər məhduddur</span>
+    <span class="topbar__r">Zəng edin: <a href="tel:+994514300315">+994 51 430 03 15</a></span>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="logo" aria-label="ABC Kids Club">
+      <span class="logo__icon">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="35,18 38,26 46,26 40,31 42,39 35,34 28,39 30,31 24,26 32,26" fill="#FFC300"/>
+          <polygon points="65,18 68,26 76,26 70,31 72,39 65,34 58,39 60,31 54,26 62,26" fill="#FFC300"/>
+          <circle cx="22" cy="42" r="5" fill="#00B4D8"/>
+          <path d="M18 48 L26 48 L28 62 L24 62 L22 55 L20 62 L16 62 Z" fill="#00B4D8"/>
+          <circle cx="78" cy="42" r="5" fill="#7B2CBF"/>
+          <path d="M74 48 L82 48 L84 62 L80 62 L78 55 L76 62 L72 62 Z" fill="#7B2CBF"/>
+          <path d="M48 55 Q44 50 46 45 Q48 40 54 42 Q56 38 60 40 L62 44 Q60 48 56 50 L58 56 L52 58 Z" fill="#7B2CBF"/>
+          <text x="36" y="72" font-family="Arial Black, sans-serif" font-size="11" font-weight="900" fill="#E63946" text-anchor="middle">A</text>
+          <text x="50" y="72" font-family="Arial Black, sans-serif" font-size="11" font-weight="900" fill="#F77F00" text-anchor="middle">B</text>
+          <text x="64" y="72" font-family="Arial Black, sans-serif" font-size="11" font-weight="900" fill="#00B4D8" text-anchor="middle">C</text>
+        </svg>
+      </span>
+      <span class="logo__text">
+        <strong><span>A</span><span>B</span><span>C</span><span class="kids">kids</span></strong>
+        <small>UŞAQ BAĞÇASI</small>
+      </span>
+    </a>
+    <nav class="nav__links" aria-label="Əsas naviqasiya">
+      <a href="#about">Haqqımızda</a>
+      <a href="#features">Üstünlüklər</a>
+      <a href="#program">Proqram</a>
+      <a href="#security">Təhlükəsizlik</a>
+      <a href="#gallery">Qalereya</a>
+      <a href="#contact">Əlaqə</a>
+    </nav>
+    <div class="nav__right">
+      <a class="nav__phone" href="tel:+994514300315">+994 51 430 03 15</a>
+      <a href="#register" class="btn btn--primary btn--sm">Qeydiyyat</a>
+      <button class="burger" id="burger" aria-label="Menyu" aria-expanded="false" aria-controls="mobile"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile" id="mobile">
+  <nav class="mobile__list" aria-label="Mobil naviqasiya">
+    <a href="#about">Haqqımızda</a>
+    <a href="#features">Üstünlüklər</a>
+    <a href="#program">Proqram</a>
+    <a href="#security">Təhlükəsizlik</a>
+    <a href="#financing">Maliyyələşmə</a>
+    <a href="#gallery">Qalereya</a>
+    <a href="#register">Qeydiyyat</a>
+  </nav>
+  <div class="mobile__foot">
+    <p>Əlaqə</p>
+    <a href="tel:+994514300315">+994 51 430 03 15</a>
+    <a href="https://wa.me/994514300315" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</div>
+
+<main id="main">
+<span id="top"></span>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <span class="badge"><i></i>Qeydiyyat başladı · Yerlər məhduddur</span>
+      <h1>Övladınız üçün şən, <em>təhlükəsiz</em> və <em class="b">parlaq</em> sabah.</h1>
+      <p class="hero__lead">Məktəbəqədər təhsildə valideyn, dövlət və özəl əməkdaşlığına əsaslanan maliyyələşmə imkanı — keyfiyyətli təhsil, sevgi dolu mühit.</p>
+      <div class="hero__actions">
+        <a href="#register" class="btn btn--primary btn--lg">Müraciət et
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://wa.me/994514300315?text=Salam%2C%20ABC%20Kids%20Club%20haqq%C4%B1nda%20m%C3%BClumat%20almaq%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" class="btn btn--outline btn--lg">WhatsApp</a>
+      </div>
+      <div class="price-card" role="group" aria-label="Maliyyələşmə">
+        <div class="st"><small>Dövlət</small><strong>350<span>AZN</span></strong></div>
+        <hr aria-hidden="true" />
+        <div class="pr"><small>Valideyn</small><strong>150<span>AZN</span></strong></div>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <!-- ŞƏKİL: aşağıdakı div-i <img src="img/about-3.jpg" alt="..." width="800" height="816" fetchpriority="high"> ilə əvəz edin -->
+      <div class="ph ph--hero"><img src="assets/img/image.jpg" alt="..." width="650" height="434" fetchpriority="high"></div>
+      <div class="float">
+        <b>24/7</b>
+        <span><strong>Kamera izləmə</strong><small>Bütün otaqlar</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="container trust__grid">
+    <div class="trust__item"><b>24/7</b><span>Kamera izləmə</span></div>
+    <div class="trust__item"><b>5×</b><span>Gündəlik qidalanma</span></div>
+    <div class="trust__item"><b>2×</b><span>Həftədə inkişaf proqramı</span></div>
+    <div class="trust__item"><b>08–19</b><span>İş saatları</span></div>
+  </div>
+</div>
+
+<!-- FINANCING -->
+<section class="section" id="financing">
+  <div class="container">
+    <div class="sec-head sec-head--center reveal">
+      <div>
+        <span class="eyebrow">Maliyyələşmə</span>
+        <h2 class="h2">Övladınız üçün keyfiyyətli təhsil.</h2>
+      </div>
+      <p class="lead">Valideyn · Dövlət · Özəl əməkdaşlığına əsaslanan maliyyələşmə imkanı.</p>
+    </div>
+    <div class="fin-grid">
+      <div class="fin fin--st reveal">
+        <small>Dövlət ödənişi</small>
+        <strong>350<span>AZN</span></strong>
+        <p>Dövlət tərəfindən qarşılanan hissə — valideyn üçün yük azalır.</p>
+      </div>
+      <div class="fin fin--pr reveal d1">
+        <small>Valideyn ödənişi</small>
+        <strong>150<span>AZN</span></strong>
+        <p>Valideyn tərəfindən ödənilən hissə — şəffaf və sabit.</p>
+      </div>
+    </div>
+    <div class="fin-cta reveal">
+      <span class="urgent">Qeydiyyat başladı · Yerlər məhduddur</span>
+      <a href="#register" class="btn btn--primary btn--lg">İndi müraciət et
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="container">
+    <h2>Övladınız üçün parlaq bir başlanğıc.</h2>
+    <p>Yerlər məhduddur — indi qeydiyyatdan keçin və ABC Kids Club ailəsinə qoşulun.</p>
+    <div class="final__a">
+      <a href="#register" class="btn btn--light btn--lg">Qeydiyyat
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="tel:+994514300315" class="btn btn--outline btn--lg">Zəng et</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container about__grid">
+    <div class="reveal">
+      <span class="eyebrow">Haqqımızda</span>
+      <h2 class="h2">Uşağınızın ilk böyük addımları burada başlayır.</h2>
+      <p style="margin-top:20px">ABC Kids Club Uşaq Bağçası olaraq məktəbəqədər təhsil sahəsində keyfiyyətli təlim, təhlükəsiz mühit və sevgi dolu yanaşmanı bir araya gətiririk.</p>
+      <p>Müasir tədris proqramları, yaradıcı fəaliyyətlər, balanslı qidalanma və 24 saat kamera izləmə sistemi ilə valideynlərin rahatlığını təmin edirik.</p>
+      <ul class="ticks">
+        <li>Müasir tədris proqramları</li>
+        <li>Balanslı qidalanma</li>
+        <li>24 saat kamera izləmə</li>
+      </ul>
+    </div>
+    <div class="reveal d1">
+      <div class="ph ph--about"><img src="assets/img/image10.jpg" alt="..." width="500" height="500" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section features" id="features">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Üstünlüklər</span>
+        <h2 class="h2">Valideynlərin güvəndiyi beş əsas sütun.</h2>
+      </div>
+      <p class="lead">Hər detal uşağın təhlükəsizliyi, inkişafı və rahatlığı üçün düşünülüb.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <span class="n">01</span>
+        <div class="ico c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
+        <h3>Keyfiyyətli təhsil və təlim</h3>
+        <p>Müasir və effektiv tədris proqramları ilə uşağın hərtərəfli inkişafı.</p>
+      </article>
+      <article class="card reveal d1">
+        <span class="n">02</span>
+        <div class="ico c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22a10 10 0 0 0 10-10c0-1-1-2-2-2s-2 1-2 2a6 6 0 0 1-12 0c0-1-1-2-2-2s-2 1-2 2a10 10 0 0 0 10 10z"/></svg></div>
+        <h3>Yaradıcı və inkişafetdirici fəaliyyətlər</h3>
+        <p>Uşaqların yaradıcılıq və potensialının inkişafına imkan yaradan mühit.</p>
+      </article>
+      <article class="card reveal d2">
+        <span class="n">03</span>
+        <div class="ico c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Təhlükəsiz və rahat mühit</h3>
+        <p>Uşaqların hərtərəfli rahatlığı və təhlükəsizliyi bizim prioritetimizdir.</p>
+      </article>
+      <article class="card reveal">
+        <span class="n">04</span>
+        <div class="ico c4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <h3>Peşəkar və sevgi dolu heyət</h3>
+        <p>Təcrübəli və qayğıkeş komanda ilə hər uşağa fərdi yanaşma.</p>
+      </article>
+      <article class="card reveal d1">
+        <span class="n">05</span>
+        <div class="ico c5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg></div>
+        <h3>Beş dəfə sağlam qidalanma</h3>
+        <p>Gündəlik balanslı və keyfiyyətli menyu ilə uşaq sağlamlığına qayğı.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="section program" id="program">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <span class="eyebrow">Proqram</span>
+        <h2 class="h2">Həftədə iki dəfə — əlavə inkişaf.</h2>
+      </div>
+      <p class="lead">Bədən, düşüncə və yaradıcılıq bir yerdə — uşağınızın hərtərəfli inkişafı üçün.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <div class="ico c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg></div>
+        <h3>Şahmat</h3>
+        <p>Məntiqi düşüncə və strategiyanın erkən yaşdan formalaşdırılması.</p>
+        <div class="freq"><span>Həftədə</span><b class="c1">2 dəfə</b></div>
+      </article>
+      <article class="card reveal d1">
+        <div class="ico c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4V5Z"/><path d="M20 5h-7a3 3 0 0 0-3 3v11a2 2 0 0 1 2-2h8V5Z"/></svg></div>
+        <h3>İngilis dili</h3>
+        <p>Erkən yaşdan dil bacarıqlarının təbii şəkildə formalaşdırılması.</p>
+        <div class="freq"><span>Həftədə</span><b class="c2">2 dəfə</b></div>
+      </article>
+      <article class="card reveal d2">
+        <div class="ico c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M12 7v6"/><path d="m5 21 4-8h6l4 8"/><path d="M8 13h8"/></svg></div>
+        <h3>Gimnastika</h3>
+        <p>Fiziki hazırlıq, elastiklik və koordinasiyanın inkişafı.</p>
+        <div class="freq"><span>Həftədə</span><b class="c3">2 dəfə</b></div>
+      </article>
+      <article class="card reveal">
+        <div class="ico c4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+        <h3>Musiqi</h3>
+        <p>Musiqi duyğusunun, ritm hissinin və qulağın inkişafı.</p>
+        <div class="freq"><span>Həftədə</span><b class="c4">2 dəfə</b></div>
+      </article>
+      <article class="card reveal d1">
+        <div class="ico c5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5v6"/><path d="m7 21 2-7 3 3 3-3 2 7"/><path d="M5 12 7 9m12 3-2-3"/></svg></div>
+        <h3>Rəqs dərsləri</h3>
+        <p>Ritmik hərəkət, özünüifadə və komanda hissinin inkişafı.</p>
+        <div class="freq"><span>Həftədə</span><b class="c5">2 dəfə</b></div>
+      </article>
+      <article class="card card--all reveal d2">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></div>
+        <h3>Bütün proqram daxildir</h3>
+        <p>Bütün fəaliyyətlər vahid proqram çərçivəsində təqdim olunur.</p>
+        <div class="freq"><span>Daxildir</span><b>Hamısı</b></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section class="section security" id="security">
+  <div class="container security__grid">
+    <div class="reveal">
+      <span class="eyebrow">Təhlükəsizlik</span>
+      <h2 class="h2">Valideyn rahatlığı bizim üçün vacibdir.</h2>
+      <p class="lead">24 saat online bütün otaqların kamera izlənməsi ilə uşaqlarınızı hər an güvənli gözlə.</p>
+      <ul class="ticks">
+        <li>Bütün otaqlarda kamera</li>
+        <li>24 saat online izləmə</li>
+        <li>Valideyn üçün rahat giriş</li>
+      </ul>
+      <a href="#contact" class="btn btn--light">Ətraflı öyrən
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="cam reveal d1" aria-hidden="true">
+      <span class="cam__rec">REC · LIVE</span>
+      <div class="cam__core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 5-2v8l-5-2"/><circle cx="9" cy="12" r="3"/></svg></div>
+      <span class="cam__t">24/7</span>
+    </div>
+  </div>
+</section>
+
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="sec-head sec-head--center reveal">
+      <div>
+        <span class="eyebrow">Qalereya</span>
+        <h2 class="h2">Kiçik addımlar üçün böyük dünya.</h2>
+      </div>
+      <p class="lead">Təhsil, oyun və istirahət üçün nəzərdə tutulmuş ayrı-ayrı zonalar.</p>
+    </div>
+    <!-- Şəkil əlavə etmək üçün .g__ph div-ini <img src="..." alt="..." loading="lazy" style="width:100%;height:100%;object-fit:cover"> ilə əvəz edin -->
+    <div class="g-grid">
+      <figure class="g reveal"><div class="g__ph">Təhsil otağı</div><figcaption>Təhsil</figcaption></figure>
+      <figure class="g reveal d1"><div class="g__ph">Oyun sahəsi</div><figcaption>Oyun</figcaption></figure>
+      <figure class="g reveal d2"><div class="g__ph">İstirahət otağı</div><figcaption>İstirahət</figcaption></figure>
+      <figure class="g reveal d1"><div class="g__ph">Ümumi mühit</div><figcaption>Ümumi</figcaption></figure>
+    </div>
+    <div class="g-cta reveal">
+      <a href="#register" class="btn btn--dark">ABC Kids Club-a müraciət et
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="section reg" id="register">
+  <div class="container reg__grid">
+    <div class="reveal">
+      <span class="eyebrow">Qeydiyyat</span>
+      <h2 class="h2">Övladınız üçün yer ayırın.</h2>
+      <p class="reg__p">Formu doldurun — məlumatlar avtomatik hazırlanacaq və WhatsApp vasitəsilə bizə göndəriləcək. Yerlər məhdud olduğu üçün müraciətinizi indi göndərin.</p>
+      <div class="lines">
+        <a href="tel:+994514300315"><span>Zəng</span><strong>+994 51 430 03 15</strong></a>
+        <a href="https://wa.me/994514300315?text=Salam%2C%20ABC%20Kids%20Club%20haqq%C4%B1nda%20m%C3%BClumat%20almaq%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener"><span>WhatsApp</span><strong>Mesaj yaz</strong></a>
+        <a href="https://maps.google.com/?q=ABC+KIDSCLUB+105+Mir+Celal+Baku+Azerbaijan" target="_blank" rel="noopener"><span>Ünvan</span><strong>ABC KİDSCLUB 105 Mir Cəlal, Bakı, Azərbaycan</strong></a>
+      </div>
+    </div>
+
+    <form class="form reveal d1" id="registerForm" novalidate>
+      <div class="form__head">
+        <h3>Müraciət formu</h3>
+        <p>Məlumatlar WhatsApp mesajı kimi hazırlanacaq.</p>
+      </div>
+      <div class="field">
+        <label for="parentName">Valideynin adı</label>
+        <input type="text" id="parentName" name="parentName" required placeholder="Ad və soyad" autocomplete="name" />
+        <small class="error" data-error-for="parentName"></small>
+      </div>
+      <div class="field">
+        <label for="phone">Telefon nömrəsi</label>
+        <input type="tel" id="phone" name="phone" required placeholder="+994 XX XXX XX XX" autocomplete="tel" inputmode="tel" />
+        <small class="error" data-error-for="phone"></small>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="childName">Uşağın adı</label>
+          <input type="text" id="childName" name="childName" required placeholder="Ad" />
+          <small class="error" data-error-for="childName"></small>
+        </div>
+        <div class="field">
+          <label for="childAge">Uşağın yaşı</label>
+          <input type="number" id="childAge" name="childAge" min="1" max="7" required placeholder="Yaş" inputmode="numeric" />
+          <small class="error" data-error-for="childAge"></small>
+        </div>
+      </div>
+      <div class="field">
+        <label for="service">Maraqlanılan xidmət</label>
+        <select id="service" name="service" required>
+          <option value="">Seçin</option>
+          <option value="Qeydiyyat">Qeydiyyat</option>
+          <option value="Məlumat">Məlumat almaq</option>
+          <option value="Gəzinti">Bağçaya baxış</option>
+        </select>
+        <small class="error" data-error-for="service"></small>
+      </div>
+      <div class="field">
+        <label for="note">Əlavə qeyd</label>
+        <textarea id="note" name="note" rows="2" placeholder="İstəyə görə..."></textarea>
+      </div>
+      <button type="submit" class="btn btn--primary btn--lg form__btn" id="submitBtn">
+        <span class="spin" aria-hidden="true"></span>
+        <span>WhatsApp ilə müraciət göndər</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <div class="form__alt">və ya birbaşa <a href="tel:+994514300315">zəng edin</a></div>
+      <div class="form__status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container contact__grid">
+    <div class="reveal">
+      <span class="eyebrow">Əlaqə</span>
+      <h2 class="h2">Bizi ziyarət edin.</h2>
+      <ul class="clist">
+        <li><span>Telefon</span><a href="tel:+994514300315">+994 51 430 03 15</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/994514300315" target="_blank" rel="noopener">+994 51 430 03 15</a></li>
+        <li><span>Ünvan</span><strong>ABC KİDSCLUB 105 Mir Cəlal, Bakı, Azərbaycan</strong></li>
+        <li><span>İş saatları</span><strong>B.e — Cümə · 08:00–19:00</strong></li>
+        <li><span>Email</span><a href="mailto:info@abckids.az">info@abckids.az</a></li>
+      </ul>
+    </div>
+    <div class="map reveal d1">
+      <iframe title="Xəritə — 40.42368872302362, 49.81653278490948" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=40.42368872302362,49.81653278490948&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="logo">
+          <span class="logo__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <text x="50" y="62" font-family="Arial Black, sans-serif" font-size="34" font-weight="900" fill="#E63946" text-anchor="middle">A</text>
+              <text x="50" y="88" font-family="Arial Black, sans-serif" font-size="30" font-weight="900" fill="#00B4D8" text-anchor="middle">B</text>
+            </svg>
+          </span>
+          <span class="logo__text">
+            <strong><span>A</span><span>B</span><span>C</span><span class="kids">kids</span></strong>
+            <small>UŞAQ BAĞÇASI</small>
+          </span>
+        </a>
+        <p>Məktəbəqədər təhsil, təhlükəsiz mühit və sevgi dolu yanaşma — bir yerdə.</p>
+      </div>
+      <div>
+        <h4>Naviqasiya</h4>
+        <ul>
+          <li><a href="#about">Haqqımızda</a></li>
+          <li><a href="#features">Üstünlüklər</a></li>
+          <li><a href="#program">Proqram</a></li>
+          <li><a href="#gallery">Qalereya</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Əlaqə</h4>
+        <ul>
+          <li><a href="tel:+994514300315">+994 51 430 03 15</a></li>
+          <li><a href="https://wa.me/994514300315" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:info@abckids.az">info@abckids.az</a></li>
+          <li>ABC KİDSCLUB 105 Mir Cəlal, Bakı, Azərbaycan</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 ABC Kids Club. Bütün hüquqlar qorunur.</span>
+      <span>Bakı, Azərbaycan</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<div class="floating">
+  <a class="wa" href="https://wa.me/994514300315?text=Salam%2C%20ABC%20Kids%20Club%20haqq%C4%B1nda%20m%C3%BClumat%20almaq%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.2-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.8.5-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+  </a>
+  <a class="call" href="tel:+994514300315" aria-label="Zəng et">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var OWNER_PHONE='994514300315';
+  var $=function(id){return document.getElementById(id)};
+
+  /* Nav scroll */
+  var nav=$('nav'),ticking=false;
+  function onScroll(){nav.classList.toggle('is-scrolled',window.scrollY>10);ticking=false}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+  onScroll();
+
+  /* Mobile menu */
+  var burger=$('burger'),mobile=$('mobile');
+  function setMenu(open){
+    burger.classList.toggle('is-open',open);
+    mobile.classList.toggle('is-open',open);
+    burger.setAttribute('aria-expanded',String(open));
+    document.body.style.overflow=open?'hidden':'';
+  }
+  burger.addEventListener('click',function(){setMenu(!burger.classList.contains('is-open'))});
+  mobile.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+
+  /* Reveal */
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}});
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('is-visible')})}
+
+  /* Form */
+  var form=$('registerForm'),status=$('formStatus'),btn=$('submitBtn');
+  function setError(name,msg){
+    var err=form.querySelector('[data-error-for="'+name+'"]');
+    var input=form.elements[name];
+    if(err)err.textContent=msg||'';
+    if(input)input.classList.toggle('is-invalid',!!msg);
+  }
+  form.addEventListener('input',function(e){if(e.target.name)setError(e.target.name,'')});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    ['parentName','phone','childName','childAge','service'].forEach(function(n){setError(n,'')});
+    status.textContent='';status.className='form__status';
+
+    var f=form.elements;
+    var d={parentName:f.parentName.value.trim(),phone:f.phone.value.trim(),childName:f.childName.value.trim(),childAge:f.childAge.value.trim(),service:f.service.value,note:f.note.value.trim()};
+    var ok=true,age=parseInt(d.childAge,10);
+    if(d.parentName.length<2){setError('parentName','Ad və soyad daxil edin');ok=false}
+    if(d.phone.replace(/\D/g,'').length<9){setError('phone','Düzgün telefon nömrəsi daxil edin');ok=false}
+    if(d.childName.length<2){setError('childName','Uşağın adını daxil edin');ok=false}
+    if(!age||age<1||age>7){setError('childAge','Yaş 1–7 arasında olmalıdır');ok=false}
+    if(!d.service){setError('service','Xidmət seçin');ok=false}
+    if(!ok){status.textContent='Zəhmət olmasa bütün xanaları düzgün doldurun.';status.className='form__status is-error';return}
+
+    btn.classList.add('is-loading');btn.disabled=true;
+    status.textContent='WhatsApp hazırlanır...';status.className='form__status is-success';
+
+    var lines=['*ABC Kids Club — Müraciət*','','👤 Valideyn: '+d.parentName,'📞 Telefon: '+d.phone,'👶 Uşaq: '+d.childName,'🎂 Yaş: '+d.childAge,'📋 Xidmət: '+d.service];
+    if(d.note)lines.push('📝 Qeyd: '+d.note);
+    var url='https://wa.me/'+OWNER_PHONE+'?text='+encodeURIComponent(lines.join('\n'));
+
+    setTimeout(function(){
+      window.open(url,'_blank','noopener');
+      btn.classList.remove('is-loading');btn.disabled=false;
+      status.textContent='WhatsApp açıldı — mesajı göndərməyi unutmayın ✓';
+    },300);
+  });
+})();
+</script>
+</body>
+</html>

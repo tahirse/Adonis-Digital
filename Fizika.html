@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fizika Müəllimi — Nigar İsmayılova | Fizika Dərsləri</title>
+<meta name="description" content="Nigar İsmayılova ilə 9, 10 və 11-ci siniflər üçün peşəkar fizika dərsləri, imtahan hazırlığı və fərdi təhsil.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://adonisdigital.pro/Fizika.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fizika Müəllimi — Nigar İsmayılova">
+<meta property="og:description" content="Fizikanı anlamaq və imtahanlarda yüksək nəticə üçün peşəkar dərslər.">
+<meta property="og:url" content="https://adonisdigital.pro/Fizika.html">
+<meta property="og:image" content="https://adonisdigital.pro/assets/img/fizikamuellimi.jpeg">
+<meta property="og:locale" content="az_AZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#081120;
+    --navy:#0c1c33;
+    --navy-card:#122a48;
+    --navy-card-2:#0f223d;
+    --gold:#c9a24b;
+    --gold-light:#e6c877;
+    --paper:#f4efe3;
+    --text-main:#eef1f6;
+    --text-muted:#93a5c2;
+    --text-faint:#5f7292;
+    --ok:#5fbf8f;
+    --err:#e0736b;
+    --line:rgba(201,162,75,0.22);
+    --radius-card:2px;
+    --radius-pill:999px;
+    --maxw:1120px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--navy-deep);
+    color:var(--text-main);
+    font-family:'Manrope',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    margin:0;
+  }
+  a{color:inherit;}
+  img{max-width:100%;display:block;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+  /* background orbit texture */
+  body{
+    background-image:
+      radial-gradient(circle at 15% 8%, rgba(201,162,75,0.09), transparent 40%),
+      radial-gradient(circle at 90% 25%, rgba(201,162,75,0.06), transparent 45%);
+  }
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(8,17,32,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 24px;
+    max-width:var(--maxw);margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px;}
+  .brand-mark{
+    width:38px;height:38px;flex:none;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;}
+  .brand-text strong{font-family:'Fraunces',serif;font-size:17px;font-weight:600;color:var(--paper);}
+  .brand-text span{font-size:11.5px;color:var(--gold);letter-spacing:0.04em;}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--gold-light);
+    padding:9px 18px;
+    border-radius:var(--radius-pill);
+    font-size:13.5px;font-weight:600;
+    text-decoration:none;
+    transition:background .25s ease, color .25s ease;
+    white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--gold);color:var(--navy-deep);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:88px 0 64px;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.1fr 0.9fr;
+    gap:48px;
+    align-items:center;
+  }
+  .hero-eyebrow{
+    color:var(--gold);
+    font-size:13.5px;
+    font-weight:600;
+    margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(38px,5.4vw,60px);
+    line-height:1.04;
+    color:var(--paper);
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--gold-light);
+  }
+  .hero p.lead{
+    margin-top:22px;
+    font-size:17px;
+    color:var(--text-muted);
+    max-width:46ch;
+  }
+  .hero-actions{
+    margin-top:34px;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .btn-primary{
+    background:var(--gold);
+    color:var(--navy-deep);
+    border:none;
+    padding:15px 28px;
+    font-size:14.5px;
+    font-weight:700;
+    border-radius:var(--radius-pill);
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 24px -8px rgba(201,162,75,0.5);}
+  .btn-ghost{
+    background:transparent;
+    color:var(--paper);
+    border:1px solid rgba(238,241,246,0.28);
+    padding:15px 26px;
+    font-size:14.5px;
+    font-weight:600;
+    border-radius:var(--radius-pill);
+    cursor:pointer;
+    text-decoration:none;
+    display:inline-block;
+  }
+
+  /* orbit visual */
+  .orbit-stage{
+    position:relative;
+    width:100%;
+    aspect-ratio:1/1;
+    max-width:400px;
+    margin:0 auto;
+  }
+  .orbit-ring{
+    position:absolute;inset:0;
+    border:1px solid var(--line);
+    border-radius:50%;
+  }
+  .orbit-ring.r2{inset:12%;transform:rotate(35deg);}
+  .orbit-ring.r3{inset:24%;transform:rotate(-28deg);}
+  .orbit-nucleus{
+    position:absolute;top:50%;left:50%;
+    width:64px;height:64px;
+    transform:translate(-50%,-50%);
+    border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 60%, #8a6d2d 100%);
+    box-shadow:0 0 40px rgba(201,162,75,0.45);
+  }
+  .electron{
+    position:absolute;
+    width:12px;height:12px;
+    border-radius:50%;
+    background:var(--paper);
+    box-shadow:0 0 10px rgba(244,239,227,0.8);
+    top:-6px;left:50%;
+    transform:translateX(-50%);
+  }
+  .orbit-ring.r1{animation:spin 9s linear infinite;}
+  .orbit-ring.r2{animation:spin 13s linear infinite reverse;}
+  .orbit-ring.r3{animation:spin 17s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .orbit-ring.r2{animation-name:spin2;}
+  .orbit-ring.r3{animation-name:spin3;}
+  @keyframes spin2{to{transform:rotate(395deg);}}
+  @keyframes spin3{to{transform:rotate(-388deg);}}
+  .formula-tag{
+    position:absolute;
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    color:var(--text-faint);
+    font-size:15px;
+    opacity:0.7;
+  }
+  .formula-tag.f1{top:6%;right:2%;}
+  .formula-tag.f2{bottom:10%;left:0%;}
+  .formula-tag.f3{bottom:38%;right:-4%;}
+
+  @media(prefers-reduced-motion:reduce){
+    .orbit-ring{animation:none !important;}
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding:76px 0;}
+  .section-head{
+    max-width:640px;
+    margin-bottom:44px;
+  }
+  .section-head .kicker{
+    color:var(--gold);
+    font-size:13px;
+    font-weight:700;
+    margin-bottom:10px;
+  }
+  .section-head h2{
+    font-size:clamp(28px,3.4vw,38px);
+    color:var(--paper);
+    line-height:1.15;
+  }
+  .section-head p{
+    margin-top:14px;
+    color:var(--text-muted);
+    font-size:15.5px;
+  }
+  .divider{
+    height:1px;
+    background:var(--line);
+    border:none;
+    margin:0;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about{
+    display:grid;
+    grid-template-columns:0.85fr 1.15fr;
+    gap:56px;
+    align-items:start;
+  }
+  .about-quote{
+    border-left:2px solid var(--gold);
+    padding-left:22px;
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:19px;
+    color:var(--paper);
+    line-height:1.5;
+  }
+  .about-quote cite{
+    display:block;
+    margin-top:14px;
+    font-family:'Manrope',sans-serif;
+    font-style:normal;
+    font-size:13px;
+    color:var(--gold);
+  }
+  .about-body p{color:var(--text-muted);font-size:15.5px;margin:0 0 16px;}
+  .adv-list{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:12px;}
+  .adv-list li{
+    display:flex;gap:12px;align-items:flex-start;
+    font-size:14.5px;color:var(--text-main);
+  }
+  .adv-list li::before{
+    content:"";
+    width:7px;height:7px;
+    border-radius:50%;
+    background:var(--gold);
+    margin-top:8px;
+    flex:none;
+  }
+
+  /* ---------- PROGRAM CARDS ---------- */
+  .card-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .prog-card{
+    background:var(--navy);
+    padding:34px 28px;
+  }
+  .prog-card .num{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    color:var(--gold);
+    font-size:14px;
+    margin-bottom:16px;
+    display:block;
+  }
+  .prog-card h3{
+    font-size:19px;
+    color:var(--paper);
+    margin-bottom:10px;
+  }
+  .prog-card p{
+    color:var(--text-muted);
+    font-size:14px;
+    margin:0;
+  }
+
+  /* ---------- DETAILS BANNER ---------- */
+  .details{
+    background:var(--navy-card);
+    border:1px solid var(--line);
+    padding:44px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  .details h3{
+    color:var(--paper);
+    font-size:20px;
+    margin-bottom:18px;
+  }
+  .check-list{list-style:none;margin:0;padding:0;display:grid;gap:11px;}
+  .check-list li{
+    display:flex;gap:10px;align-items:flex-start;
+    font-size:14.5px;color:var(--text-main);
+  }
+  .check-list li svg{flex:none;margin-top:2px;}
+  .info-row{display:grid;gap:16px;}
+  .info-row .item{
+    display:flex;gap:14px;
+  }
+  .info-row .item .ico{
+    width:38px;height:38px;flex:none;
+    border:1px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--gold);
+  }
+  .info-row .item h4{
+    margin:0 0 4px;
+    font-size:14.5px;
+    color:var(--paper);
+    font-weight:700;
+  }
+  .info-row .item p{
+    margin:0;
+    font-size:13.5px;
+    color:var(--text-muted);
+  }
+
+  /* ---------- CONTACT STRIP ---------- */
+  .contact-strip{
+    background:linear-gradient(120deg,var(--navy-card-2),var(--navy-card));
+    border:1px solid var(--line);
+    padding:30px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+    flex-wrap:wrap;
+  }
+  .contact-strip p{margin:0;color:var(--paper);font-family:'Fraunces',serif;font-size:19px;font-style:italic;}
+
+  /* ---------- FORM ---------- */
+  .form-section{
+    background:var(--navy-card);
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+  }
+  .form-shell{
+    display:grid;
+    grid-template-columns:0.8fr 1.2fr;
+    gap:56px;
+    align-items:start;
+  }
+  .form-shell--single{
+    grid-template-columns:1fr;
+    max-width:620px;
+  }
+
+  form{display:grid;gap:20px;}
+  .field{display:grid;gap:8px;}
+  .field label{
+    font-size:13px;
+    font-weight:700;
+    color:var(--text-muted);
+  }
+  .field input[type=text],
+  .field select{
+    width:100%;
+    background:var(--navy-deep);
+    border:1px solid rgba(147,165,194,0.28);
+    color:var(--text-main);
+    padding:13px 14px;
+    font-size:14.5px;
+    font-family:'Manrope',sans-serif;
+    border-radius:0;
+    outline:none;
+    transition:border-color .2s ease;
+    appearance:none;
+    -webkit-appearance:none;
+  }
+  .field select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23c9a24b' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;
+    background-position:right 14px center;
+    padding-right:34px;
+  }
+  .field input:focus,
+  .field select:focus{border-color:var(--gold);}
+  .field input.invalid{border-color:var(--err);}
+  .field input.valid{border-color:var(--ok);}
+  .field textarea{
+    width:100%;
+    background:var(--navy-deep);
+    border:1px solid rgba(147,165,194,0.28);
+    color:var(--text-main);
+    padding:13px 14px;
+    font-size:14.5px;
+    font-family:'Manrope',sans-serif;
+    resize:vertical;
+    min-height:88px;
+    outline:none;
+  }
+  .field textarea:focus{border-color:var(--gold);}
+  .hint{font-size:12px;color:var(--text-faint);}
+  .hint.err{color:var(--err);}
+
+  .field-row{display:grid;grid-template-columns:1fr;gap:20px;}
+  @media(min-width:560px){
+    .field-row.two{grid-template-columns:1fr 1fr;}
+  }
+
+  .radio-group{display:flex;gap:22px;flex-wrap:wrap;}
+  .radio-opt{
+    display:flex;align-items:center;gap:8px;
+    font-size:14px;color:var(--text-main);
+    cursor:pointer;
+  }
+  .radio-opt input{accent-color:var(--gold);width:16px;height:16px;}
+
+  .phone-group{display:flex;gap:10px;}
+  .phone-group select{flex:0 0 118px;}
+  .phone-group input{flex:1;}
+
+  .consent-box{
+    display:flex;
+    gap:14px;
+    align-items:flex-start;
+    padding:22px 22px;
+    background:var(--navy-deep);
+    border:1px solid var(--line);
+  }
+  .consent-box input{
+    width:19px;height:19px;flex:none;margin-top:2px;
+    accent-color:var(--gold);
+  }
+  .consent-box label{font-size:13.5px;color:var(--text-muted);line-height:1.7;}
+  .privacy-link{
+    background:none;
+    border:none;
+    padding:0;
+    margin:0;
+    color:var(--gold-light);
+    font-size:13.5px;
+    font-weight:700;
+    text-decoration:underline;
+    text-underline-offset:2px;
+    cursor:pointer;
+    font-family:'Manrope',sans-serif;
+  }
+  .privacy-link:hover{color:var(--gold);}
+  .submit-btn--full{width:100%;justify-content:center;}
+  .foot-note{
+    margin:0;
+    font-size:12px;
+    color:var(--text-faint);
+    text-align:center;
+    line-height:1.6;
+  }
+  .foot-note.expanded{
+    color:var(--text-muted);
+    text-align:left;
+  }
+
+  .submit-btn{
+    background:var(--gold);
+    color:var(--navy-deep);
+    border:none;
+    padding:16px 28px;
+    font-size:15px;
+    font-weight:700;
+    border-radius:var(--radius-pill);
+    cursor:pointer;
+    transition:opacity .2s ease, transform .2s ease;
+    display:inline-flex;align-items:center;gap:10px;
+  }
+  .submit-btn:disabled{
+    opacity:0.35;
+    cursor:not-allowed;
+  }
+  .submit-btn:not(:disabled):hover{transform:translateY(-1px);}
+
+  .status-msg{
+    font-size:13px;
+    padding:12px 14px;
+    border-left:2px solid var(--gold);
+    background:rgba(201,162,75,0.07);
+    color:var(--text-main);
+    display:none;
+  }
+  .status-msg.show{display:block;}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding:40px 0 32px;
+  }
+  .footer-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:16px;
+  }
+  footer .brand-text strong{font-size:15px;}
+  .footer-links{display:flex;gap:22px;font-size:13px;color:var(--text-muted);}
+  .footer-rights{
+    margin-top:24px;
+    font-size:12px;
+    color:var(--text-faint);
+    text-align:center;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .orbit-stage{order:-1;max-width:280px;margin-bottom:12px;}
+    .about{grid-template-columns:1fr;}
+    .card-grid{grid-template-columns:1fr;}
+    .details{grid-template-columns:1fr;padding:32px 24px;}
+    .form-shell{grid-template-columns:1fr;}
+    .form-note{position:static;}
+    .contact-strip{flex-direction:column;align-items:flex-start;}
+  }
+  @media(max-width:600px){
+    .hero{padding:56px 0 40px;}
+    section{padding:52px 0;}
+    .nav-inner{padding:14px 16px;}
+    .wrap{padding:0 18px;}
+  }
+
+  :focus-visible{outline:2px solid var(--gold-light);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none">
+        <circle cx="20" cy="20" r="4.5" fill="#c9a24b"/>
+        <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2"/>
+        <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2" transform="rotate(60 20 20)"/>
+        <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2" transform="rotate(120 20 20)"/>
+      </svg>
+      <div class="brand-text">
+        <strong>Nigar İsmayılova</strong>
+        <span>FİZİKA MÜƏLLİMİ</span>
+      </div>
+    </div>
+    <a class="nav-cta" href="#qeydiyyat">Qeydiyyat</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-eyebrow">7–11-ci sinif · Əyani və Onlayn</div>
+      <h1>Fizikanı <em>anlamaq</em> —<br>dünyanı anlamaqdır</h1>
+      <p class="lead">Sadə izah, sistemli məşğələ və fərdi yanaşma ilə şagirdlərin fizikanı sevərək öyrənməsinə kömək edirəm. Anla, düşün, həll et, qazan.</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#qeydiyyat">Qeydiyyatdan keç</a>
+        <a class="btn-ghost" href="https://wa.me/994514300315" target="_blank" rel="noopener">WhatsApp: 051 430 03 15</a>
+      </div>
+    </div>
+    <div class="orbit-stage" aria-hidden="true">
+      <div class="orbit-ring r1"><span class="electron"></span></div>
+      <div class="orbit-ring r2"><span class="electron"></span></div>
+      <div class="orbit-ring r3"><span class="electron"></span></div>
+      <div class="orbit-nucleus"></div>
+      <span class="formula-tag f1">E = mc²</span>
+      <span class="formula-tag f2">F = ma</span>
+      <span class="formula-tag f3">V = IR</span>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="haqqinda">
+  <div class="wrap about">
+    <div>
+      <blockquote class="about-quote">
+        “Bilik təcrübə ilə, təcrübə isə səhvlərlə gəlir. Səhv etməkdən çəkinmə, öyrənməkdən çəkinmə.”
+        <cite>— Nigar İsmayılova</cite>
+      </blockquote>
+    </div>
+    <div class="about-body">
+      <div class="section-head" style="margin-bottom:24px;">
+        <div class="kicker">Haqqımda</div>
+        <h2>Mürəkkəbi sadə anladıram</h2>
+      </div>
+      <p>Fizikanı sadə və anlaşılan şəkildə izah edərək şagirdlərimin mövzuları dərindən anlamasına, sualları rahatlıqla həll etməsinə və uğur qazanmasına yardımçı oluram. Məqsədim şagirdləri düşünən, analiz edən və nəticə çıxaran birey kimi yetişdirməkdir.</p>
+      <ul class="adv-list">
+        <li>Mövzuların sadə və sistemli izahı</li>
+        <li>Test və tapşırıqlarla möhkəmləndirmə</li>
+        <li>İnteraktiv və nəticəyönümlü tədris</li>
+        <li>Hər şagirdə fərdi yanaşma</li>
+        <li>Daimi qiymətləndirmə və geribildirim</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="proqram" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Dərs proqramı</div>
+      <h2>Hədəfin yüksəkdirsə, doğru ünvandasan</h2>
+      <p>7–11-ci sinif şagirdlərinə fizika fənni üzrə məktəb dərslərinə dəstək və imtahanlara tam hazırlıq.</p>
+    </div>
+    <div class="card-grid">
+      <div class="prog-card">
+        <span class="num">01</span>
+        <h3>Məktəb dərslərinə dəstək</h3>
+        <p>Dərslərin izahı, məsələlərin həlli, mövzuların möhkəmləndirilməsi.</p>
+      </div>
+      <div class="prog-card">
+        <span class="num">02</span>
+        <h3>İmtahanlara hazırlıq</h3>
+        <p>Yazılı, buraxılış, qəbul imtahanları və testlərə mükəmməl hazırlıq.</p>
+      </div>
+      <div class="prog-card">
+        <span class="num">03</span>
+        <h3>Nəticəyə yönəlik yanaşma</h3>
+        <p>Fərdi yanaşma, test həlli, sual bankı və sınaq imtahanları.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="detallar" style="padding-top:0;">
+  <div class="wrap">
+    <div class="details">
+      <div>
+        <h3>Dərslərdə nə var?</h3>
+        <ul class="check-list">
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Mövzuların ətraflı izahı</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Düstur və nəzəriyyələrin sadə izahı</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Çətin sualların həlli</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Test və məntiqi suallar</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Qrafik, diaqram və məsələlərin izahı</li>
+          <li><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8l3.5 3.5L13 4.5" stroke="#c9a24b" stroke-width="1.8" fill="none"/></svg> Daimi nəticə izlənməsi və geribildirim</li>
+        </ul>
+      </div>
+      <div class="info-row">
+        <div class="item">
+          <div class="ico">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6" stroke="#c9a24b" stroke-width="1.6"/><circle cx="12" cy="8" r="4" stroke="#c9a24b" stroke-width="1.6"/></svg>
+          </div>
+          <div>
+            <h4>Fərdi və ya kiçik qruplarla dərs</h4>
+            <p>Hər şagirdin sürətinə uyğun tədris.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="1" stroke="#c9a24b" stroke-width="1.6"/><path d="M4 9h16M8 3v4M16 3v4" stroke="#c9a24b" stroke-width="1.6"/></svg>
+          </div>
+          <div>
+            <h4>Elastik dərs cədvəli</h4>
+            <p>Həftədə 3 dəfə, 1 saat 30 dəqiqə.</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="ico">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8a8 8 0 1010.9-7.3M17.5 3v5h-5" stroke="#c9a24b" stroke-width="1.6" fill="none"/></svg>
+          </div>
+          <div>
+            <h4>Əyani və Onlayn format</h4>
+            <p>İstədiyiniz formatı seçə bilərsiniz.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="contact-strip">
+      <p>Fizikanı birlikdə anlayaq, uğura birlikdə çataq.</p>
+      <a class="btn-primary" href="#qeydiyyat">Müraciət</a>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="qeydiyyat">
+  <div class="wrap form-shell form-shell--single">
+    <form id="regForm" novalidate>
+      <div class="field-row two">
+        <div class="field">
+          <label for="parentName">Valideynin adı, soyadı</label>
+          <input type="text" id="parentName" name="parentName" placeholder="Məs: Aygün Məmmədova" required>
+          <span class="hint" data-hint="parentName"></span>
+        </div>
+        <div class="field">
+          <label for="studentName">Şagirdin adı</label>
+          <input type="text" id="studentName" name="studentName" placeholder="Məs: Kamran" required>
+          <span class="hint" data-hint="studentName"></span>
+        </div>
+      </div>
+
+      <div class="field-row two">
+        <div class="field">
+          <label for="grade">Neçənci sinifdə oxuyur</label>
+          <select id="grade" name="grade" required>
+            <option value="" disabled selected>Sinif seçin</option>
+            <option value="7">7-ci sinif</option>
+            <option value="8">8-ci sinif</option>
+            <option value="9">9-cu sinif</option>
+            <option value="10">10-cu sinif</option>
+            <option value="11">11-ci sinif</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Dərs formatı</label>
+          <div class="radio-group" style="padding-top:11px;">
+            <label class="radio-opt"><input type="radio" name="format" value="Əyani" required> Əyani</label>
+            <label class="radio-opt"><input type="radio" name="format" value="Onlayn" required> Onlayn</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="phoneNumber">Əlaqə nömrəsi</label>
+        <div class="phone-group">
+          <select id="phonePrefix" name="phonePrefix" required>
+            <option value="010">010</option>
+            <option value="050">050</option>
+            <option value="051">051</option>
+            <option value="070">070</option>
+            <option value="077">077</option>
+            <option value="055" selected>055</option>
+            <option value="099">099</option>
+          </select>
+          <input type="text" id="phoneNumber" name="phoneNumber" placeholder="XXX XX XX" inputmode="numeric" maxlength="7" required>
+        </div>
+        <span class="hint" data-hint="phoneNumber">7 rəqəm daxil edin</span>
+      </div>
+
+      <div class="field">
+        <label for="note">Əlavə təklifiniz <span style="font-weight:400;color:var(--text-faint);">(istəyə bağlı)</span></label>
+        <textarea id="note" name="note" placeholder="Qeyd etmək istədiyiniz bir şey varsa..."></textarea>
+      </div>
+
+      <div class="consent-box">
+        <input type="checkbox" id="consent" name="consent" required>
+        <label for="consent">Müraciətimi göndərmək üçün daxil etdiyim məlumatların WhatsApp tətbiqi vasitəsilə Nigar İsmayılova ilə paylaşılmasına razılıq verirəm. Sayt bu məlumatları öz serverində saxlamır; məlumatlar mənim cihazımda WhatsApp mesajına əlavə olunur və göndərilmədən əvvəl mənim tərəfimdən yoxlanıla bilər. <button type="button" id="privacyToggle" class="privacy-link">Məxfilik məlumatı</button></label>
+      </div>
+
+      <div>
+        <button type="submit" class="submit-btn submit-btn--full" id="submitBtn" disabled>
+          Razıyam — WhatsApp-da müraciət et
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </div>
+      <p class="foot-note" id="footNote">Təhlükəsizlik qeydi: WhatsApp-a göndərilən məlumatların sonrakı emalı WhatsApp və məlumatı qəbul edən tərəfin qaydalarına tabedir.</p>
+      <div class="status-msg" id="statusMsg"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="brand">
+        <svg class="brand-mark" width="30" height="30" viewBox="0 0 40 40" fill="none">
+          <circle cx="20" cy="20" r="4.5" fill="#c9a24b"/>
+          <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2"/>
+          <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2" transform="rotate(60 20 20)"/>
+          <ellipse cx="20" cy="20" rx="17" ry="7" stroke="#c9a24b" stroke-width="1.2" transform="rotate(120 20 20)"/>
+        </svg>
+        <div class="brand-text">
+          <strong>Nigar İsmayılova</strong>
+          <span>FİZİKA MÜƏLLİMİ</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#haqqinda">Haqqımda</a>
+        <a href="#detallar">Detallar</a>
+        <a href="#qeydiyyat">Qeydiyyat</a>
+        <a href="https://wa.me/994514300315" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <p class="footer-rights">© 2026 Nigar İsmayılova · Fizika Müəllimi. Bütün hüquqlar qorunur.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const form = document.getElementById('regForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const consent = document.getElementById('consent');
+  const statusMsg = document.getElementById('statusMsg');
+
+  const privacyToggle = document.getElementById('privacyToggle');
+  const footNote = document.getElementById('footNote');
+  const defaultFootNote = footNote.textContent;
+  const privacyDetail = 'Məxfilik məlumatı: Bu formda daxil etdiyiniz məlumatlar heç bir backend, server və ya verilənlər bazasında saxlanılmır. Yalnız client-side (brauzer daxilində) validasiya aparılır və hazır mesaj WhatsApp-ın rəsmi wa.me linkinə ötürülür. Məlumatların ötürülməsi yalnız sizin razılığınızla baş verir.';
+  let privacyExpanded = false;
+  privacyToggle.addEventListener('click', function(){
+    privacyExpanded = !privacyExpanded;
+    footNote.textContent = privacyExpanded ? privacyDetail : defaultFootNote;
+    footNote.classList.toggle('expanded', privacyExpanded);
+  });
+
+  const parentName = document.getElementById('parentName');
+  const studentName = document.getElementById('studentName');
+  const grade = document.getElementById('grade');
+  const phonePrefix = document.getElementById('phonePrefix');
+  const phoneNumber = document.getElementById('phoneNumber');
+  const note = document.getElementById('note');
+
+  function getFormatValue(){
+    const checked = form.querySelector('input[name="format"]:checked');
+    return checked ? checked.value : '';
+  }
+
+  function validatePhone(){
+    const digitsOnly = phoneNumber.value.replace(/\D/g,'');
+    if(digitsOnly !== phoneNumber.value){
+      phoneNumber.value = digitsOnly;
+    }
+    const valid = /^\d{7}$/.test(phoneNumber.value);
+    const hintEl = document.querySelector('[data-hint="phoneNumber"]');
+    if(phoneNumber.value.length === 0){
+      phoneNumber.classList.remove('valid','invalid');
+      hintEl.textContent = '7 rəqəm daxil edin';
+      hintEl.classList.remove('err');
+    } else if(valid){
+      phoneNumber.classList.add('valid');
+      phoneNumber.classList.remove('invalid');
+      hintEl.textContent = 'Nömrə düzgün formatdadır';
+      hintEl.classList.remove('err');
+    } else {
+      phoneNumber.classList.add('invalid');
+      phoneNumber.classList.remove('valid');
+      hintEl.textContent = `${phoneNumber.value.length}/7 rəqəm — 7 rəqəm olmalıdır`;
+      hintEl.classList.add('err');
+    }
+    return valid;
+  }
+
+  function validateTextField(input, hintKey, label){
+    const hintEl = document.querySelector(`[data-hint="${hintKey}"]`);
+    const val = input.value.trim();
+    if(val.length === 0){
+      input.classList.remove('valid','invalid');
+      if(hintEl) hintEl.textContent = '';
+      return false;
+    }
+    if(val.length < 2){
+      input.classList.add('invalid');
+      input.classList.remove('valid');
+      if(hintEl){hintEl.textContent = `${label} çox qısadır`; hintEl.classList.add('err');}
+      return false;
+    }
+    input.classList.add('valid');
+    input.classList.remove('invalid');
+    if(hintEl){hintEl.textContent=''; hintEl.classList.remove('err');}
+    return true;
+  }
+
+  function checkFormValidity(){
+    const validParent = validateTextField(parentName,'parentName','Ad, soyad');
+    const validStudent = validateTextField(studentName,'studentName','Ad');
+    const validGrade = !!grade.value;
+    const validFormat = !!getFormatValue();
+    const validPhone = validatePhone();
+    const validConsent = consent.checked;
+
+    const allValid = validParent && validStudent && validGrade && validFormat && validPhone && validConsent;
+    submitBtn.disabled = !allValid;
+    return allValid;
+  }
+
+  [parentName, studentName, phoneNumber].forEach(el=>{
+    el.addEventListener('input', checkFormValidity);
+  });
+  [grade, phonePrefix, consent].forEach(el=>{
+    el.addEventListener('change', checkFormValidity);
+  });
+  form.querySelectorAll('input[name="format"]').forEach(el=>{
+    el.addEventListener('change', checkFormValidity);
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!checkFormValidity()){
+      statusMsg.textContent = 'Zəhmət olmasa bütün vacib xanaları düzgün doldurun.';
+      statusMsg.classList.add('show');
+      return;
+    }
+
+    const fullPhone = phonePrefix.value + phoneNumber.value;
+    const now = new Date();
+    const pad = n => String(n).padStart(2,'0');
+    const timeStamp = `${pad(now.getDate())}.${pad(now.getMonth()+1)}.${now.getFullYear()}, ${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+
+    const lines = [
+      '🟡 Yeni qeydiyyat — Nigar İsmayılova',
+      '',
+      `📚 Fənn: Fizika`,
+      `🎓 Sinif: ${grade.value}-ci sinif`,
+      `👤 Valideyn: ${parentName.value.trim()}`,
+      `🧑‍🎓 Şagird: ${studentName.value.trim()}`,
+      `💻 Format: ${getFormatValue()}`,
+      `📞 Əlaqə: ${fullPhone}`,
+    ];
+    if(note.value.trim().length > 0){
+      lines.push(`📝 Qeyd: ${note.value.trim()}`);
+    }
+    lines.push('');
+    lines.push(`🕐 Vaxt: ${timeStamp}`);
+    lines.push('');
+    lines.push('✨ Nigar İsmayılova tezliklə sizinlə əlaqə saxlanılacaq.');
+
+    const message = encodeURIComponent(lines.join('\n'));
+    const waUrl = `https://wa.me/994514300315?text=${message}`;
+
+    statusMsg.textContent = 'Müraciətiniz hazırlanır — WhatsApp açılır...';
+    statusMsg.classList.add('show');
+
+    window.open(waUrl, '_blank', 'noopener');
+  });
+
+  checkFormValidity();
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,2913 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Kaspi Əcəmi | Məktəbəqədər Hazırlıq Mərkəzi</title>
+    <meta name="description" content="Kaspi Əcəmi məktəbəqədər hazırlıq mərkəzi ilə savad, məntiq, ingilis dili və inkişaf proqramları üzrə keyfiyyətli təhsil.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://adonisdigital.pro/kaspi.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kaspi Əcəmi | Məktəbəqədər Hazırlıq Mərkəzi">
+    <meta property="og:description" content="Uşaqlar üçün savad, məntiq, ingilis dili və yaradıcı inkişaf proqramları.">
+    <meta property="og:url" content="https://adonisdigital.pro/kaspi.html">
+    <meta property="og:image" content="https://adonisdigital.pro/assets/img/kaspi.jpeg">
+    <meta property="og:locale" content="az_AZ">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563EB;
+            --primary-light: #3B82F6;
+            --primary-dark: #1D4ED8;
+            --secondary: #7C3AED;
+            --accent: #EC4899;
+            --gold: #F59E0B;
+            --light: #F8FAFC;
+            --dark: #0F172A;
+            --gray: #64748B;
+            --gray-light: #F1F5F9;
+            --success: #10B981;
+            --whatsapp: #25D366;
+            --border-radius: 24px;
+            --shadow-lg: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            --shadow-md: 0 10px 40px rgba(0, 0, 0, 0.1);
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            max-width: 100vw;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+            color: var(--light);
+            line-height: 1.6;
+            min-height: 100vh;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 100%;
+            width: 100%;
+            margin: 0 auto;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Premium Background Effects */
+        .bg-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 40% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Floating Particles */
+        .particles {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        .particle {
+            position: absolute;
+            background: var(--primary-light);
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(20px, 20px) rotate(90deg); }
+            50% { transform: translate(0, 40px) rotate(180deg); }
+            75% { transform: translate(-20px, 20px) rotate(270deg); }
+        }
+
+        /* Premium Header - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .premium-header {
+            padding: 18px 15px;
+            position: relative;
+            z-index: 10;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(30, 41, 59, 0.9));
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0;
+            gap: 12px;
+            width: 100%;
+        }
+
+        .brand {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            text-decoration: none;
+            transition: var(--transition);
+            flex: 1;
+            min-width: 0;
+            justify-content: flex-start;
+        }
+
+        .brand:hover {
+            transform: translateY(-2px);
+        }
+
+        .brand-logo {
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            background: white;
+            padding: 4px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .brand-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+             object-position: center 50%; 
+            border-radius: 20px;
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            flex: 1;
+            min-width: 0;
+            text-align: left;
+        }
+
+        .brand-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 1.4rem;
+            background: linear-gradient(135deg, var(--light) 0%, #CBD5E1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.3px;
+            line-height: 1.2;
+            margin-bottom: 4px;
+            word-wrap: break-word;
+            text-align: left;
+        }
+
+        .brand-text .tagline {
+            font-size: 0.7rem;
+            color: var(--gray);
+            font-weight: 500;
+            font-style: italic;
+            background: linear-gradient(135deg, var(--gold), var(--accent));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 0.3px;
+            margin-bottom: 6px;
+            text-align: left;
+        }
+
+        .brand-text .programs-tagline {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+            justify-content: flex-start;
+        }
+
+        .program-badge {
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 4px 8px;
+            border-radius: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            cursor: pointer;
+            transition: var(--transition);
+            position: relative;
+            white-space: nowrap;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .program-badge:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+        }
+
+        .program-badge.kids {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .program-badge.etud {
+            background: linear-gradient(135deg, var(--accent), #FF9E6B);
+            color: white;
+        }
+
+        .program-badge.abiturient {
+            background: linear-gradient(135deg, var(--success), #3B82F6);
+            color: white;
+        }
+
+        .premium-nav {
+            display: none;
+        }
+
+        .nav-toggle {
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(124, 58, 237, 0.2));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 1000;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            margin-left: auto;
+        }
+
+        .nav-toggle span {
+            width: 20px;
+            height: 2px;
+            background: var(--light);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .nav-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(4px, 4px);
+        }
+
+        .nav-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .nav-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* Hero Section - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .premium-hero {
+            padding: 40px 15px 50px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0 5px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(124, 58, 237, 0.2));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 12px 20px;
+            border-radius: 50px;
+            margin-bottom: 25px;
+            font-weight: 600;
+            color: var(--gold);
+            font-size: 0.95rem;
+            flex-wrap: wrap;
+            max-width: 100%;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-badge i {
+            font-size: 1.1rem;
+            color: var(--gold);
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2.4rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--light) 0%, #94A3B8 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+            word-wrap: break-word;
+            padding: 0 5px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-title .highlight {
+            color: var(--gold);
+            background: none;
+            -webkit-background-clip: unset;
+            background-clip: unset;
+            display: block;
+            font-size: 2.2rem;
+            margin-top: 5px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.05rem;
+            color: #CBD5E1;
+            margin-bottom: 35px;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+            line-height: 1.6;
+            padding: 0 15px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 35px 0;
+            padding: 0 5px;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            padding: 22px 10px;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.2);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #94A3B8;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 0 15px 50px;
+        }
+
+        /* Languages Section - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+            padding: 0 10px;
+        }
+
+        .section-label {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2rem;
+            margin-bottom: 18px;
+            background: linear-gradient(135deg, var(--light) 0%, #94A3B8 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+            padding: 0 5px;
+        }
+
+        .section-subtitle {
+            color: #94A3B8;
+            font-size: 1.05rem;
+            max-width: 100%;
+            margin: 0 auto;
+            line-height: 1.6;
+            padding: 0 15px;
+        }
+
+        .languages-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 50px;
+            padding: 0 5px;
+        }
+
+        .language-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 30px 25px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .language-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        .language-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.1), transparent 70%);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .language-card:hover::after {
+            opacity: 1;
+        }
+
+        .language-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .language-icon-wrapper {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+        }
+
+        .language-icon-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, transparent 30%, rgba(255, 255, 255, 0.2) 100%);
+        }
+
+        .language-icon {
+            font-size: 2rem;
+            color: white;
+            z-index: 1;
+        }
+
+        .language-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: var(--light);
+        }
+
+        .language-desc {
+            color: #94A3B8;
+            margin-bottom: 25px;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        .language-features {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .language-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+            color: #CBD5E1;
+            font-size: 0.95rem;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .language-features li:last-child {
+            border-bottom: none;
+        }
+
+        .language-features li i {
+            color: var(--success);
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+
+        /* Features Section - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin-bottom: 50px;
+            padding: 0 5px;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 30px 25px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .feature-card:hover::before {
+            opacity: 1;
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+        }
+
+        .feature-icon::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, transparent 30%, rgba(255, 255, 255, 0.2) 100%);
+        }
+
+        .feature-icon i {
+            font-size: 2rem;
+            color: white;
+            z-index: 1;
+        }
+
+        .feature-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--light);
+        }
+
+        .feature-desc {
+            color: #94A3B8;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+
+        /* Premium CTA - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .premium-cta {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
+            border-radius: 24px;
+            padding: 50px 25px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .cta-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(37, 99, 235, 0.15) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.15) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        .cta-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--light) 0%, #CBD5E1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+            padding: 0 5px;
+        }
+
+        .cta-subtitle {
+            color: #94A3B8;
+            font-size: 1.05rem;
+            max-width: 100%;
+            margin: 0 auto 35px;
+            line-height: 1.6;
+            padding: 0 15px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            align-items: center;
+            margin-bottom: 30px;
+            width: 100%;
+        }
+
+        .whatsapp-button-premium {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: linear-gradient(135deg, var(--whatsapp), #128C7E);
+            color: white;
+            padding: 20px 25px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 15px 35px rgba(37, 211, 102, 0.4);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            min-height: 60px;
+            letter-spacing: 0.5px;
+        }
+
+        .whatsapp-button-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .whatsapp-button-premium:hover::before {
+            left: 100%;
+        }
+
+        .whatsapp-button-premium:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(37, 211, 102, 0.5);
+        }
+
+        .whatsapp-button-premium i {
+            font-size: 1.5rem;
+        }
+
+        .phone-button-premium {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 20px 25px;
+            border-radius: 16px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            min-height: 60px;
+            letter-spacing: 0.5px;
+        }
+
+        .phone-button-premium::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: 0.5s;
+        }
+
+        .phone-button-premium:hover::before {
+            left: 100%;
+        }
+
+        .phone-button-premium:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(37, 99, 235, 0.5);
+        }
+
+        .phone-button-premium i {
+            font-size: 1.5rem;
+        }
+
+        /* CONTACT INFO - PROFESSIONAL FIX */
+        .contact-info-premium {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            margin-top: 35px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .contact-item-premium {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            color: #CBD5E1;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            width: 100%;
+            padding: 0;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+
+        .contact-item-premium i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            width: 24px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .contact-item-premium span {
+            flex: 1;
+            min-width: 0;
+            word-break: break-word;
+            overflow-wrap: anywhere;
+            display: block;
+        }
+
+        /* Map Section - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .map-section {
+            margin: 40px 0 50px;
+            padding: 0 5px;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            height: 320px;
+            position: relative;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 35px 25px;
+        }
+
+        .map-placeholder i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .map-placeholder h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: var(--light);
+        }
+
+        .map-placeholder p {
+            color: #94A3B8;
+            margin-bottom: 25px;
+            max-width: 100%;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        .map-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(124, 58, 237, 0.2));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 14px 25px;
+            border-radius: 12px;
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            font-size: 1rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .map-button:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        /* Premium Footer - PROFESSIONAL MOBIL DÜZƏLİŞ */
+        .premium-footer {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(30, 41, 59, 0.95));
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 50px 15px 35px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-content {
+            text-align: center;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2rem;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--light) 0%, #CBD5E1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .footer-logo i {
+            color: var(--primary);
+            font-size: 2.2rem;
+            opacity: 0.9;
+        }
+
+        .footer-text {
+            color: #94A3B8;
+            margin-bottom: 35px;
+            line-height: 1.7;
+            font-size: 1.05rem;
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            padding: 0 20px;
+        }
+
+        .social-links-premium {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin: 35px 0;
+        }
+
+        .social-link-premium {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light);
+            font-size: 1.4rem;
+            transition: var(--transition);
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .social-link-premium:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        .social-link-premium.instagram:hover {
+            background: linear-gradient(135deg, #E4405F, #C13584);
+            border-color: #E4405F;
+        }
+
+        .social-link-premium.tiktok:hover {
+            background: linear-gradient(135deg, #000000, #25F4EE);
+            border-color: #25F4EE;
+        }
+
+        .social-link-premium.facebook:hover {
+            background: linear-gradient(135deg, #1877F2, #0D5EBA);
+            border-color: #1877F2;
+        }
+
+        .social-link-premium.youtube:hover {
+            background: linear-gradient(135deg, #FF0000, #CC0000);
+            border-color: #FF0000;
+        }
+
+        .copyright-premium {
+            color: #64748B;
+            font-size: 0.85rem;
+            padding-top: 35px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 35px;
+            line-height: 1.6;
+        }
+
+        /* Premium Mobile Navigation - PROFESSIONAL DÜZƏLİŞ */
+        .premium-mobile-nav {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 100%;
+            height: 100vh;
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(30, 41, 59, 0.95));
+            backdrop-filter: blur(30px);
+            z-index: 1000;
+            padding: 30px 25px;
+            transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow-y: auto;
+            border-left: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .premium-mobile-nav.active {
+            right: 0;
+        }
+
+        .nav-header-premium {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .close-nav-premium {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(124, 58, 237, 0.2));
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--light);
+            font-size: 1.4rem;
+            cursor: pointer;
+            transition: var(--transition);
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .close-nav-premium:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: rotate(90deg);
+        }
+
+        .nav-links-premium {
+            list-style: none;
+        }
+
+        .nav-links-premium li {
+            margin-bottom: 15px;
+        }
+
+        .nav-links-premium a {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px 25px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            text-decoration: none;
+            color: var(--light);
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+        }
+
+        .nav-links-premium a i {
+            font-size: 1.3rem;
+            color: var(--primary);
+            width: 25px;
+            flex-shrink: 0;
+        }
+
+        .nav-links-premium a:hover {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-color: var(--primary);
+            transform: translateX(10px);
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+        }
+
+        .nav-links-premium a:hover i {
+            color: white;
+        }
+
+        .nav-overlay-premium {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s;
+        }
+
+        .nav-overlay-premium.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Page Sections */
+        .page-section {
+            display: none;
+            padding: 40px 15px;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.2), rgba(124, 58, 237, 0.2));
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 14px 22px;
+            border-radius: 14px;
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: 30px;
+            width: fit-content;
+            transition: var(--transition);
+            font-size: 1rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .back-button:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: translateX(-5px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+        }
+
+        .back-button i {
+            font-size: 1.2rem;
+        }
+
+        /* Contact Page Styles - PROFESSIONAL DÜZƏLİŞ */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 35px;
+            margin-top: 30px;
+        }
+
+        .contact-form-container {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 30px 25px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-info-container {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 30px 25px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .contact-form {
+            margin-top: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 10px;
+            color: var(--light);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        .form-input, .form-textarea {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            color: var(--light);
+            font-size: 16px;
+            font-family: 'Inter', sans-serif;
+            transition: var(--transition);
+        }
+
+        .form-input:focus, .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .form-textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border: none;
+            padding: 18px 30px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            min-height: 56px;
+            letter-spacing: 0.5px;
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.3);
+        }
+
+        .submit-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 25px 50px rgba(37, 99, 235, 0.4);
+        }
+
+        .contact-details {
+            margin-top: 30px;
+        }
+
+        .contact-detail-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+        }
+
+        .contact-detail-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .contact-detail-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            color: white;
+            flex-shrink: 0;
+            box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+        }
+
+        .contact-detail-text h4 {
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+            color: var(--light);
+            font-weight: 700;
+        }
+
+        .contact-detail-text p {
+            color: #94A3B8;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* Courses Page - PROFESSIONAL DÜZƏLİŞ */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 35px;
+            padding: 0 5px;
+        }
+
+        .course-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 35px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .course-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .course-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+            color: var(--light);
+            line-height: 1.3;
+        }
+
+        .course-details {
+            color: #94A3B8;
+            line-height: 1.7;
+            margin-bottom: 25px;
+            font-size: 1.05rem;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .course-features {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .course-features li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            color: #CBD5E1;
+            font-size: 1rem;
+            padding: 8px 0;
+        }
+
+        .course-features li i {
+            color: var(--success);
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+
+        /* Teachers Page - PROFESSIONAL DÜZƏLİŞ */
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 35px;
+            padding: 0 5px;
+        }
+
+        .teacher-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 35px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .teacher-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .teacher-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            margin: 0 auto 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: white;
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+            border: 4px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .teacher-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.5rem;
+            text-align: center;
+            margin-bottom: 10px;
+            color: var(--light);
+        }
+
+        .teacher-title {
+            text-align: center;
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            background: rgba(37, 99, 235, 0.1);
+            padding: 6px 15px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .teacher-bio {
+            color: #94A3B8;
+            text-align: center;
+            line-height: 1.7;
+            font-size: 1.05rem;
+            margin-top: 15px;
+        }
+
+        /* Schedule Page - PROFESSIONAL DÜZƏLİŞ */
+        .schedule-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 35px;
+            padding: 0 5px;
+        }
+
+        .schedule-card {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.8), rgba(15, 23, 42, 0.95));
+            border-radius: 22px;
+            padding: 35px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .schedule-item {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            padding: 25px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 16px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+        }
+
+        .schedule-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .schedule-time {
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: var(--primary);
+            background: rgba(37, 99, 235, 0.1);
+            padding: 8px 20px;
+            border-radius: 12px;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .schedule-details h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--light);
+            font-weight: 700;
+        }
+
+        .schedule-details p {
+            color: #94A3B8;
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 8px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Program Modal Styling */
+        .program-modal {
+            display: none;
+            position: fixed;
+            z-index: 10000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.8);
+            backdrop-filter: blur(10px);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+        }
+
+        .program-modal.active {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 1;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, rgba(30, 41, 59, 0.95), rgba(15, 23, 42, 0.98));
+            backdrop-filter: blur(30px);
+            padding: 35px 30px;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 500px;
+            position: relative;
+            transform: translateY(-30px);
+            transition: transform 0.4s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+            max-height: 85vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .program-modal.active .modal-content {
+            transform: translateY(0);
+        }
+
+        .close-modal {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 32px;
+            cursor: pointer;
+            color: #94A3B8;
+            transition: var(--transition);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 10px;
+            z-index: 2;
+        }
+
+        .close-modal:hover {
+            color: var(--light);
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        #modalTitle {
+            color: var(--light);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--light) 0%, #CBD5E1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+            padding-right: 50px;
+        }
+
+        .modal-body {
+            line-height: 1.7;
+            color: #CBD5E1;
+            font-size: 1.05rem;
+            max-height: calc(85vh - 150px);
+            overflow-y: auto;
+            padding-right: 10px;
+            flex: 1;
+        }
+
+        .modal-body::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .modal-body::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 4px;
+        }
+
+        .modal-body::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+
+        .modal-body::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-light);
+        }
+
+        /* Page Title Styles */
+        .page-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--light) 0%, #CBD5E1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            line-height: 1.2;
+            padding: 0 5px;
+        }
+
+        /* Hero bölməsində kartları düzəlt */
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .stat-card {
+                padding: 20px 15px;
+                min-height: 100px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+            
+            .stat-number {
+                font-size: 2.2rem;
+                margin-bottom: 8px;
+                white-space: nowrap;
+            }
+            
+            .stat-label {
+                font-size: 0.9rem;
+                line-height: 1.3;
+                white-space: normal;
+                word-break: break-word;
+            }
+        }
+
+        /* Xüsusi ikinci kartın düzəlişi */
+        .stat-card:nth-child(2) .stat-number {
+            font-size: 1.8rem;
+            line-height: 1.1;
+        }
+
+        /* Mobil nav header də düzəlt */
+        .nav-header-premium .brand-text {
+            text-align: left;
+            align-items: flex-start;
+        }
+
+        .nav-header-premium .brand-text h1 {
+            text-align: left;
+        }
+
+        .nav-header-premium .brand-text .tagline {
+            text-align: left;
+        }
+
+        .nav-header-premium .brand-text .programs-tagline {
+            justify-content: flex-start;
+        }
+
+        /* Tablet və daha böyük ekranlar üçün */
+        @media (min-width: 769px) {
+            .brand-text {
+                align-items: flex-start;
+                text-align: left;
+            }
+            
+            .brand-text h1 {
+                text-align: left;
+            }
+            
+            .brand-text .tagline {
+                text-align: left;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Responsive Design - Tablet */
+        @media (min-width: 768px) {
+            body {
+                font-size: 16px;
+            }
+            
+            .premium-header {
+                padding: 25px 30px;
+            }
+            
+            .brand-text h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero-title {
+                font-size: 3.2rem;
+            }
+            
+            .hero-title .highlight {
+                font-size: 2.8rem;
+            }
+            
+            .languages-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 30px;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+            
+            .stats-grid {
+                gap: 30px;
+            }
+            
+            .stat-card {
+                padding: 30px 15px;
+            }
+            
+            .premium-hero, .main-content {
+                padding: 0 30px 70px;
+            }
+            
+            .premium-cta {
+                padding: 70px 50px;
+                border-radius: 28px;
+            }
+            
+            .contact-buttons {
+                flex-direction: row;
+                justify-content: center;
+            }
+            
+            .whatsapp-button-premium,
+            .phone-button-premium {
+                width: auto;
+                min-width: 250px;
+                padding: 22px 35px;
+            }
+            
+            .contact-info-premium {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 30px;
+            }
+            
+            .contact-info-premium .contact-item-premium {
+                flex: 0 0 calc(50% - 15px);
+                min-width: 250px;
+            }
+            
+            .premium-footer {
+                padding: 70px 40px 50px;
+            }
+            
+            .teachers-grid, .courses-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .premium-mobile-nav {
+                width: 70%;
+                max-width: 450px;
+            }
+            
+            .page-section {
+                padding: 60px 30px;
+            }
+        }
+
+        /* Responsive Design - Desktop */
+        @media (min-width: 1024px) {
+            .premium-nav {
+                display: flex;
+                gap: 15px;
+            }
+            
+            .nav-toggle {
+                display: none;
+            }
+            
+            .nav-link {
+                padding: 16px 28px;
+                background: linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(124, 58, 237, 0.1));
+                backdrop-filter: blur(10px);
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                border-radius: 16px;
+                text-decoration: none;
+                color: var(--light);
+                font-weight: 600;
+                font-size: 1rem;
+                transition: var(--transition);
+                white-space: nowrap;
+            }
+            
+            .nav-link:hover {
+                background: linear-gradient(135deg, var(--primary), var(--secondary));
+                border-color: var(--primary);
+                transform: translateY(-3px);
+                box-shadow: 0 15px 30px rgba(37, 99, 235, 0.3);
+            }
+            
+            .hero-title {
+                font-size: 3.8rem;
+            }
+            
+            .hero-title .highlight {
+                font-size: 3.4rem;
+            }
+            
+            .container {
+                max-width: 1200px;
+            }
+            
+            .premium-header {
+                padding: 35px 0 25px;
+            }
+            
+            .premium-hero, .main-content {
+                padding: 0 0 100px;
+            }
+            
+            .header-top {
+                justify-content: space-between;
+                flex-wrap: nowrap;
+            }
+            
+            .brand {
+                flex: 0 1 auto;
+            }
+            
+            .teachers-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .courses-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .section-title {
+                font-size: 2.5rem;
+            }
+            
+            .page-title {
+                font-size: 2.8rem;
+            }
+        }
+
+        /* Xüsusi kiçik ekranlar üçün */
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-title .highlight {
+                font-size: 1.8rem;
+            }
+            
+            .hero-badge {
+                font-size: 0.85rem;
+                padding: 10px 15px;
+            }
+            
+            .section-title, .page-title {
+                font-size: 1.8rem !important;
+            }
+            
+            .program-badge {
+                font-size: 0.6rem;
+                padding: 4px 8px;
+            }
+            
+            .contact-item-premium {
+                font-size: 0.9rem;
+            }
+            
+            .language-card,
+            .feature-card,
+            .course-card,
+            .teacher-card,
+            .schedule-card {
+                padding: 25px 20px;
+            }
+            
+            .brand-text h1 {
+                font-size: 1.3rem;
+            }
+            
+            .brand-text .tagline {
+                font-size: 0.65rem;
+            }
+            
+            .program-badge {
+                font-size: 0.6rem;
+                padding: 4px 6px;
+            }
+            
+            .hero-subtitle {
+                text-align: center;
+                font-size: 1rem;
+            }
+            
+            .hero-badge {
+                flex-direction: column;
+                gap: 5px;
+                padding: 10px 15px;
+            }
+        }
+
+        /* Xüsusi çox kiçik ekranlar üçün */
+        @media (max-width: 360px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .hero-title .highlight {
+                font-size: 1.6rem;
+            }
+            
+            .hero-subtitle,
+            .section-subtitle,
+            .cta-subtitle {
+                font-size: 0.95rem;
+                padding: 0 10px;
+            }
+            
+            .contact-buttons a {
+                font-size: 1rem;
+                padding: 18px 20px;
+            }
+            
+            .brand-text h1 {
+                font-size: 1.2rem;
+            }
+            
+            .section-label {
+                font-size: 0.75rem;
+                padding: 6px 15px;
+            }
+            
+            .program-badge {
+                font-size: 0.55rem;
+                padding: 3px 5px;
+            }
+            
+            .stat-number {
+                font-size: 1.8rem;
+            }
+            
+            .stat-card:nth-child(2) .stat-number {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* Xüsusi çox kiçik ekranlar */
+        @media (max-width: 320px) {
+            .hero-title {
+                font-size: 1.6rem;
+            }
+            
+            .hero-title .highlight {
+                font-size: 1.4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Effects -->
+    <div class="bg-glow"></div>
+    <div class="particles" id="particles"></div>
+
+    <!-- Program Modal -->
+    <div class="program-modal" id="programModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle">Program Başlığı</h2>
+            <div class="modal-body">
+                <p id="modalDescription">Program təsviri burada göstəriləcək.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Premium Mobile Navigation -->
+    <div class="nav-overlay-premium" id="navOverlay"></div>
+    <nav class="premium-mobile-nav" id="mobileNav">
+        <div class="nav-header-premium">
+            <div class="brand-text">
+                <h1>Kaspi Əcəmi</h1>
+                <div class="tagline">Təhsil - ilk addımdan etibarən fərq yaradır</div>
+                <div class="programs-tagline">
+                    <span class="program-badge kids" data-program="kids-3-4">KIDS (3-4 yaş)</span>
+                    <span class="program-badge etud" data-program="kids-4-5">KIDS (4-5 yaş)</span>
+                    <span class="program-badge abiturient" data-program="kids-5-6">KIDS (5-6 yaş)</span>
+                </div>
+            </div>
+            
+            <button class="close-nav-premium" id="closeNav">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="nav-links-premium">
+            <li><a href="#" class="nav-link-mobile" data-page="home"><i class="fas fa-home"></i> Əsas Səhifə</a></li>
+            <li><a href="#" class="nav-link-mobile" data-page="courses"><i class="fas fa-book"></i> Xidmətlərimiz</a></li>
+            <li><a href="#" class="nav-link-mobile" data-page="schedule"><i class="fas fa-calendar-alt"></i> Dərs cədvəli</a></li>
+            <li><a href="#" class="nav-link-mobile" data-page="contact"><i class="fas fa-phone-alt"></i> Əlaqə</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Premium Header -->
+        <header class="premium-header">
+            <div class="header-top">
+                <div class="brand-text">
+                    <h1>Kaspi Əcəmi</h1>
+                    <div class="tagline">Təhsil - ilk addımdan etibarən fərq yaradır</div>
+                    <div class="programs-tagline">
+                      <span class="program-badge kids" data-program="kids-3-4">KIDS (3-4 yaş)</span>
+                      <span class="program-badge etud" data-program="kids-4-5">KIDS (4-5 yaş)</span>
+                      <span class="program-badge abiturient" data-program="kids-5-6">KIDS (5-6 yaş)</span>
+                    </div>
+                </div>
+                
+                <div class="premium-nav">
+                    <a href="#" class="nav-link" data-page="home">Əsas</a>
+                    <a href="#" class="nav-link" data-page="courses">Xidmətlərimiz</a>
+                    <a href="#" class="nav-link" data-page="schedule">Dərs cədvəli</a>
+                    <a href="#" class="nav-link" data-page="contact">Əlaqə</a>
+                </div>
+                
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Home Page (Main Content) -->
+        <section id="home" class="page-section active">
+            <!-- Hero Section -->
+            <div class="premium-hero">
+                <div class="hero-content fade-in">
+                    <h1 class="hero-title">KASPI <span class="highlight">ƏCƏMİ FİLİALI</span></h1>
+                    <div class="hero-badge">
+                        <i class="fas fa-star"></i>
+                        <span>3-6 Yaş Uşaqlar üçün Eksklüziv Program</span>
+                    </div>
+                    
+                    <p class="hero-subtitle">Uşağınızın gələcəyi üçün ən yaxşı investisiya. 3 dil, peşəkar müəllimlər, müasir metodika ilə təhsil.</p>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card fade-in">
+                            <div class="stat-number">3</div>
+                            <div class="stat-label">Dil Proqramı</div>
+                        </div>
+                        <div class="stat-card fade-in">
+                            <div class="stat-number">Peşəkar</div>
+                            <div class="stat-label">müəllim heyəti</div>
+                        </div>
+                        <div class="stat-card fade-in">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Oyunla Təhsil</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="main-content">
+                <!-- Languages Section -->
+                <section class="languages-section">
+                    <div class="section-header fade-in">
+                        <div class="section-label">Hazırlıq mərkəzi</div>
+                        <h2 class="section-title"> Məktəbəqədr hazırlıq tədris mərkəzi</h2>
+                        <p class="section-subtitle">3-6 yaş uşaqlar üçün xüsusi hazırlanmış dil təhsili proqramları</p>
+                    </div>
+                    
+                    <div class="languages-grid">
+                        <div class="language-card fade-in">
+                            <div class="language-icon-wrapper">
+                                <i class="fas fa-flag language-icon"></i>
+                            </div>
+                            <h3 class="language-name">Azərbaycan bölməsi</h3>
+                            <p class="language-desc">3–6 yaşlı uşaqlar üçün xüsusi hazırlanmış təhsil proqramı.
+Övladınız hərfləri tanıyacaq və oxumağa başlayacaq, sadə sözlər yazmağı öyrənəcək. Rəqəmlərlə tanış olacaq, sayma, toplama və çıxma vərdişləri formalaşacaq. Məntiqi düşünmə bacarığı inkişaf etdiriləcək.
+Bütün bu biliklər oyunlar, şəkillər və əyləncəli tapşırıqlar vasitəsilə öyrədilir.</p>
+                            <ul class="language-features">
+                                <li><i class="fas fa-check-circle"></i> Əylənərək öyrənmə</li>
+                                <li><i class="fas fa-check-circle"></i> Sağlam zehni inkişaf</li>
+                                <li><i class="fas fa-check-circle"></i> Uşağa uyğun metodika</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="language-card fade-in">
+                            <div class="language-icon-wrapper">
+                                <i class="fas fa-globe-europe language-icon"></i>
+                            </div>
+                            <h3 class="language-name">Rus bölməsi</h3>
+                            <p class="language-desc">3–6 yaşlı uşaqlar üçün nəzərdə tutulmuş xüsusi tədris proqramı.
+Bu proqram çərçivəsində uşaqlar hərfləri tanıyır, oxumağa başlayır, sadə sözlər yazmağı və fikirlərini sərbəst ifadə etməyi öyrənirlər, rəqəmlərlə tanış olur, sayma, toplama və çıxma bacarıqları formalaşır, məntiqi düşünmə qabiliyyəti inkişaf edir. Tədris prosesi oyunlar, vizual materiallar və tapşırıqlar əsasında həyata keçirilir.</p>
+                            <ul class="language-features">
+                                <li><i class="fas fa-check-circle"></i> Hərflər və rəqəmlər</li>
+                                <li><i class="fas fa-check-circle"></i> Danışma və ünsiyyət</li>
+                                <li><i class="fas fa-check-circle"></i> Anlayış</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="language-card fade-in">
+                            <div class="language-icon-wrapper">
+                                <i class="fas fa-globe-americas language-icon"></i>
+                            </div>
+                            <h3 class="language-name">İngilis bölməsi</h3>
+                            <p class="language-desc"> 3–6 yaşlı uşaqlar üçün nəzərdə tutulmuş müasir ingilis dili tədris proqramı.
+Proqram çərçivəsində uşaqlar ingilis dilində hərfləri, sözləri və sadə cümlələri öyrənirlər.
+Dinləmə və danışma bacarıqları oyunlar, mahnılar və vizual materiallar vasitəsilə inkişaf etdirilir.
+Tədris prosesi uşaqların dili asan və maraqlı şəkildə mənimsəməsinə yönəlib.</p>
+                            <ul class="language-features">
+                               <li><i class="fas fa-check-circle"></i> Hərflərin öyrənilməsi</li>
+<li><i class="fas fa-check-circle"></i> Sadə sözlər</li>
+<li><i class="fas fa-check-circle"></i> Danışıq bacarıqları</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Features Section -->
+                <section class="features-section">
+                    <div class="section-header fade-in">
+                        <div class="section-label">Üstünlüklərimiz</div>
+                        <h2 class="section-title">Niyə bizim təhsil mərkəzimiz?</h2>
+                        <p class="section-subtitle">Məktəbəqədər hazırlıq üçün xüsusi hazırlanmış imkanlar</p>
+                    </div>
+                    
+                    <div class="features-grid">
+                        <div class="feature-card fade-in">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <h3 class="feature-title">Peşəkar müəllimlər</h3>
+                            <p class="feature-desc">Uşaqlarla işləmə təcrübəsi olan yüksək ixtisaslı pedaqoqlar.</p>
+                        </div>
+                        
+                        <div class="feature-card fade-in">
+                            <div class="feature-icon">
+                                <i class="fas fa-child"></i>
+                            </div>
+                            <h3 class="feature-title">Yaşa uyğun proqram</h3>
+                            <p class="feature-desc">3-6 yaş uşaqlarının inkişaf xüsusiyyətlərinə uyğun tədris planı.</p>
+                        </div>
+                        
+                        <div class="feature-card fade-in">
+                            <div class="feature-icon">
+                                <i class="fas fa-gamepad"></i>
+                            </div>
+                            <h3 class="feature-title">Oyunla təhsil</h3>
+                            <p class="feature-desc">Müasir metodika ilə oyun vasitəsilə öyrənmə texnikaları.</p>
+                        </div>
+                        
+                        <div class="feature-card fade-in">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="feature-title">Fərdi yanaşma</h3>
+                            <p class="feature-desc">Hər uşağın inkişaf səviyyəsinə uyğun fərdi yanaşma.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Premium CTA -->
+                <section class="premium-cta fade-in">
+                    <div class="cta-bg"></div>
+                    <h2 class="cta-title">Uşağınızın gələcəyini bizimlə qurun</h2>
+                    <p class="cta-subtitle">Kaspi məktəbəqədər hazırlıq mərkəzimizdə yerlər məhduddur.</p>
+                    
+                    <div class="contact-buttons">
+                        <a href="https://wa.me/994514300315?text=Kaspi%20%C6%8Fc%C9%99mi%20Premium%20M%C9%99kt%C9%99b%C9%99q%C9%99d%C9%99r%20kursu%20haqq%C4%B1nda%20m%C9%99lumat%20ist%C9%99yir%C9%99m" class="whatsapp-button-premium" id="whatsappBtn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp-dan Yazın</span>
+                        </a>
+                        
+                        <a href="tel:+994514300315" class="phone-button-premium" id="phoneBtn">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Zəng Edin</span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-info-premium">
+                        <div class="contact-item-premium">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>WhatsApp: +994 51 430 03 15</span>
+                        </div>
+                        <div class="contact-item-premium">
+                            <i class="fas fa-phone"></i>
+                            <span>Telefon: +994 51 430 03 15</span>
+                        </div>
+                        
+                        <div class="contact-item-premium">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>4cü mikrorayon, 20 Yanvar küçəsi 35, Bakı</span>
+                        </div>
+                    </div>
+                </section>
+
+               <!-- Map Section hissəsində bu kodu istifadə edin: -->
+<div class="map-container">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.150395422243!2d49.80618318828448!3d40.41312672496675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d079756f6d9%3A0x8c0027fa5c7c0f0!2zNDDCsDI0JzQ3LjMiTiA0OcKwNDgnMjcuOSJF!5e0!3m2!1sen!2s!4v1705900000000!5m2!1sen!2s"
+        width="100%" 
+        height="350" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+            </div>
+        </section>
+
+        <!-- Xidmetler Page -->
+        <section id="courses" class="page-section">
+            <a href="#" class="back-button" data-page="home">
+                <i class="fas fa-arrow-left"></i>
+                <span>Əsas Səhifəyə Qayıt</span>
+            </a>
+            
+            <div class="section-header">
+                <div class="section-label">Xidmətlərimiz</div>
+                <h2 class="page-title">Tədris proqramları</h2>
+               
+            </div>
+            
+ 
+
+            <div class="courses-grid">
+
+
+                 <div class="course-card fade-in">
+                    <h3 class="course-title">KIDS</h3>
+                     <span>Azərbaycan, Rus və İnglis bölmələri üçün</span>
+                    <ul class="course-features">
+                        <li><i class="fas fa-check"></i> Savad təlimi</li>
+                        <li><i class="fas fa-check"></i> Riyaziyyat</li>
+                        <li><i class="fas fa-check"></i> İnglis dili </li>
+                        <li><i class="fas fa-check"></i> Həyat bilgisi</li>
+                    </ul>
+                </div>
+                 <div class="course-card fade-in">
+                    <h3 class="course-title">Abituriyent</h3>
+                    <span>Azərbaycan və Rus bölməmələri üçün</span>
+                    <ul class="course-features">
+                        <li><i class="fas fa-check"></i> Ana dili</li>
+                        <li><i class="fas fa-check"></i> Riyaziyyat</li>
+                        <li><i class="fas fa-check"></i> İnglis dili</li>
+                        
+                    </ul>
+                </div>
+
+            
+                
+                <div class="course-card fade-in">
+                    <h3 class="course-title">ETÜD</h3>
+                     <span>Azərbaycan və Rus bölməmələri üçün</span>
+                    <ul class="course-features">
+                        <li><i class="fas fa-check"></i> Ana dili</li>
+                        <li><i class="fas fa-check"></i> Riyaziyyat</li>
+                        <li><i class="fas fa-check"></i> İnglis dili </li>
+                        <li><i class="fas fa-check"></i> Həyat bilgisi</li>
+                    </ul>
+                </div>
+
+                <div class="course-card fade-in">
+                    <h3 class="course-title">Poliqlot </h3>
+                    <ul class="course-features">
+                        <li><i class="fas fa-check"></i> Azərbaycan dili</li>
+                        <li><i class="fas fa-check"></i> Rus dili</li>
+                        <li><i class="fas fa-check"></i> İnglis dili</li>
+                    </ul>
+                </div>
+                
+            </div>
+        </section>
+
+       
+
+        <!-- Schedule Page -->
+        <section id="schedule" class="page-section">
+            <a href="#" class="back-button" data-page="home">
+                <i class="fas fa-arrow-left"></i>
+                <span>Əsas Səhifəyə Qayıt</span>
+            </a>
+            
+            <div class="section-header">
+                <div class="section-label">Təqvim</div>
+                <h2 class="page-title">Dərs cədvəli</h2>
+                <p class="section-subtitle">2026-cı il tədris ilinə həftəlik dərs cədvəli</p>
+            </div>
+            
+            <div class="schedule-grid">
+                <div class="schedule-card fade-in">
+                    <h3 style="margin-bottom: 25px; color: var(--light); font-size: 1.4rem; font-weight: 800;">Həftəlik Cədvəl</h3>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-time"> Həftənin I-V-cı günləri 09:00-11:30</div>
+                        <div class="schedule-details">
+
+                            <h4>Azərbaycan Dili | Rus Dili | İngilis Dili</h4>
+  <ul style="list-style: none; padding-left: 0;">
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Savad təlimi
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Uşaq ədəbiyyatı
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Nitq inkişafı
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Sadə riyazi anlayış
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Məntiqi
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    İngilis dili
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Təsviri fəaliyyət (əmək)
+  </li>
+  <li style="position: relative; padding-left: 25px;">
+    <span style="position: absolute; left: 0; top: 0;">✔</span>
+    Təsviri incəsənət (rəsm)
+  </li>
+</ul>
+
+                        
+                        </div>
+                    </div>
+
+                    <div class="schedule-item">
+                        <div class="schedule-time">Həftənin I-V-cı günləri 09:00-13:00</div>
+                        <div class="schedule-details">
+                            <h4>Azərbaycan Dili | Rus Dili | İngilis Dili</h4>
+   <ul style="list-style: none; padding-left: 0;">
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Savad təlimi</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Uşaq ədəbiyyatı</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Nitq inkişafı</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Sadə riyazi anlayış</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Məntiqi</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> İngilis dili</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Təsviri fəaliyyət (əmək)</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Təsviri incəsənət (rəsm)</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Hüsnixət</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Bacarıqlı əl</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Elm və tətqiqat</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Şahmat</li>
+</ul>
+
+                        </div>
+                    </div>
+
+                    <div class="schedule-item">
+                        <div class="schedule-time">Həftənin I-V-cı günləri12:00-14:30</div>
+                        <div class="schedule-details">
+                            <h4>Azərbaycan dili | Rus dili | İngilis dili</h4>
+            <ul style="list-style: none; padding-left: 0;">
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Savad təlimi</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Uşaq ədəbiyyatı</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Nitq inkişafı</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Sadə riyazi anlayış</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Məntiqi</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> İngilis dili</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Təsviri fəaliyyət (əmək)</li>
+  <li style="position: relative; padding-left: 25px;"><span style="position: absolute; left: 0; top: 0;">✔</span> Təsviri incəsənət (rəsm)</li>
+</ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page-section">
+            <a href="#" class="back-button" data-page="home">
+                <i class="fas fa-arrow-left"></i>
+                <span>Əsas Səhifəyə Qayıt</span>
+            </a>
+            
+            <div class="section-header">
+                <div class="section-label">Əlaqə</div>
+                <h2 class="page-title">Bizimlə Əlaqə</h2>
+                <p class="section-subtitle">Suallarınız və ya qeydiyyat üçün bizimlə əlaqə saxlayın</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-form-container fade-in">
+                    <h3 style="color: var(--light); font-size: 1.4rem; margin-bottom: 20px; font-weight: 800;">Məsaj Göndərin</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label" for="name">Adınız</label>
+                            <input type="text" id="name" class="form-input" placeholder="Adınızı daxil edin" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="phone">Telefon Nömrəsi</label>
+                            <input type="tel" id="phone" class="form-input" placeholder="+994 XX XXX XX XX" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">Mesajınız</label>
+                            <textarea id="message" class="form-textarea" placeholder="Mesajınızı buraya yazın..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-button">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Mesajı Göndər</span>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info-container fade-in">
+                    <h3 style="color: var(--light); font-size: 1.4rem; margin-bottom: 20px; font-weight: 800;">Əlaqə Vasitələri</h3>
+                    
+                    <div class="contact-buttons" style="margin-bottom: 30px;">
+                        <a href="https://wa.me/994514300315?text=Kaspi%20%C6%8Fc%C9%99mi%20Premium%20M%C9%99kt%C9%99b%C9%99q%C9%99d%C9%99r%20kursu%20haqq%C4%B1nda%20m%C9%99lumat%20ist%C9%99yir%C9%99m" class="whatsapp-button-premium" target="_blank" style="font-size: 1rem; padding: 18px 25px;">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp</span>
+                        </a>
+                        
+                        <a href="tel:+994514300315" class="phone-button-premium" style="font-size: 1rem; padding: 18px 25px;">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Zəng Edin</span>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>WhatsApp</h4>
+                                <p>+994 51 430 03 15</p>
+                                <p>24/7 mesajlaşma</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Telefon</h4>
+                                <p>+994 51 430 03 15</p>
+                                <p>Həftə içi: 08:00 - 18:00</p>
+                            </div>
+                        </div>
+                        
+                       
+                        
+                        <div class="contact-detail-item">
+                            <div class="contact-detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-detail-text">
+                                <h4>Ünvan</h4>
+                                <p>4cü mikrorayon, 20 Yanvar küçəsi 35</p>
+                                <p>Bakı, Azərbaycan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map on Contact Page -->
+
+
+
+<div class="map-container" style="margin-top: 24px";>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3038.150395422243!2d49.80618318828448!3d40.41312672496675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40307d079756f6d9%3A0x8c0027fa5c7c0f0!2zNDDCsDI0JzQ3LjMiTiA0OcKwNDgnMjcuOSJF!5e0!3m2!1sen!2s!4v1705900000000!5m2!1sen!2s"
+        width="100%" 
+        height="350" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+     
+    </iframe>
+</div>
+
+
+        </section>
+
+        <!-- Premium Footer -->
+        <footer class="premium-footer">
+            <div class="footer-content fade-in">
+                <a href="https://www.kaspi.edu.az/az/" class="footer-logo" target="_blank" style="text-decoration: none;">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Kaspi Əcəmi</span>
+                </a>
+                
+                <p class="footer-text">Kaspi məktəbəqədər hazırlıq mərkəzi  3-6 yaş uşaqlar üçün Azərbaycan, Rus və İngilis dillərində peşəkar təhsil.</p>
+                
+                <div class="contact-info-premium" style="margin-top: 30px;">
+                    <div class="contact-item-premium">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp: +994 51 430 03 15</span>
+                    </div>
+                    <div class="contact-item-premium">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Telefon: +994 51 430 03 15</span>
+                    </div>
+                    <div class="contact-item-premium">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>4cü mikrorayon, 20 Yanvar küçəsi 35, Bakı</span>
+                    </div>
+                </div>
+                
+                <div class="social-links-premium">
+                    <a href="https://instagram.com/kaspi_ecemi" class="social-link-premium instagram" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://tiktok.com/@kaspi.ecemi" class="social-link-premium tiktok" target="_blank">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://facebook.com/Kidsmikrorayon" class="social-link-premium facebook" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.youtube.com/channel/UCz-MwX6gtigj83TwOH9vGrA" class="social-link-premium youtube" target="_blank">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+                
+                <p class="copyright-premium">© 2026 Kaspi Əcəmi Məktəbəqədər hazırlıq mərkəzi.<br>Ana sayt: <a href="https://www.kaspi.edu.az/az/" style="color: var(--primary); text-decoration: none; font-weight: 600;">www.kaspi.edu.az</a> | Instagram Bio üçün xüsusi dizayn</p>
+                <span> <a href="https://www.instagram.com/dev_horizon89//"style="color: var(--primary); text-decoration: none; font-weight: 600;">DevHorizon tərəfindən hazırlanıb</a> 
+          <p></p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Program məlumatları
+        const programData = {
+            'kids-3-4': {
+                title: 'KIDS (3-4 yaş)',
+                description: '3-4 yaşlı uşaqlar üçün tədris proqramı (3 illik)<br><br>Bu proqramın sonunda Azərbaycan və rus bölmələri üzrə uşaqlar sadə fiziki hərəkətləri yerinə yetirir, gigiyena qaydalarına nəzarət etməyi öyrənirlər. Həmçinin özünü, ailə üzvlərini, vətənini və müşahidə etdiyi əşyaları adlanıdırlar. Sadə riyazi təsəvvürlərə malik olduğunu anlayır və dairəvi əşyaları, rəngləri adlandırmağı bacarırlar. İlkin ünsiyyət bacarıqlarına yiyələnirlər.'
+            },
+            'kids-4-5': {
+                title: 'KIDS (4-5 yaş)',
+                description: '4-5 yaşlı uşaqlar üçün tədris proqramı (2 illik)<br><br>Bu proqramın sonunda Azərbaycan və rus bölmələrində olan uşaqlar analogiya üzrə fikir yürütmək, müqayisə etmək, nəticələr çıxarmaq, müstəqil şəkildə böyüklərlə və yaşıdları ilə ünsiyyət qurmaq bacarıqları formalaşır. O cümlədən müxtəlif fəaliyyət növlərində - təsviri, bədii - nitq, oyun, səhnələşdirmə kimi bədii bacarıqlar inkişaf edir. Vətənpərlik, mehribanlıq, yardımsevərlik hissləri formalaşır.'
+            },
+            'kids-5-6': {
+                title: 'KIDS (5-6 yaş)',
+                description: '5-6 yaşlı uşaqlar üçün tədris proqramı (1 illik)<br><br>Bu proqramın sonunda Azərbaycan və rus bölmələrində olan uşaqlar idrak bacarıqlarını, yaradıcı təxəyyülün inkişafını, nəticə çıxarmaq və yaddasaxlama bacarıqlarını öyrənirlər. Böyük və kiçik motor hərəkətləri, hadisələri məkan və zamana görə müqayisə etməyi, təsvir prosesində rəng çalarlarından istifadə qaydalarını, sadə kompozisiya qurmaq və birgə fəaliyyət bacarıqlarını tam mənimsəyirlər.'
+            }
+        };
+
+        // Modal açma funksiyası
+        function openProgramModal(programId) {
+            const program = programData[programId];
+            if (program) {
+                const modal = document.getElementById('programModal');
+                const modalTitle = document.getElementById('modalTitle');
+                const modalDescription = document.getElementById('modalDescription');
+                
+                modalTitle.textContent = program.title;
+                modalDescription.innerHTML = program.description;
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Modal bağlama funksiyası
+        function closeProgramModal() {
+            const modal = document.getElementById('programModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Premium Mobile Navigation
+        const navToggle = document.getElementById('navToggle');
+        const closeNav = document.getElementById('closeNav');
+        const mobileNav = document.getElementById('mobileNav');
+        const navOverlay = document.getElementById('navOverlay');
+        const navLinks = document.querySelectorAll('.nav-link-mobile, .nav-link');
+
+        navToggle.addEventListener('click', () => {
+            mobileNav.classList.add('active');
+            navOverlay.classList.add('active');
+            navToggle.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeNav.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            navOverlay.classList.remove('active');
+            navToggle.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        navOverlay.addEventListener('click', () => {
+            mobileNav.classList.remove('active');
+            navOverlay.classList.remove('active');
+            navToggle.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        });
+
+        // Page Navigation
+        function navigateToPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('.page-section').forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            document.getElementById(pageId).classList.add('active');
+            
+            // Close mobile nav if open
+            mobileNav.classList.remove('active');
+            navOverlay.classList.remove('active');
+            navToggle.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Trigger animations for new page
+            setTimeout(() => {
+                triggerAnimations();
+            }, 100);
+        }
+
+        // Add click events to all navigation links
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = link.getAttribute('data-page') || 'home';
+                navigateToPage(pageId);
+            });
+        });
+
+        // Back buttons
+        document.querySelectorAll('.back-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                e.preventDefault();
+                const pageId = button.getAttribute('data-page') || 'home';
+                navigateToPage(pageId);
+            });
+        });
+
+        // Contact form submission
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Get form values
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const message = document.getElementById('message').value;
+                
+                // Create WhatsApp message
+                const whatsappMessage = `Salam, mən ${name}. Kaspi Əcəmi kursu haqqında məlumat istəyirəm. Telefon: ${phone}. Mesaj: ${message}`;
+                
+                // Encode message for WhatsApp
+                const encodedMessage = encodeURIComponent(whatsappMessage);
+                
+                // WhatsApp number
+                const whatsappNumber = "994514300315";
+                
+                // Open WhatsApp
+                window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
+                
+                // Show success message
+                alert('Mesajınız uğurla göndərildi! WhatsApp-da söhbət pəncərəsi açılacaq.');
+                
+                // Reset form
+                contactForm.reset();
+            });
+        }
+
+        // Create floating particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 15;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                
+                // Random size and position
+                const size = Math.random() * 40 + 20;
+                const posX = Math.random() * 100;
+                const posY = Math.random() * 100;
+                const delay = Math.random() * 20;
+                const duration = Math.random() * 10 + 20;
+                
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                particle.style.left = `${posX}%`;
+                particle.style.top = `${posY}%`;
+                particle.style.animationDelay = `${delay}s`;
+                particle.style.animationDuration = `${duration}s`;
+                
+                // Random gradient
+                const gradients = [
+                    'linear-gradient(135deg, rgba(37, 99, 235, 0.1), rgba(124, 58, 237, 0.05))',
+                    'linear-gradient(135deg, rgba(236, 72, 153, 0.1), rgba(245, 158, 11, 0.05))',
+                    'linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(37, 99, 235, 0.05))'
+                ];
+                particle.style.background = gradients[Math.floor(Math.random() * gradients.length)];
+                
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Scroll animations
+        function triggerAnimations() {
+            const fadeElements = document.querySelectorAll('.fade-in');
+            
+            fadeElements.forEach(el => {
+                el.classList.remove('visible');
+                setTimeout(() => {
+                    el.classList.add('visible');
+                }, 50);
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            createParticles();
+            triggerAnimations();
+            
+            // Program badge-lərə click eventi əlavə et
+            document.querySelectorAll('.program-badge').forEach(badge => {
+                badge.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const programId = this.getAttribute('data-program');
+                    openProgramModal(programId);
+                });
+            });
+            
+            // Modal bağlama eventləri
+            const closeModal = document.querySelector('.close-modal');
+            const modal = document.getElementById('programModal');
+            
+            if (closeModal) {
+                closeModal.addEventListener('click', closeProgramModal);
+            }
+            
+            if (modal) {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) {
+                        closeProgramModal();
+                    }
+                });
+                
+                // ESC düyməsi ilə bağlansın
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && modal.classList.contains('active')) {
+                        closeProgramModal();
+                    }
+                });
+            }
+            
+            // Add scroll listener for animations
+            let lastScroll = 0;
+            window.addEventListener('scroll', () => {
+                const currentScroll = window.pageYOffset;
+                
+                if (Math.abs(currentScroll - lastScroll) > 50) {
+                    triggerAnimations();
+                    lastScroll = currentScroll;
+                }
+            });
+            
+            // Premium console message
+            console.log('%c✨ KASPI ƏCƏMİ PREMIUM ✨', 'background: linear-gradient(135deg, #2563EB, #7C3AED); color: white; padding: 15px 30px; border-radius: 10px; font-size: 18px; font-weight: bold;');
+            console.log('%c🎓 Professional Mobil UI/UX', 'color: #3B82F6; font-size: 14px;');
+            console.log('%c📱 Instagram Bio Optimized', 'color: #10B981; font-size: 14px;');
+            console.log('%c🚀 Premium Design Ready', 'color: #F59E0B; font-size: 14px;');
+            console.log('%c📞 WhatsApp: +994 51 430 03 15 | Telefon: +994 51 430 03 15', 'color: #EC4899; font-size: 12px;');
+            
+            // Mobil üçün optimallaşdırma
+            const metaViewport = document.querySelector('meta[name="viewport"]');
+            if (metaViewport) {
+                metaViewport.setAttribute('content', 'width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes');
+            }
+            
+            // Touch eventləri
+            document.addEventListener('touchmove', function(e) {
+                if (window.innerWidth <= 767) {
+                    e.preventDefault = false;
+                }
+            }, { passive: true });
+            
+            // Mobil üçün scroll optimallaşdırması
+            if (window.innerWidth <= 767) {
+                document.body.style.scrollBehavior = 'smooth';
+                document.body.style.webkitOverflowScrolling = 'touch';
+            }
+            
+            // Kontakt məlumatlarında avtomatik sətir dəyişmə
+            function optimizeContactInfo() {
+                if (window.innerWidth <= 767) {
+                    const contactItems = document.querySelectorAll('.contact-item-premium span');
+                    contactItems.forEach(item => {
+                        const text = item.textContent;
+                        if (text.includes('4cü mikrorayon')) {
+                            item.innerHTML = text.replace(', ', ',<br>');
+                        }
+                    });
+                }
+            }
+            
+            optimizeContactInfo();
+            window.addEventListener('resize', optimizeContactInfo);
+        });
+
+        // Touch optimization
+        document.addEventListener('touchstart', function() {}, {passive: true});
+    </script>
+</body>
+</html>
