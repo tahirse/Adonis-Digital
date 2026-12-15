@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adonisdigital.pro/sitemap.xml

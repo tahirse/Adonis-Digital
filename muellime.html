@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azərbaycan və İngilis Dili Dərsləri | Sevinc Müəllimə</title>
+    <meta name="description" content="Sevinc Müəllimə ilə fərdi və qrup Azərbaycan dili, ingilis dili və imtahan hazırlığı dərsləri. Onlayn və canlı təhsil imkanları.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://adonisdigital.pro/muellime.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Azərbaycan və İngilis Dili Dərsləri | Sevinc Müəllimə">
+    <meta property="og:description" content="Fərdi və qrup Azərbaycan dili, ingilis dili və imtahan hazırlığı dərsləri.">
+    <meta property="og:url" content="https://adonisdigital.pro/muellime.html">
+    <meta property="og:image" content="https://adonisdigital.pro/assets/img/Azerbaycandilimuellimi.jpeg">
+    <meta property="og:locale" content="az_AZ">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        :root {
+            --primary-blue: #1A365D;
+            --primary-blue-light: #2A5CAA;
+            --secondary-gold: #D4AF37;
+            --light-gold: #F5E8C8;
+            --dark-text: #1A1A1A;
+            --medium-text: #4A5568;
+            --light-text: #718096;
+            --light-bg: #F7FAFC;
+            --card-shadow: 0 10px 30px rgba(26, 54, 93, 0.08);
+            --card-shadow-hover: 0 20px 50px rgba(26, 54, 93, 0.15);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --border-radius: 16px;
+            --gradient-primary: linear-gradient(135deg, var(--primary-blue), #0F2A4A);
+            --gradient-gold: linear-gradient(135deg, var(--secondary-gold), #B8941F);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-weight: 400;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+            line-height: 1.2;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* MOBILE-FIRST HEADER */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(15px);
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+            padding: 0;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+        
+        .logo-img-placeholder {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(26, 54, 93, 0.2);
+            overflow: hidden;
+            position: relative;
+            z-index: 1;
+            flex-shrink: 0;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.3rem;
+            color: var(--primary-blue);
+            line-height: 1.1;
+            letter-spacing: -0.3px;
+        }
+        
+        .logo-subtitle {
+            font-size: 0.8rem;
+            color: var(--secondary-gold);
+            font-weight: 500;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-top: 3px;
+        }
+        
+        .mobile-menu-btn {
+            display: block;
+            font-size: 1.5rem;
+            background: none;
+            border: none;
+            color: var(--primary-blue);
+            cursor: pointer;
+            padding: 8px;
+            transition: var(--transition);
+            z-index: 1001;
+        }
+        
+        .mobile-menu-btn:hover {
+            color: var(--secondary-gold);
+        }
+        
+        .nav-links {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 300px;
+            height: 100vh;
+            background-color: white;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            padding: 80px 30px 30px;
+            transition: right 0.4s ease;
+            z-index: 1000;
+            list-style: none;
+        }
+        
+        .nav-links.active {
+            right: 0;
+        }
+        
+        .nav-links li {
+            margin-bottom: 20px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-text);
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 10px 0;
+            position: relative;
+            font-size: 1.1rem;
+            display: block;
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--gradient-gold);
+            left: 0;
+            bottom: 0;
+            transition: var(--transition);
+            border-radius: 1px;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-cta {
+            display: none;
+        }
+        
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+        }
+        
+        .overlay.active {
+            display: block;
+        }
+        
+        /* MOBILE-FIRST HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 100px;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #FFFFFF 0%, #F7FAFC 100%);
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(26, 54, 93, 0.03) 0%, rgba(212, 175, 55, 0.02) 100%);
+            z-index: 0;
+        }
+        
+        .hero-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-content {
+            width: 100%;
+            text-align: center;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: var(--gradient-gold);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.2);
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            line-height: 1.1;
+            font-weight: 800;
+        }
+        
+        .hero-title {
+            display: block;
+            font-size: 2.4rem;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            margin-bottom: 10px;
+            font-weight: 900;
+            letter-spacing: -0.5px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            color: var(--medium-text);
+            font-weight: 600;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+        }
+        
+        .hero-bio {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: var(--light-text);
+            line-height: 1.7;
+            max-width: 100%;
+        }
+        
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 100%;
+        }
+        
+        .hero-img-container {
+            width: 100%;
+            max-width: 350px;
+            height: 350px;
+            border-radius: 20px;
+            background: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            box-shadow: var(--card-shadow);
+            overflow: hidden;
+            border: 10px solid white;
+            position: relative;
+            margin: 0 auto;
+        }
+        
+        .hero-img-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            color: var(--secondary-gold);
+            z-index: 2;
+            position: relative;
+        }
+        
+        .hero-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+            width: 100%;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            margin-bottom: 5px;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--light-text);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            width: 100%;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            padding: 16px 30px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            border: none;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            width: 100%;
+            max-width: 300px;
+        }
+        
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            transition: var(--transition);
+        }
+        
+        .btn-primary {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: 0 10px 25px rgba(26, 54, 93, 0.2);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(26, 54, 93, 0.3);
+        }
+        
+        .btn-primary::before {
+            background: var(--gradient-gold);
+            opacity: 0;
+        }
+        
+        .btn-primary:hover::before {
+            opacity: 1;
+        }
+        
+        .btn-secondary {
+            background: white;
+            color: var(--primary-blue);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.1);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(212, 175, 55, 0.2);
+            border-color: var(--secondary-gold);
+            background: var(--light-gold);
+        }
+        
+        .btn-icon {
+            margin-right: 10px;
+            font-size: 1.1rem;
+        }
+        
+        /* MOBILE-FIRST SERVICES SECTION */
+        .services {
+            padding: 80px 0;
+            background-color: white;
+            position: relative;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 100%;
+            margin: 0 auto 50px;
+        }
+        
+        .section-subtitle {
+            font-size: 0.95rem;
+            color: var(--secondary-gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: var(--gradient-gold);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        .section-description {
+            font-size: 1.1rem;
+            color: var(--light-text);
+            line-height: 1.7;
+            margin-top: 30px;
+        }
+        
+        /* Services Grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 30px 25px;
+            box-shadow: var(--card-shadow);
+            transition: var(--transition);
+            border: 1px solid rgba(212, 175, 55, 0.05);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            height: auto;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-gold);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: 2;
+        }
+        
+        .service-card:hover::before {
+            opacity: 1;
+        }
+        
+        .service-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--gradient-primary);
+            opacity: 0;
+            transition: var(--transition);
+            z-index: -1;
+        }
+        
+        .service-card:hover::after {
+            opacity: 0.02;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--card-shadow-hover);
+        }
+        
+        .service-icon {
+            font-size: 2.8rem;
+            color: var(--secondary-gold);
+            margin-bottom: 20px;
+            display: inline-block;
+            padding: 20px;
+            background-color: rgba(212, 175, 55, 0.1);
+            border-radius: 16px;
+            width: 90px;
+            height: 90px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-icon {
+            background-color: rgba(212, 175, 55, 0.2);
+            transform: scale(1.05);
+        }
+        
+        .service-title {
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            color: var(--primary-blue);
+            text-align: center;
+        }
+        
+        .service-subtitle {
+            font-size: 1.1rem;
+            color: var(--secondary-gold);
+            font-weight: 600;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .service-description {
+            color: var(--medium-text);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            margin: 15px 0 5px;
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+        }
+        
+        .price-period {
+            font-size: 1rem;
+            color: var(--light-text);
+            display: block;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        /* Ətraflı bax button */
+        .details-btn-container {
+            text-align: center;
+            margin-top: auto;
+            padding-top: 15px;
+        }
+        
+        .details-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: var(--primary-blue);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            min-width: 160px;
+            text-decoration: none;
+            border: 2px solid var(--primary-blue);
+        }
+        
+        .details-btn:hover {
+            background: white;
+            color: var(--primary-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(26, 54, 93, 0.2);
+        }
+        
+        /* Xidmət Detalları Səhifəsi - Gizli olacaq */
+        .service-detail-page {
+            min-height: 100vh;
+            padding-top: 100px;
+            background-color: var(--light-bg);
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow-y: auto;
+            z-index: 1002;
+        }
+        
+        .service-detail-page.active {
+            display: block;
+        }
+        
+        .service-details-container-page {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .service-details-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            padding: 40px;
+            box-shadow: var(--card-shadow);
+            margin-top: 30px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            position: relative;
+        }
+        
+        .back-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            margin-bottom: 30px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .back-button:hover {
+            background-color: var(--primary-blue-light);
+            transform: translateX(-5px);
+        }
+        
+        .service-details-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.1);
+        }
+        
+        .service-details-icon {
+            font-size: 3.5rem;
+            color: var(--secondary-gold);
+            margin-bottom: 20px;
+            padding: 25px;
+            background-color: rgba(212, 175, 55, 0.1);
+            border-radius: 20px;
+            display: inline-block;
+        }
+        
+        .service-details-title {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+        
+        .service-details-subtitle {
+            font-size: 1.3rem;
+            color: var(--secondary-gold);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .service-details-price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-blue);
+            margin: 20px 0;
+        }
+        
+        .service-details-content {
+            color: var(--medium-text);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+        
+        .whatsapp-form-details {
+            background-color: rgba(212, 175, 55, 0.05);
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+            border-left: 4px solid var(--secondary-gold);
+        }
+        
+        .whatsapp-form-details h3 {
+            font-size: 1.4rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark-text);
+            font-size: 1rem;
+        }
+        
+        .form-input {
+            width: 100%;
+            padding: 14px 18px;
+            border-radius: 10px;
+            border: 2px solid #E2E8F0;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: white;
+            color: var(--dark-text);
+        }
+        
+        .form-input:focus {
+            outline: none;
+            border-color: var(--secondary-gold);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.1);
+        }
+        
+        .whatsapp-submit-btn {
+            width: 100%;
+            padding: 16px;
+            font-size: 1rem;
+            background: linear-gradient(135deg, #25D366, #1DA851);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .whatsapp-submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.3);
+        }
+        
+        .benefits-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+        
+        .benefits-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .benefits-list i {
+            color: var(--secondary-gold);
+            margin-right: 15px;
+            font-size: 1.2rem;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+        
+        /* ABOUT SECTION */
+        .about {
+            padding: 80px 0;
+            background-color: var(--light-bg);
+            position: relative;
+        }
+        
+        .about-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .about-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 100%;
+        }
+        
+       .about-img-frame {
+  width: 100%;
+  max-width: 350px;
+  height: 350px;
+  padding: 10px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: var(--card-shadow);
+  margin: 0 auto;
+}
+
+.about-img-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.about-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+        
+        .about-content {
+            width: 100%;
+            text-align: center;
+            
+        }
+        
+        .about-title {
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: var(--primary-blue);
+        }
+        
+        .about-text {
+            color: var(--medium-text);
+            font-size: 1.1rem;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+        
+        .features-list {
+            list-style: none;
+            margin-top: 30px;
+        }
+        
+        .features-list li {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .feature-icon {
+            color: var(--secondary-gold);
+            margin-right: 15px;
+            font-size: 1.3rem;
+            margin-top: 3px;
+            flex-shrink: 0;
+            background: rgba(212, 175, 55, 0.1);
+            width: 45px;
+            height: 45px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        /* WHATSAPP CTA */
+        .whatsapp-cta {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 999;
+        }
+        
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-gold);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 1.8rem;
+            box-shadow: 0 20px 30px rgba(212, 175, 55, 0.3);
+            transition: var(--transition);
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+        }
+        
+        .whatsapp-text {
+            position: absolute;
+            right: 70px;
+            background-color: white;
+            color: var(--secondary-gold);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            white-space: nowrap;
+            opacity: 0;
+            transform: translateX(20px);
+            transition: var(--transition);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            font-size: 0.9rem;
+        }
+        
+        .whatsapp-btn:hover .whatsapp-text {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        /* FOOTER */
+        footer {
+            background-color: var(--primary-blue);
+            padding: 60px 0 30px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-gold);
+        }
+        
+        .footer-container {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo-container {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 2rem;
+            color: white;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-logo i {
+            margin-right: 12px;
+            color: var(--secondary-gold);
+        }
+        
+        .footer-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .footer-contact {
+            list-style: none;
+        }
+        
+        .footer-contact li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .footer-contact i {
+            color: var(--secondary-gold);
+            margin-right: 12px;
+            font-size: 1.1rem;
+            width: 25px;
+        }
+        
+        .copyright {
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        
+        /* DESKTOP STYLES - Tablet (768px+) */
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 30px;
+            }
+            
+            nav {
+                padding: 20px 0;
+            }
+            
+            .logo-img-placeholder {
+                width: 60px;
+                height: 60px;
+                font-size: 24px;
+            }
+            
+            .logo-name {
+                font-size: 1.5rem;
+            }
+            
+            .mobile-menu-btn {
+                display: none;
+            }
+            
+            .nav-links {
+                position: static;
+                width: auto;
+                height: auto;
+                flex-direction: row;
+                background-color: transparent;
+                box-shadow: none;
+                padding: 0;
+                right: 0;
+                max-width: none;
+            }
+            
+            .nav-links li {
+                margin-bottom: 0;
+                margin-left: 30px;
+            }
+            
+            .nav-links a {
+                padding: 8px 0;
+                font-size: 1.05rem;
+            }
+            
+            .nav-cta {
+                display: block;
+                margin-left: 40px;
+            }
+            
+            .hero {
+                padding-top: 140px;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .hero-title {
+                font-size: 3.2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.6rem;
+            }
+            
+            .hero-bio {
+                font-size: 1.2rem;
+            }
+            
+            .cta-buttons {
+                flex-direction: row;
+                justify-content: center;
+                gap: 20px;
+            }
+            
+            .btn {
+                width: auto;
+                max-width: none;
+                padding: 18px 35px;
+            }
+            
+            .hero-stats {
+                flex-direction: row;
+                justify-content: space-around;
+                gap: 30px;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 40px;
+            }
+            
+            .service-card {
+                padding: 35px 30px;
+            }
+            
+            .section-title {
+                font-size: 2.8rem;
+            }
+        }
+        
+        /* Desktop (992px+) */
+        @media (min-width: 992px) {
+            .hero-container {
+                flex-direction: row;
+                gap: 60px;
+                text-align: left;
+            }
+            
+            .hero-content {
+                text-align: left;
+                width: 50%;
+            }
+            
+            .hero-image {
+                width: 50%;
+            }
+            
+            .hero-img-container {
+                max-width: 450px;
+                height: 450px;
+                
+                
+            }
+            
+            .cta-buttons {
+                justify-content: flex-start;
+            }
+            
+            .about-container {
+                flex-direction: row;
+                gap: 60px;
+                text-align: left;
+            }
+            
+            .about-image {
+                width: 50%;
+            }
+            
+            .about-content {
+                width: 50%;
+                text-align: left;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .footer-container {
+                flex-direction: row;
+                gap: 60px;
+            }
+        }
+        
+        /* Large Desktop (1200px+) */
+        @media (min-width: 1200px) {
+            .container {
+                padding: 0 40px;
+            }
+            
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero-title {
+                font-size: 3.8rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.8rem;
+            }
+            
+            .hero-bio {
+                font-size: 1.3rem;
+            }
+            
+            .hero-img-container {
+                max-width: 500px;
+                height: 500px;
+                
+            }
+            
+            .section-title {
+                font-size: 3.2rem;
+            }
+        }
+        
+        /* Responsive düzəlişlər xidmət detalları səhifəsi üçün */
+        @media (max-width: 768px) {
+            .service-details-card {
+                padding: 25px;
+            }
+            
+            .service-details-title {
+                font-size: 2rem;
+            }
+            
+            .service-details-price {
+                font-size: 2.5rem;
+            }
+            
+            .service-details-icon {
+                font-size: 2.8rem;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- MOBILE-FIRST HEADER -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo-container" id="logoContainer">
+                    <div class="logo-img-placeholder">
+                       <!-- <img src="css/img/WhatsApp Image 2026-01-31 at 10.08.06.jpeg" alt=""> -->
+             <span>SS</span>
+                    </div>
+                    <div class="logo-text">
+                        <div class="logo-name">Soltanova Sevinc</div>
+                        <div class="logo-subtitle">Azərbaycan və İngilis Dili Müəllimi</div>
+                    </div>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Əsas Səhifə</a></li>
+                    <li><a href="#services">Tədris</a></li>
+                    <li><a href="#about">Haqqımda</a></li>
+                    <li><a href="#contact">Əlaqə</a></li>
+                   
+                </ul>
+            </nav>
+        </div>
+        <div class="overlay" id="overlay"></div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Peşəkar Tədris</span>
+                    <h1>
+                        <span class="hero-title">Soltanova Sevinc</span>
+                        <div class="hero-subtitle">Azərbaycan və İngilis dili Müəllimi</div>
+                    </h1>
+                    
+                    <p class="hero-bio">
+                        İbtidai və orta məktəb şagirdləri üçün xüsusi hazırlanmış danışıq qrammatikası proqramı. 
+                        10+ illik təcrübə ilə hər bir şagirdin unikal ehtiyaclarına uyğunlaşdırılmış tədris metodu.
+                    </p>
+                    
+                    <div class="cta-buttons">
+                        <a href="#services" class="btn btn-primary">
+                            <i class="fas fa-info-circle btn-icon"></i> Tədris məlumatları
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fas fa-calendar-check btn-icon"></i> Pulsuz Konsultasiya
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">İllik Təcrübə</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Məzun Şagird</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Uğur Nisbəti</span>
+                        </div>
+                    </div>
+                </div>
+                
+             
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Xüsusi Təkliflər</span>
+                <h2 class="section-title">Tədrisimiz</h2>
+                <p class="section-description">
+                    Hər bir şagirdin ehtiyaclarına uyğun hazırlanmış peşəkar tədris paketləri. 
+                    Müasir metodologiya, interaktiv materiallar və fərdi yanaşma ilə.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Kart 1: Qrup Dərsləri -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title">Qrup Dərsləri</h3>
+                    <div class="service-subtitle">Kiçik Qruplar (4–6 şagird)</div>
+                    
+                    <p class="service-description">
+                        Kiçik qruplarda keçirilən interaktiv dərslər, şagirdlərə həm müəllimlə, həm də həmkarları ilə aktiv əməkdaşlıq mühiti yaradır.
+                    </p>
+                    
+                   
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('qrup')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kart 2: Fərdi Dərslər -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3 class="service-title">Fərdi Dərslər</h3>
+                    <div class="service-subtitle">Şəxsi Tədris Proqramı</div>
+                    
+                    <p class="service-description">
+                        Tam fərdiləşdirilmiş tədris proqramı ilə keçirilən dərslər, hər şagirdin unikal səviyyəsinə və ehtiyaclarına uyğun hazırlanır.
+                    </p>
+                    
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('ferdi')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kart 3: Onlayn Tədris -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-house"></i>
+                    </div>
+                    <h3 class="service-title">Onlayn Tədris</h3>
+                    <div class="service-subtitle">Rahat və Effektiv Virtual Dərslər</div>
+                    
+                    <p class="service-description">
+                        Rahat ev mühitində interaktiv virtual dərslər, şagirdlərin öyrənməsini maksimum səmərəli edir. Fleksibl qrafik və müasir vasitələr.
+                    </p>
+                    
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('online')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kart 4: Danışıq Qrammatikası -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="service-title">Danışıq Qrammatikası</h3>
+                    <div class="service-subtitle">Azərbaycan & İngilis Dillərində</div>
+                    
+                    <p class="service-description">
+                        İbtidai və orta məktəb şagirdləri üçün xüsusi hazırlanmış danışıq qrammatikası dərsləri. İkidilli tədris metodikası ilə.
+                    </p>
+                    
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('grammar')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kart 5: Məktəb Dərslərinin Hazırlığı -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="service-title">Məktəb Dərslərinin Hazırlığı</h3>
+                    <div class="service-subtitle">Ev Tapşırıqları & Əlavə Sınaqlar</div>
+                    
+                    <p class="service-description">
+                        Məktəb dərslərinə hazırlıq, ev tapşırıqlarının yerinə yetirilməsi və əlavə sınaqlarla biliklərin möhkəmləndirilməsi.
+                    </p>
+                    
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('school')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Kart 6: Ümumi Dünya Görüşü -->
+                <div class="service-card animate__animated">
+                    <div class="service-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="service-title">Ümumi Dünya Görüşü</h3>
+                    <div class="service-subtitle">Əlavə Məlumat & Ümumi Bilik</div>
+                    
+                    <p class="service-description">
+                        Ümumi dünya görüşü ilə bağlı əlavə məlumatların öyrədilməsi. Mədəniyyət, tarix, coğrafiya və aktual mövzular.
+                    </p>
+                
+                    
+                    <div class="details-btn-container">
+                        <button class="details-btn" onclick="openServiceDetail('worldview')">
+                            <i class="fas fa-external-link-alt"></i> Ətraflı bax
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-container">
+              <div class="about-img-frame">
+  <div class="about-img-container">
+    <img src="https://olaylar.az/media/2025/09/25/22.jpg" alt="Instructor">
+  </div>
+</div>
+                
+                <div class="about-content">
+                    <span class="section-subtitle">Mənim Haqqımda</span>
+                    <h2 class="about-title">Peşəkar Tədris Təcrübəsi</h2>
+                    <p class="about-text">
+                        10 ildən çox təcrübə ilə ibtidai və orta məktəb şagirdlərinə ingilis dili tədris edirəm. 
+                        Əsas diqqətim danışıq qrammatikasına yönəlmişdir ki, şagirdlər yalnız qaydaları deyil, 
+                        həm də onları praktikada necə tətbiq edəcəklərini öyrənsinlər.
+                    </p>
+                    
+                    <p class="about-text">
+                        Hər bir şagirdin unikal olduğuna inanıram və ona görə də tədris metodumu 
+                        hər bir tələbənin ehtiyaclarına və öyrənmə üslubuna uyğunlaşdırıram.
+                    </p>
+                    
+                    <ul class="features-list">
+                        <li>
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div>
+                                <strong>10+ illik təcrübə</strong>
+                                <div style="color: var(--medium-text); font-size: 0.95rem; margin-top: 5px;">Uzun illər davam edən uğurlu tədris təcrübəsi</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div>
+                                <strong>500+ məzun şagird</strong>
+                                <div style="color: var(--medium-text); font-size: 0.95rem; margin-top: 5px;">Uğurla tədris etdiyim şagirdlərin sayı</div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <div>
+                                <strong>95% müsbət nəticə</strong>
+                                <div style="color: var(--medium-text); font-size: 0.95rem; margin-top: 5px;">Şagirdlərin əksəriyyətinin yüksək nailiyyətləri</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact" style="padding: 80px 0; background-color: var(--light-bg);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Əlaqə</span>
+                <h2 class="section-title">Əlavə Məlumat Üçün</h2>
+                <p class="section-description">
+                    Uşağınızın təhsili ilə bağlı daha ətraflı məlumat almaq istəyirsinizsə, 
+                    aşağıdakı formu dolduraraq bizimlə əlaqə saxlayın. 
+                    Sizinlə ən qısa zamanda əlaqə saxlayıb bütün suallarınıza cavab verəcəyik.
+                </p>
+            </div>
+            
+            <div style="max-width: 600px; margin: 0 auto; background-color: white; padding: 30px; border-radius: var(--border-radius); box-shadow: var(--card-shadow);">
+                <h3 style="text-align: center; margin-bottom: 25px; color: var(--primary-blue);">Əlaqə Formu</h3>
+                <form id="generalContactForm">
+                    <div class="form-group">
+                        <label for="contactName" class="form-label">Adınız</label>
+                        <input type="text" id="contactName" class="form-input" placeholder="Adınızı daxil edin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail" class="form-label">Email Ünvanı</label>
+                        <input type="email" id="contactEmail" class="form-input" placeholder="Email ünvanınızı daxil edin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactPhone" class="form-label">Telefon Nömrəsi</label>
+                        <input type="tel" id="contactPhone" class="form-input" placeholder="Telefon nömrənizi daxil edin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactMessage" class="form-label">Mesajınız</label>
+                        <textarea id="contactMessage" class="form-input" placeholder="Suallarınızı və ya əlavə məlumatları yazın" rows="4" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="whatsapp-submit-btn" style="width: 100%;">
+                        <i class="fab fa-whatsapp"></i> WhatsApp ilə göndər
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- XİDMƏT DETALLARI SƏHİFƏSİ (GİZLİ) -->
+    <div id="serviceDetailPage" class="service-detail-page">
+        <div class="service-details-container-page">
+            <button onclick="closeServiceDetail()" class="back-button">
+                <i class="fas fa-arrow-left"></i> Geri
+            </button>
+            
+            <div class="service-details-card">
+                <div class="service-details-header">
+                    <div class="service-details-icon" id="serviceDetailIcon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h1 class="service-details-title" id="serviceDetailTitle">Qrup Dərsləri</h1>
+                    <div class="service-details-subtitle" id="serviceDetailSubtitle">Kiçik Qruplar (4–6 şagird)</div>
+                    
+                    <div class="service-details-price" id="serviceDetailPrice">30 <span style="font-size: 2rem;">AZN</span></div>
+                    <div class="price-period" id="serviceDetailPeriod">Aylıq</div>
+                </div>
+                
+                <div class="service-details-content">
+                    <h3>Xidmət Haqqında</h3>
+                    <p id="serviceDetailDescription">
+                        Kiçik qruplarda keçirilən interaktiv dərslər, şagirdlərə həm müəllimlə, həm də həmkarları ilə aktiv əməkdaşlıq mühiti yaradır.
+                    </p>
+                    
+                    <div id="serviceDetailFullDescription">
+                        <h3>Ətraflı Məlumat</h3>
+                        <p id="serviceDetailFullText">Kiçik qruplarda keçirilən interaktiv dərslər şagirdlərin həm akademik, həm də sosial inkişafını dəstəkləyir. Qrup müzakirələri, birgə tapşırıqlar və oyun əsaslı fəaliyyətlər vasitəsilə öyrənmə prosesi daha maraqlı və effektiv olur. Şagirdlər bir-birindən öyrənir, ünsiyyət bacarıqlarını inkişaf etdirir və dərsə daha aktiv şəkildə qoşulurlar. Qrup dərsləri həm motivasiya, həm də davamlı nəticə baxımından ideal seçimdir.</p>
+                    </div>
+                    
+                    <div class="benefits-section">
+                        <h3>Üstünlükləri</h3>
+                        <ul class="benefits-list" id="serviceDetailBenefits">
+                            <li><i class="fas fa-check-circle"></i> Kiçik qruplar (4-6 şagird)</li>
+                            <li><i class="fas fa-check-circle"></i> Interaktiv dərs üsulları</li>
+                            <li><i class="fas fa-check-circle"></i> Qrup işi və əməkdaşlıq</li>
+                            <li><i class="fas fa-check-circle"></i> Maraqlı və effektiv öyrənmə</li>
+                            <li><i class="fas fa-check-circle"></i> Uyğun qiymət</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- WhatsApp Müraciət Formu -->
+                <div class="whatsapp-form-details">
+                    <h3> Müraciət formunu doldurun</h3>
+                    <form id="whatsappFormDetails">
+                        <div class="form-group">
+                            <label for="clientName" class="form-label">Adınız</label>
+                            <input type="text" id="clientName" class="form-input" placeholder="Adınızı daxil edin" required>
+                        </div>
+ 
+                        
+                        
+                        <div class="form-group">
+                            <label for="clientPhone" class="form-label">Telefon Nömrəsi</label>
+                            <input type="tel" id="clientPhone" class="form-input" placeholder="Telefon nömrənizi daxil edin" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="clientMessage" class="form-label">Mesajınız</label>
+                            <textarea id="clientMessage" class="form-input" placeholder="Əlavə məlumat və ya suallarınız" rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="whatsapp-submit-btn">
+                            <i class="fab fa-whatsapp"></i> WhatsApp ilə müraciət et
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHATSAPP CTA -->
+    <div class="whatsapp-cta">
+        <a href="https://wa.me/994514300315?text=Salam%20Sevinc%20müəllimə,%20ingilis%20dili%20dərsləriniz%20haqqında%20məlumat%20almaq%20istəyirəm" class="whatsapp-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-text">WhatsApp ilə Əlaqə</span>
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-logo-container">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>Soltanova Sevinç
+                    </div>
+                    <p class="footer-subtitle">
+                        İbtidai və orta məktəb şagirdləri üçün peşəkar ingilis dili tədrisi. 
+                        İnnovativ, tələbə mərkəzli metodologiyalar vasitəsilə ünsiyyət bacarıqlarının qurulması.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 style="color: white; margin-bottom: 25px; font-size: 1.3rem;">Əlaqə Məlumatları</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+994 51 430 03 15</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@soltanovasevinc.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bakı, Azərbaycan</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2026 Soltanova Sevinc | Peşəkar Azərbaycan və İngilis dili Müəllimi. İnstagram səhifəsi üçün xüsusi dizayn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        const overlay = document.getElementById('overlay');
+        const logoContainer = document.getElementById('logoContainer');
+        
+        function toggleMobileMenu() {
+            navLinks.classList.toggle('active');
+            overlay.classList.toggle('active');
+            
+            if (navLinks.classList.contains('active')) {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-times"></i>';
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                document.body.style.overflow = 'auto';
+            }
+        }
+        
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        overlay.addEventListener('click', toggleMobileMenu);
+        logoContainer.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            if (window.innerWidth <= 768 && navLinks.classList.contains('active')) {
+                toggleMobileMenu();
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+        
+        // Xidmət məlumatları obyekti
+        const services = {
+            'qrup': {
+                title: 'Qrup Dərsləri',
+                subtitle: 'Kiçik Qruplar (4–6 şagird)',
+                price: '30',
+                description: 'Kiçik qruplarda keçirilən interaktiv dərslər, şagirdlərə həm müəllimlə, həm də həmkarları ilə aktiv əməkdaşlıq mühiti yaradır.',
+                fullDescription: 'Kiçik qruplarda keçirilən interaktiv dərslər şagirdlərin həm akademik, həm də sosial inkişafını dəstəkləyir. Qrup müzakirələri, birgə tapşırıqlar və oyun əsaslı fəaliyyətlər vasitəsilə öyrənmə prosesi daha maraqlı və effektiv olur. Şagirdlər bir-birindən öyrənir, ünsiyyət bacarıqlarını inkişaf etdirir və dərsə daha aktiv şəkildə qoşulurlar. Qrup dərsləri həm motivasiya, həm də davamlı nəticə baxımından ideal seçimdir.',
+                icon: 'fas fa-users',
+                benefits: [
+                    'Kiçik qruplar (4-6 şagird)',
+                    'Interaktiv dərs üsulları',
+                    'Qrup işi və əməkdaşlıq',
+                    'Maraqlı və effektiv öyrənmə',
+                    'Uyğun qiymət'
+                ]
+            },
+            'ferdi': {
+                title: 'Fərdi Dərslər',
+                subtitle: 'Şəxsi Tədris Proqramı',
+                price: '50',
+                description: 'Tam fərdiləşdirilmiş tədris proqramı ilə keçirilən dərslər, hər şagirdin unikal səviyyəsinə və ehtiyaclarına uyğun hazırlanır.',
+                fullDescription: 'Fərdi dərslər hər bir şagirdin səviyyəsinə, məqsədinə və öyrənmə tempinə uyğun şəkildə planlaşdırılır. Müəllim şagirdin güclü və zəif tərəflərini analiz edərək, xüsusi dərs proqramı hazırlayır. Tam diqqət və nəzarət sayəsində bilik boşluqları daha tez aradan qaldırılır və nəticə qısa zamanda hiss olunur. Maksimum fokus və fərdi yanaşma istəyənlər üçün ən effektiv seçimdir.',
+                icon: 'fas fa-user-graduate',
+                benefits: [
+                    'Fərdiləşdirilmiş proqram',
+                    'Tam diqqət və nəzarət',
+                    'Şəxsi inkişaf planı',
+                    'Tez və effektiv nəticə',
+                    'Esnek dərs saatları'
+                ]
+            },
+            'online': {
+                title: 'Onlayn Tədris',
+                subtitle: 'Rahat və Effektiv Virtual Dərslər',
+                price: '40',
+                description: 'Rahat ev mühitində interaktiv virtual dərslər, şagirdlərin öyrənməsini maksimum səmərəli edir. Fleksibl qrafik və müasir vasitələr.',
+                fullDescription: 'Onlayn dərslər rahat ev şəraitində, müasir və interaktiv tədris üsulları ilə keçirilir. Fleksibl qrafik sayəsində dərslər şagirdin vaxtına uyğun planlaşdırılır. Vizual materiallar, interaktiv tapşırıqlar və canlı ünsiyyət öyrənməni daha effektiv edir. Uzaq məsafədən keyfiyyətli təhsil almaq istəyənlər üçün ideal və praktik həlldir.',
+                icon: 'fas fa-laptop-house',
+                benefits: [
+                    'Evdən rahat iştirak',
+                    'Fleksibl dərs saatları',
+                    'İnteraktiv virtual materiallar',
+                    'Vaxta qənaət',
+                    'Müasir tədris üsulları'
+                ]
+            },
+            'grammar': {
+                title: 'Danışıq Qrammatikası',
+                subtitle: 'Azərbaycan & İngilis Dillərində',
+                price: '35',
+                description: 'İbtidai və orta məktəb şagirdləri üçün xüsusi hazırlanmış danışıq qrammatikası dərsləri. İkidilli tədris metodikası ilə.',
+                fullDescription: 'İbtidai və orta məktəb şagirdləri üçün xüsusi hazırlanmış danışıq qrammatikası dərsləri, dilin gündəlik istifadəsini daha rahat və düzgün öyrənməyə kömək edir. İkidilli tədris metodikası sayəsində şagirdlər həm Azərbaycan, həm də İngilis dilində qrammatikanı məntiqli şəkildə anlayır və tətbiq etməyi öyrənirlər. Dərslər real həyat nümunələri və praktik məşqlərlə zənginləşdirilir.',
+                icon: 'fas fa-comments',
+                benefits: [
+                    'İkidilli tədris',
+                    'Real həyat nümunələri',
+                    'Praktik məşqlər',
+                    'Məntiqli qrammatika öyrənmə',
+                    'Gündəlik dil istifadəsi'
+                ]
+            },
+            'school': {
+                title: 'Məktəb Dərslərinin Hazırlığı',
+                subtitle: 'Ev Tapşırıqları & Əlavə Sınaqlar',
+                price: '25',
+                description: 'Məktəb dərslərinə hazırlıq, ev tapşırıqlarının yerinə yetirilməsi və əlavə sınaqlarla biliklərin möhkəmləndirilməsi.',
+                fullDescription: 'Məktəb proqramına uyğun hazırlıq dərsləri şagirdlərin dərs mövzularını daha dərindən mənimsəməsinə kömək edir. Ev tapşırıqları birlikdə izah edilir, çətin mövzular sadə və anlaşılan formada açıqlanır. Əlavə sınaqlar və məşqlər vasitəsilə biliklər möhkəmləndirilir və imtahanlara hazırlıq daha güclü şəkildə aparılır.',
+                icon: 'fas fa-book-open',
+                benefits: [
+                    'Məktəb proqramına uyğun',
+                    'Ev tapşırıqlarına kömək',
+                    'Əlavə sınaq və məşqlər',
+                    'İmtahana hazırlıq',
+                    'Mövzuların dərindən öyrənilməsi'
+                ]
+            },
+            'worldview': {
+                title: 'Ümumi Dünya Görüşü',
+                subtitle: 'Əlavə Məlumat & Ümumi Bilik',
+                price: '20',
+                description: 'Ümumi dünya görüşü ilə bağlı əlavə məlumatların öyrədilməsi. Mədəniyyət, tarix, coğrafiya və aktual mövzular.',
+                fullDescription: 'Şagirdlərin ümumi dünya görüşünü genişləndirmək məqsədilə mədəniyyət, tarix, coğrafiya və aktual mövzular üzrə əlavə biliklər təqdim olunur. Bu dərslər uşaqların analitik düşünmə, müzakirə və öz fikrini ifadə etmə bacarıqlarını inkişaf etdirir. Təkcə dərs deyil, eyni zamanda dünyanı daha yaxşı anlamağa yönəlmiş maarifləndirici tədris mühitidir.',
+                icon: 'fas fa-globe-americas',
+                benefits: [
+                    'Ümumi dünya bilikləri',
+                    'Mədəniyyət və tarix',
+                    'Aktual mövzular',
+                    'Analitik düşüncənin inkişafı',
+                    'Müzakirə bacarıqları'
+                ]
+            }
+        };
+        
+        // Xidmət detalları səhifəsini açmaq
+        function openServiceDetail(serviceType) {
+            if (services[serviceType]) {
+                const service = services[serviceType];
+                const detailPage = document.getElementById('serviceDetailPage');
+                
+                // Məlumatları doldur
+                document.getElementById('serviceDetailTitle').textContent = service.title;
+                document.getElementById('serviceDetailSubtitle').textContent = service.subtitle;
+                document.getElementById('serviceDetailPrice').innerHTML = `${service.price} <span style="font-size: 2rem;">AZN</span>`;
+                document.getElementById('serviceDetailDescription').textContent = service.description;
+                document.getElementById('serviceDetailFullText').textContent = service.fullDescription;
+                
+                // İkonu dəyişdir
+                const iconElement = document.getElementById('serviceDetailIcon').querySelector('i');
+                iconElement.className = service.icon;
+                
+                // Faydaları doldur
+                const benefitsList = document.getElementById('serviceDetailBenefits');
+                benefitsList.innerHTML = '';
+                service.benefits.forEach(benefit => {
+                    const li = document.createElement('li');
+                    li.innerHTML = `<i class="fas fa-check-circle"></i> ${benefit}`;
+                    benefitsList.appendChild(li);
+                });
+                
+                // Səhifəni göstər
+                detailPage.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                
+                // WhatsApp formunu sıfırla
+                document.getElementById('whatsappFormDetails').reset();
+            }
+        }
+        
+        // Xidmət detalları səhifəsini bağlamaq
+        function closeServiceDetail() {
+            const detailPage = document.getElementById('serviceDetailPage');
+            detailPage.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+        
+        // WhatsApp form submission for service details page
+        document.getElementById('whatsappFormDetails').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const message = document.getElementById('clientMessage').value || '';
+            const serviceName = document.getElementById('serviceDetailTitle').textContent;
+            
+            // WhatsApp message format
+            const whatsappMessage = `Salam Sevinc müəllimə!%0A%0A${serviceName} üçün müraciət edirəm.%0A%0Aad: ${name}  %0ATelefon:  ${phone}%0AMesaj: ${message}`;
+            
+            // WhatsApp URL (nömrəni dəyişməyi unutmayın)
+            const whatsappUrl = `https://wa.me/994514300315?text=${whatsappMessage}`;
+            
+            // Open WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Clear form
+            this.reset();
+            
+            // Show success message
+            alert('WhatsApp tətbiqinə yönləndirilirsiniz. Mesajınızı göndərmək üçün "Göndər" düyməsini klikləyin.');
+        });
+        
+        // Scroll animations for cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate__fadeInUp');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all service cards
+        document.querySelectorAll('.service-card').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // General contact form submission
+        document.getElementById('generalContactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const phone = document.getElementById('contactPhone').value;
+            const message = document.getElementById('contactMessage').value;
+            
+            // WhatsApp message format
+            const whatsappMessage = `Salam Sevinc müəllimə!%0A%0AÜmumi müraciət.%0A%0AAd: ${name}%0AEmail: ${email}%0ATelefon: ${phone}%0AMesaj: ${message}`;
+            
+            // WhatsApp URL
+            const whatsappUrl = `https://wa.me/994514300315?text=${whatsappMessage}`;
+            
+            // Open WhatsApp
+            window.open(whatsappUrl, '_blank');
+            
+            // Clear form
+            this.reset();
+            
+            // Show success message
+            alert('WhatsApp tətbiqinə yönləndirilirsiniz. Mesajınızı göndərmək üçün "Göndər" düyməsini klikləyin.');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Mobil menyunu bağla
+                    if (window.innerWidth <= 768 && navLinks.classList.contains('active')) {
+                        toggleMobileMenu();
+                    }
+                }
+            });
+        });
+        
+        // Header background on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.boxShadow = '0 10px 40px rgba(0, 0, 0, 0.08)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.05)';
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+            }
+        });
+        
+        // Initialize animations on load
+        window.addEventListener('load', () => {
+            document.querySelectorAll('.service-card').forEach((card, index) => {
+                card.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+        
+        // Escape tuşu ilə detallar səhifəsini bağlamaq
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeServiceDetail();
+            }
+        });
+    </script>
+</body>
+</html>

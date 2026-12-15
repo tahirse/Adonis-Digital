@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bolt EFER Park | Taksi Park və Sürücü Əməkdaşlığı</title>
+<meta name="description" content="Bolt EFER Park ilə depozitsiz əməkdaşlıq, avtomobil və sürücü imkanları. Sertifikatın varsa, qazancını bizimlə artır.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://adonisdigital.pro/eferbolt.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bolt EFER Park — Taksi Park və Sürücü Əməkdaşlığı">
+<meta property="og:description" content="Sertifikatın varsa, avtomobil və depozitsiz əməkdaşlıq imkanları ilə qazancını artır.">
+<meta property="og:url" content="https://adonisdigital.pro/eferbolt.html">
+<meta property="og:image" content="https://adonisdigital.pro/assets/img/bolt.png">
+<meta property="og:locale" content="az_AZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0a0f0c;
+    --bg-soft: #0f1712;
+    --panel: #131d17;
+    --panel-2: #17221b;
+    --line: rgba(255,255,255,0.08);
+    --green: #34d17c;
+    --green-deep: #0f6b3f;
+    --green-glow: rgba(52,209,124,0.35);
+    --amber: #f2b705;
+    --white: #f4f7f4;
+    --muted: #9fb0a7;
+    --muted-2: #6f8177;
+    --radius: 18px;
+    --font-display: 'Sora', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-body);
+    line-height:1.5;
+    overflow-x:hidden;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  img, svg{display:block;max-width:100%;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  ::selection{background:var(--green); color:#06110a;}
+
+  /* ---------- ROAD LINE MOTIF (signature) ---------- */
+  .roadline{
+    position:relative;
+    height:3px;
+    width:100%;
+    background: repeating-linear-gradient(90deg, var(--green) 0 26px, transparent 26px 46px);
+    opacity:0.55;
+  }
+  .roadline.animate{ animation: roadmove 1.4s linear infinite; }
+  @keyframes roadmove{
+    from{ background-position-x:0; }
+    to{ background-position-x:-72px; }
+  }
+
+  /* ---------- LAYOUT WRAPPERS ---------- */
+  .wrap{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 24px;
+  }
+  section{position:relative;}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:sticky; top:0; z-index:50;
+    background: rgba(10,15,12,0.86);
+    backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px;
+    max-width:1180px; margin:0 auto;
+  }
+  .logo{
+    display:flex; align-items:center; gap:10px;
+    font-family:var(--font-display); font-weight:800; font-size:1.05rem;
+    letter-spacing:-0.01em;
+  }
+  .logo .mark{
+    width:36px;height:36px;border-radius:10px;
+    background: linear-gradient(155deg, var(--green) 0%, var(--green-deep) 100%);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow: 0 4px 18px var(--green-glow);
+    font-family:var(--font-display); font-weight:800; color:#06110a; font-size:1.05rem;
+  }
+  .logo small{
+    display:block; color:var(--muted); font-family:var(--font-body); font-weight:500; font-size:0.66rem; letter-spacing:0.06em; text-transform:uppercase; margin-top:2px;
+  }
+  .nav-cta{
+    display:flex; align-items:center; gap:14px;
+  }
+  .nav-phone{
+    display:none;
+    color:var(--muted); font-size:0.88rem; font-family:var(--font-mono);
+  }
+  @media(min-width:720px){ .nav-phone{display:block;} }
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:12px 22px;
+    border-radius:999px;
+    font-weight:700; font-size:0.92rem;
+    border:1px solid transparent;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{
+    background: linear-gradient(155deg, var(--green) 0%, #22a862 100%);
+    color:#06110a;
+    box-shadow: 0 6px 20px var(--green-glow);
+  }
+  .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 10px 28px var(--green-glow); }
+  .btn-ghost{
+    border:1px solid var(--line);
+    color:var(--white);
+    background:rgba(255,255,255,0.02);
+  }
+  .btn-ghost:hover{ border-color: var(--green); color:var(--green); }
+  .btn-sm{ padding:9px 16px; font-size:0.82rem; }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    padding:76px 0 60px;
+    position:relative;
+    background:
+      radial-gradient(ellipse 900px 480px at 82% -10%, rgba(52,209,124,0.16), transparent 60%),
+      radial-gradient(ellipse 700px 400px at 0% 100%, rgba(15,107,63,0.18), transparent 60%);
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1fr; gap:44px; align-items:center;
+  }
+  @media(min-width:960px){ .hero-grid{ grid-template-columns: 1.1fr 0.9fr; } }
+
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:var(--font-mono); font-size:0.74rem; letter-spacing:0.08em; text-transform:uppercase;
+    color: var(--green);
+    padding:6px 12px 6px 6px;
+    border:1px solid var(--green-deep);
+    border-radius:999px;
+    background:rgba(52,209,124,0.06);
+    margin-bottom:22px;
+  }
+  .eyebrow .dot{ width:8px;height:8px;border-radius:50%; background:var(--green); box-shadow:0 0 0 4px rgba(52,209,124,0.18); animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse{ 0%,100%{opacity:1;} 50%{opacity:0.35;} }
+
+  h1{
+    font-family:var(--font-display);
+    font-weight:800;
+    font-size: clamp(2.2rem, 5.6vw, 3.6rem);
+    line-height:1.06;
+    letter-spacing:-0.02em;
+  }
+  h1 .accent{ color:var(--green); }
+  .hero p.lead{
+    margin-top:20px;
+    font-size:1.08rem;
+    color:var(--muted);
+    max-width:52ch;
+  }
+  .hero-actions{ display:flex; flex-wrap:wrap; gap:14px; margin-top:32px; }
+
+  .hero-stats{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:0;
+    margin-top:44px;
+    border-top:1px solid var(--line);
+    padding-top:22px;
+  }
+  .hero-stats .stat{ padding-right:14px; }
+  .hero-stats .stat b{
+    display:block; font-family:var(--font-display); font-size:1.5rem; font-weight:800; color:var(--white);
+  }
+  .hero-stats .stat span{ color:var(--muted-2); font-size:0.78rem; }
+
+  /* Hero visual: stylized car card */
+  .hero-visual{
+    position:relative;
+    border-radius:24px;
+    padding:2px;
+    background: linear-gradient(160deg, rgba(52,209,124,0.5), rgba(52,209,124,0) 40%);
+  }
+  .hero-visual-inner{
+    background: linear-gradient(175deg, var(--panel) 0%, var(--bg-soft) 100%);
+    border-radius:22px;
+    padding:30px 26px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-visual-inner::before{
+    content:"";
+    position:absolute; inset:auto -20% -40% -20%;
+    height:60%;
+    background: radial-gradient(ellipse at center, var(--green-glow), transparent 70%);
+    filter: blur(10px);
+    opacity:0.5;
+  }
+  .plate{
+    display:flex; align-items:center; justify-content:space-between;
+    font-family:var(--font-mono); font-size:0.78rem; color:var(--muted);
+    margin-bottom:18px;
+  }
+  .plate .badge{
+    background:var(--green); color:#06110a; font-weight:700;
+    padding:4px 10px; border-radius:6px; font-size:0.72rem; letter-spacing:0.04em;
+  }
+  .car-svg{ width:100%; height:auto; position:relative; z-index:1; }
+
+  .gauge-card{
+    margin-top:22px;
+    display:flex; align-items:center; gap:16px;
+    background:rgba(255,255,255,0.03);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:16px;
+  }
+  .gauge{
+    width:64px; height:64px; flex-shrink:0;
+  }
+  .gauge-text b{ display:block; font-family:var(--font-display); font-size:1.15rem; }
+  .gauge-text span{ color:var(--muted); font-size:0.8rem; }
+
+  /* ---------- SECTION HEADS ---------- */
+  .section-pad{ padding:70px 0; }
+  .section-head{ max-width:640px; margin-bottom:44px; }
+  .section-head .eyebrow{ margin-bottom:16px; }
+  .section-head h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size: clamp(1.7rem, 3.6vw, 2.4rem);
+    letter-spacing:-0.015em;
+  }
+  .section-head p{ color:var(--muted); margin-top:14px; font-size:1rem; }
+
+  /* ---------- STEPS (necə işləyir) ---------- */
+  .steps{ display:grid; grid-template-columns:1fr; gap:0; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; }
+  @media(min-width:820px){ .steps{ grid-template-columns:repeat(3,1fr); } }
+  .step{
+    padding:32px 28px;
+    background:var(--panel);
+    position:relative;
+    border-bottom:1px solid var(--line);
+  }
+  @media(min-width:820px){
+    .step{ border-bottom:none; border-right:1px solid var(--line); }
+    .step:last-child{ border-right:none; }
+  }
+  .step:last-child{ border-bottom:none; }
+  .step .num{
+    font-family:var(--font-mono); color:var(--green); font-size:0.8rem; letter-spacing:0.05em;
+    margin-bottom:14px; display:block;
+  }
+  .step h3{ font-family:var(--font-display); font-size:1.15rem; font-weight:700; margin-bottom:10px; }
+  .step p{ color:var(--muted); font-size:0.92rem; }
+
+  /* ---------- FEATURES GRID ---------- */
+  .features{ display:grid; grid-template-columns:1fr; gap:14px; }
+  @media(min-width:640px){ .features{ grid-template-columns:repeat(2,1fr); } }
+  @media(min-width:960px){ .features{ grid-template-columns:repeat(3,1fr); } }
+  .feature{
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:24px;
+    transition: border-color .18s ease, transform .18s ease;
+  }
+  .feature:hover{ border-color: var(--green-deep); transform: translateY(-3px); }
+  .feature .icon{
+    width:42px; height:42px; border-radius:12px;
+    background:rgba(52,209,124,0.1);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--green); margin-bottom:16px;
+  }
+  .feature h3{ font-family:var(--font-display); font-size:1.02rem; font-weight:700; margin-bottom:8px; }
+  .feature p{ color:var(--muted); font-size:0.88rem; }
+
+  /* ---------- PLANS ---------- */
+  .plans{ display:grid; grid-template-columns:1fr; gap:20px; }
+  @media(min-width:800px){ .plans{ grid-template-columns:1fr 1fr; } }
+  .plan-card{
+    background: linear-gradient(175deg, var(--panel-2) 0%, var(--panel) 100%);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:32px;
+    position:relative;
+  }
+  .plan-card.highlight{ border-color:var(--green-deep); box-shadow:0 0 0 1px var(--green-deep), 0 20px 50px -20px var(--green-glow); }
+  .plan-card .tag{
+    position:absolute; top:-12px; right:24px;
+    background:var(--green); color:#06110a; font-weight:700; font-size:0.7rem;
+    padding:5px 12px; border-radius:999px; letter-spacing:0.03em;
+  }
+  .plan-card h3{ font-family:var(--font-display); font-size:1.3rem; font-weight:800; margin-bottom:6px; }
+  .plan-card .figure{ font-family:var(--font-display); font-size:2.1rem; font-weight:800; color:var(--green); margin:14px 0 4px; }
+  .plan-card .figure span{ font-size:0.95rem; color:var(--muted); font-weight:500; }
+  .plan-card ul{ list-style:none; margin-top:18px; display:flex; flex-direction:column; gap:10px; }
+  .plan-card li{ display:flex; gap:10px; font-size:0.9rem; color:var(--muted); align-items:flex-start; }
+  .plan-card li svg{ flex-shrink:0; margin-top:2px; color:var(--green); }
+
+  /* ---------- REQUIREMENTS BAR ---------- */
+  .req-bar{
+    display:flex; flex-wrap:wrap; gap:14px 30px;
+    padding:24px 28px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:16px;
+  }
+  .req-bar .item{ display:flex; align-items:center; gap:10px; font-size:0.9rem; color:var(--muted); }
+  .req-bar .item svg{ color:var(--amber); flex-shrink:0; }
+
+  /* ---------- FORM ---------- */
+  .form-section{
+    background: radial-gradient(ellipse 800px 400px at 50% 0%, rgba(52,209,124,0.1), transparent 60%);
+  }
+  .form-shell{
+    display:grid; grid-template-columns:1fr; gap:0;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:24px;
+    overflow:hidden;
+  }
+  @media(min-width:960px){ .form-shell{ grid-template-columns: 0.85fr 1.15fr; } }
+
+  .form-aside{
+    padding:40px 34px;
+    background: linear-gradient(175deg, var(--green-deep) 0%, #0a2f1e 100%);
+    position:relative;
+    overflow:hidden;
+  }
+  .form-aside::after{
+    content:""; position:absolute; inset:0;
+    background: repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0 2px, transparent 2px 40px);
+    opacity:0.5;
+  }
+  .form-aside h3{ font-family:var(--font-display); font-size:1.5rem; font-weight:800; margin-bottom:14px; position:relative; }
+  .form-aside p{ color:rgba(244,247,244,0.82); font-size:0.94rem; margin-bottom:26px; position:relative; }
+  .form-aside .aside-list{ display:flex; flex-direction:column; gap:16px; position:relative; }
+  .form-aside .aside-list div{ display:flex; gap:12px; align-items:flex-start; font-size:0.88rem; color:rgba(244,247,244,0.9); }
+  .form-aside .aside-list svg{ flex-shrink:0; color:var(--white); margin-top:2px; }
+
+  .form-main{ padding:40px 34px; }
+  .form-main h3{ font-family:var(--font-display); font-size:1.3rem; font-weight:700; margin-bottom:6px; }
+  .form-main > p{ color:var(--muted); font-size:0.9rem; margin-bottom:28px; }
+
+  .field{ margin-bottom:18px; }
+  .field label{
+    display:block; font-size:0.8rem; color:var(--muted); margin-bottom:8px; font-weight:500;
+  }
+  .field input[type="text"], .field input[type="tel"], .field select{
+    width:100%;
+    background: var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:13px 14px;
+    color:var(--white);
+    font-family:var(--font-body);
+    font-size:0.94rem;
+    transition: border-color .15s ease, box-shadow .15s ease;
+  }
+  .field input:focus, .field select:focus{
+    outline:none; border-color:var(--green); box-shadow: 0 0 0 3px rgba(52,209,124,0.18);
+  }
+  .field select{ appearance:none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%239fb0a7' stroke-width='2'><polyline points='6 9 12 15 18 9'/></svg>"); background-repeat:no-repeat; background-position:right 14px center; padding-right:36px; }
+
+  .row-2{ display:grid; grid-template-columns:1fr; gap:16px; }
+  @media(min-width:560px){ .row-2{ grid-template-columns:1fr 1fr; } }
+
+  .choice-group{ display:flex; gap:10px; flex-wrap:wrap; }
+  .choice{
+    flex:1; min-width:120px;
+    border:1px solid var(--line);
+    background:var(--bg-soft);
+    border-radius:10px;
+    padding:12px 14px;
+    text-align:center;
+    font-size:0.86rem;
+    color:var(--muted);
+    cursor:pointer;
+    transition: all .15s ease;
+    position:relative;
+  }
+  .choice input{ position:absolute; opacity:0; inset:0; cursor:pointer; }
+  .choice.active{ border-color:var(--green); color:var(--white); background:rgba(52,209,124,0.1); }
+  .choice.active::before{ content:"✓"; color:var(--green); margin-right:6px; font-weight:700; }
+
+  .field-hint{ font-size:0.76rem; color:var(--muted-2); margin-top:6px; }
+  .field-note{
+    font-size:0.82rem; color:var(--amber); margin-top:10px; display:none;
+    background:rgba(242,183,5,0.08); border:1px solid rgba(242,183,5,0.25); padding:10px 12px; border-radius:8px;
+  }
+  .field-note.show{ display:block; }
+
+  .submit-row{ margin-top:26px; display:flex; flex-direction:column; gap:12px; }
+  .submit-btn{
+    width:100%; padding:15px; border-radius:12px; font-size:1rem;
+    background: linear-gradient(155deg, var(--green) 0%, #22a862 100%);
+    color:#06110a; font-weight:800; font-family:var(--font-display);
+    box-shadow: 0 8px 24px var(--green-glow);
+    border:none; display:flex; align-items:center; justify-content:center; gap:10px;
+    transition: transform .15s ease;
+  }
+  .submit-btn:hover{ transform:translateY(-2px); }
+  .submit-hint{ text-align:center; color:var(--muted-2); font-size:0.78rem; }
+
+  .error-msg{ color:#ff8a8a; font-size:0.78rem; margin-top:6px; display:none; }
+  .field.invalid input, .field.invalid select{ border-color:#ff8a8a; }
+  .field.invalid .error-msg{ display:block; }
+
+  /* ---------- FAQ / CTA STRIP ---------- */
+  .cta-strip{
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:24px;
+    background: linear-gradient(120deg, var(--green-deep), #0a2f1e);
+    border-radius:24px;
+    padding:40px 36px;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-strip::before{
+    content:""; position:absolute; right:-60px; top:-60px; width:220px; height:220px; border-radius:50%;
+    background: radial-gradient(circle, rgba(52,209,124,0.4), transparent 70%); filter:blur(10px);
+  }
+  .cta-strip h3{ font-family:var(--font-display); font-size:1.5rem; font-weight:800; position:relative; }
+  .cta-strip p{ color:rgba(244,247,244,0.82); margin-top:8px; position:relative; }
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    border-top:1px solid var(--line);
+    padding:44px 0 30px;
+  }
+  .footer-inner{
+    display:flex; flex-wrap:wrap; justify-content:space-between; gap:26px; align-items:flex-start;
+  }
+  .footer-brand p{ color:var(--muted-2); font-size:0.84rem; margin-top:10px; max-width:32ch; }
+  .footer-contact{ display:flex; flex-direction:column; gap:10px; }
+  .footer-contact a{ display:flex; align-items:center; gap:10px; font-size:0.92rem; color:var(--muted); transition:color .15s; }
+  .footer-contact a:hover{ color:var(--green); }
+  .footer-bottom{
+    margin-top:36px; padding-top:20px; border-top:1px solid var(--line);
+    display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px;
+    font-size:0.78rem; color:var(--muted-2);
+  }
+
+  /* ---------- WHATSAPP FLOATING ---------- */
+  .wa-float{
+    position:fixed; bottom:22px; right:22px; z-index:60;
+    width:58px; height:58px; border-radius:50%;
+    background: linear-gradient(155deg, var(--green) 0%, #22a862 100%);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 8px 24px var(--green-glow);
+    animation: floatpulse 2.4s ease-in-out infinite;
+  }
+  @keyframes floatpulse{ 0%,100%{ box-shadow:0 8px 24px var(--green-glow);} 50%{ box-shadow:0 8px 34px var(--green-glow), 0 0 0 8px rgba(52,209,124,0.12);} }
+
+  /* focus visibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, .choice:focus-within{
+    outline:2px solid var(--green); outline-offset:2px;
+  }
+
+  /* reveal on scroll */
+  .reveal{ opacity:0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="mark">B</div>
+      <div>
+        Bolt EFER Park
+        <small>Depozitsiz əməkdaşlıq</small>
+      </div>
+    </div>
+    <div class="nav-cta">
+      <span class="nav-phone">+994 51 430 03 15</span>
+      <a href="#qeydiyyat" class="btn btn-primary btn-sm">Müraciət et</a>
+    </div>
+  </div>
+  <div class="roadline animate"></div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Bolt sertifikatı olanlar üçün</span>
+      <h1>Sükan sənin,<br><span class="accent">qazanc bizimlə.</span></h1>
+      <p class="lead">Bolt sertifikatın varsa, avtomobili biz veririk — depozit yoxdur. Şərti özün seç: sabit həftəlik plan, ya da gündəlik qazancın 55 faizi sənin.</p>
+      <div class="hero-actions">
+        <a href="#qeydiyyat" class="btn btn-primary">Qeydiyyatdan keç</a>
+        <a href="https://wa.me/994514300315" target="_blank" rel="noopener" class="btn btn-ghost">
+          WhatsApp ilə yaz
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>0 ₼</b><span>Depozit</span></div>
+        <div class="stat"><b>55%</b><span>Gündəlik qazancın sənin</span></div>
+        <div class="stat"><b>1 gün</b><span>Bazar günü istirahət</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-visual-inner">
+        <div class="plate">
+          <span>EFER · BOLT PARK</span>
+          <span class="badge">DEPOZİTSİZ</span>
+        </div>
+        <svg class="car-svg" viewBox="0 0 480 220" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="240" cy="196" rx="190" ry="12" fill="rgba(52,209,124,0.12)"/>
+          <path d="M40 150 Q60 95 130 88 L165 60 Q200 42 260 42 L320 60 Q365 70 400 100 L440 108 Q456 120 452 148 L438 154 Q420 158 400 154 Q396 176 372 176 Q348 176 344 154 L180 154 Q176 176 152 176 Q128 176 124 154 L60 154 Q40 154 40 150Z" fill="#101a14" stroke="#34d17c" stroke-width="1.5"/>
+          <path d="M172 92 L200 62 Q222 50 258 50 L296 62 L318 92 Z" fill="#0a2f1e" stroke="#34d17c" stroke-width="1.2"/>
+          <line x1="245" y1="52" x2="245" y2="90" stroke="#34d17c" stroke-width="1.2"/>
+          <circle cx="152" cy="176" r="24" fill="#0a0f0c" stroke="#34d17c" stroke-width="2"/>
+          <circle cx="152" cy="176" r="9" fill="#34d17c"/>
+          <circle cx="372" cy="176" r="24" fill="#0a0f0c" stroke="#34d17c" stroke-width="2"/>
+          <circle cx="372" cy="176" r="9" fill="#34d17c"/>
+          <rect x="62" y="130" width="46" height="10" rx="3" fill="#34d17c"/>
+          <circle cx="424" cy="120" r="5" fill="#f2b705"/>
+        </svg>
+        <div class="gauge-card">
+          <svg class="gauge" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="10"/>
+            <circle cx="50" cy="50" r="42" fill="none" stroke="#34d17c" stroke-width="10" stroke-linecap="round"
+              stroke-dasharray="264" stroke-dashoffset="119" transform="rotate(-90 50 50)"/>
+            <text x="50" y="56" text-anchor="middle" font-family="Sora" font-size="20" font-weight="800" fill="#f4f7f4">55%</text>
+          </svg>
+          <div class="gauge-text">
+            <b>Sənin payın</b>
+            <span>Gündəlik qazancın 55 faizi — heç bir gizli kəsinti yoxdur.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="roadline"></div>
+
+<!-- ============ NECƏ İŞLƏYİR ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> 3 addım</span>
+      <h2>Necə başlayacaqsan</h2>
+      <p>Proses sadədir — sertifikatını göstər, şərtini seç, avtomobili götür və həmin gün işə çıx.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <span class="num">01</span>
+        <h3>Müraciət et</h3>
+        <p>Aşağıdakı formu doldur: sürücülük stajın, sertifikat statusun və şəxsi avtomobilin olub-olmadığını qeyd et.</p>
+      </div>
+      <div class="step">
+        <span class="num">02</span>
+        <h3>Şərtini seç</h3>
+        <p>Sabit həftəlik <b style="color:#fff">Plan</b>, ya da gündəlik qazancın <b style="color:#fff">55 faizi</b> — sənə uyğun olanı özün müəyyən edirsən.</p>
+      </div>
+      <div class="step">
+        <span class="num">03</span>
+        <h3>Sükan arxasına keç</h3>
+        <p>Depozitsiz, yeni avtomobillə eyni gün işə başla. Hər bazar günü istirahət sənin haqqındır.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÜSTÜNLÜKLƏR ============ -->
+<section class="section-pad" style="background:var(--bg-soft);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Üstünlüklər</span>
+      <h2>Niyə EFER Bolt Park</h2>
+    </div>
+    <div class="features reveal">
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2"/></svg></div>
+        <h3>Tam depozitsiz</h3>
+        <p>Heç bir ilkin ödəniş və ya girov tələb olunmur — sertifikatınla birbaşa işə başlayırsan.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+        <h3>Yeni avtomobillər</h3>
+        <p>Park daim yenilənir — texniki baxımdan keçmiş, rahat və etibarlı avtomobillərlə işləyirsən.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+        <h3>Şəffaf əməkdaşlıq</h3>
+        <p>Şərtlər əvvəldən aydındır, gizli kəsinti yoxdur, ödənişlər vaxtında həyata keçirilir.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Hər bazar günü istirahət</h3>
+        <p>İş rejimi düşünülüb — həftədə bir gün fasilə standart şərtimizdir.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9V5a2 2 0 0 0-2-2 2 2 0 0 0-2 2v9"/><path d="M14 9h4a2 2 0 0 1 2 2v2a7 7 0 0 1-7 7H9a5 5 0 0 1-5-5v-1"/></svg></div>
+        <h3>Operativ dəstək</h3>
+        <p>Sual və problemlərin üçün komandamız tez cavab verir, WhatsApp üzərindən əlaqə saxlaya bilərsən.</p>
+      </div>
+      <div class="feature">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+        <h3>Sürətli qeydiyyat</h3>
+        <p>Formu doldur, məlumatların WhatsApp vasitəsilə birbaşa komandamıza çatır — cavab eyni gün.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ŞƏRTLƏR ============ -->
+<section class="section-pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Şərtimizi siz seçin</span>
+      <h2>Sənə hansı uyğundur?</h2>
+      <p>İki fərqli iş modeli təklif edirik — ehtiyacına görə formda seçim edə bilərsən.</p>
+    </div>
+    <div class="plans reveal">
+      <div class="plan-card">
+        <h3>Plan</h3>
+        <div class="figure">Sabit <span>həftəlik ödəniş</span></div>
+        <p style="color:var(--muted); font-size:0.9rem;">Qazancından asılı olmayaraq əvvəlcədən razılaşdırılmış sabit məbləği ödəyirsən, qalan qazanc tamamilə sənindir.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Sabit və proqnozlaşdırıla bilən xərc</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Yüksək tempolu sürücülər üçün əlverişli</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Depozitsiz başlanğıc</li>
+        </ul>
+      </div>
+      <div class="plan-card highlight">
+        <span class="tag">Populyar</span>
+        <h3>55% Faiz</h3>
+        <div class="figure">55<span>% qazancın sənin</span></div>
+        <p style="color:var(--muted); font-size:0.9rem;">Gündəlik qazancının 55 faizi birbaşa sənə qalır — sabit ödəniş yoxdur, risk paylaşılır.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Sabit xərc riski yoxdur</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Çevik iş qrafiki üçün uyğundur</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Şəffaf hesabat, vaxtında ödəniş</li>
+        </ul>
+      </div>
+    </div>
+
+    <div style="height:24px"></div>
+
+    <div class="req-bar reveal">
+      <div class="item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        Bolt sürücülük sertifikatı mütləqdir
+      </div>
+      <div class="item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        Minimum sürücülük stajı tələb olunur
+      </div>
+      <div class="item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="12" rx="2"/></svg>
+        Şəxsi avtomobil olmasa belə iştirak mümkündür
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="roadline"></div>
+
+<!-- ============ QEYDİYYAT FORM ============ -->
+<section class="section-pad form-section" id="qeydiyyat">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span> Qeydiyyat</span>
+      <h2>Müraciətini göndər</h2>
+      <p>Formu doldur — məlumatların birbaşa WhatsApp üzərindən komandamıza yönləndiriləcək.</p>
+    </div>
+
+    <div class="form-shell reveal">
+      <div class="form-aside">
+        <h3>Sertifikatın varsa,<br>vaxt itirmə.</h3>
+        <p>Formu 1 dəqiqəyə doldur, biz sənə uyğun avtomobili və şərti təklif edək.</p>
+        <div class="aside-list">
+          <div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Formu göndərəndə WhatsApp açılır, müraciətin dərhal bizə çatır.</span>
+          </div>
+          <div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <span>Cavab müddəti: adətən eyni iş günü ərzində.</span>
+          </div>
+          <div>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+            <span>Bütün məlumatların yalnız qeydiyyat məqsədilə istifadə olunur.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-main">
+        <h3>Sürücü məlumatları</h3>
+        <p>Bütün sahələri doldur ki, sənə düzgün təklifi hazırlaya bilək.</p>
+
+        <form id="driverForm" novalidate>
+          <div class="row-2">
+            <div class="field" id="f-name">
+              <label for="fullname">Ad və Soyad</label>
+              <input type="text" id="fullname" name="fullname" placeholder="Məs: Kamran Əliyev" required>
+              <span class="error-msg">Zəhmət olmasa ad və soyadını daxil et.</span>
+            </div>
+            <div class="field" id="f-phone">
+              <label for="phone">Əlaqə nömrəsi</label>
+              <input type="tel" id="phone" name="phone" placeholder="050 123 45 67" required>
+              <span class="error-msg">Düzgün telefon nömrəsi daxil et.</span>
+            </div>
+          </div>
+
+          <div class="row-2">
+            <div class="field" id="f-exp">
+              <label for="experience">Sürücülük stajı</label>
+              <select id="experience" name="experience" required>
+                <option value="" disabled selected>Seç</option>
+                <option value="1 ildən az">1 ildən az</option>
+                <option value="1-3 il">1–3 il</option>
+                <option value="3-5 il">3–5 il</option>
+                <option value="5 ildən çox">5 ildən çox</option>
+              </select>
+              <span class="error-msg">Sürücülük stajını seç.</span>
+            </div>
+            <div class="field" id="f-cert">
+              <label for="cert">Bolt sertifikatın varmı?</label>
+              <select id="cert" name="cert" required>
+                <option value="" disabled selected>Seç</option>
+                <option value="Var">Var</option>
+                <option value="Yoxdur">Yoxdur, amma maraqlanıram</option>
+              </select>
+              <span class="error-msg">Bu sahəni seç.</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Şəxsi avtomobilin varmı?</label>
+            <div class="choice-group" id="ownGroup">
+              <label class="choice" data-value="Var">
+                <input type="radio" name="owncar" value="Var">
+                Bəli, var
+              </label>
+              <label class="choice" data-value="Yoxdur">
+                <input type="radio" name="owncar" value="Yoxdur">
+                Yoxdur
+              </label>
+            </div>
+          </div>
+          <div class="field-note" id="ownNote">Şəxsi avtomobilin olmasa da problem deyil — biz sənə park daxilindən avtomobil təqdim edirik.</div>
+
+          <div class="field" style="margin-top:18px;">
+            <label>Hansı şərt sənə uyğundur?</label>
+            <div class="choice-group" id="planGroup">
+              <label class="choice" data-value="Plan (sabit həftəlik)">
+                <input type="radio" name="plan" value="Plan (sabit həftəlik)">
+                Plan
+              </label>
+              <label class="choice" data-value="55% Faiz">
+                <input type="radio" name="plan" value="55% Faiz">
+                55% Faiz
+              </label>
+              <label class="choice" data-value="Hələ qərar verməmişəm">
+                <input type="radio" name="plan" value="Hələ qərar verməmişəm">
+                Hələ bilmirəm
+              </label>
+            </div>
+          </div>
+
+          <div class="field-note" id="certNote">Qeyd: Bolt sertifikatın hazırda yoxdursa, müraciətini yenə göndərə bilərsən — komandamız sənə sertifikat prosesi haqqında məlumat verəcək.</div>
+
+          <div class="submit-row">
+            <button type="submit" class="submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+              WhatsApp ilə müraciət et
+            </button>
+            <span class="submit-hint">Göndər düyməsinə basdıqda WhatsApp açılır və məlumatların +994 51 430 03 15 nömrəsinə yönləndirilir.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA STRIP ============ -->
+<section class="section-pad" style="padding-top:0;">
+  <div class="wrap">
+    <div class="cta-strip reveal">
+      <div>
+        <h3>Sertifikatın varsa, tələsmə — bugün başla.</h3>
+        <p>Sürücülük sertifikatı olan hər kəs müraciət edə bilər. Cavabımız eyni gün ərzindədir.</p>
+      </div>
+      <a href="https://wa.me/994514300315" target="_blank" rel="noopener" class="btn btn-primary">Birbaşa WhatsApp yaz</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo"><div class="mark">B</div><div>Bolt EFER Park<small>Depozitsiz əməkdaşlıq</small></div></div>
+        <p>Bolt sürücüləri üçün depozitsiz, şəffaf və sürətli əməkdaşlıq platforması. Baku, Azərbaycan.</p>
+      </div>
+      <div class="footer-contact">
+        <a href="https://wa.me/994514300315" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+          +994 51 430 03 15
+        </a>
+        <a href="#qeydiyyat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+          Onlayn qeydiyyat formu
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bolt EFER Park. Bütün hüquqlar qorunur.</span>
+      <span>#baku #azerbaijan #bolt #efer</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/994514300315" target="_blank" rel="noopener" aria-label="WhatsApp ilə yaz">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#06110a" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.68 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0 1 22 16.92z"/></svg>
+</a>
+
+<script>
+(function(){
+  const WA_NUMBER = "994514300315";
+
+  // ---- choice group toggle (radio -> active class) ----
+  document.querySelectorAll('.choice-group').forEach(function(group){
+    group.querySelectorAll('.choice').forEach(function(choice){
+      choice.addEventListener('click', function(){
+        group.querySelectorAll('.choice').forEach(function(c){ c.classList.remove('active'); });
+        choice.classList.add('active');
+        choice.querySelector('input').checked = true;
+        handleBusinessLogic();
+      });
+    });
+  });
+
+  function handleBusinessLogic(){
+    const ownVal = document.querySelector('#ownGroup input:checked');
+    const certSel = document.getElementById('cert');
+    const ownNote = document.getElementById('ownNote');
+    const certNote = document.getElementById('certNote');
+
+    ownNote.classList.toggle('show', !!ownVal && ownVal.value === 'Yoxdur');
+    certNote.classList.toggle('show', certSel.value === 'Yoxdur');
+  }
+
+  document.getElementById('cert').addEventListener('change', handleBusinessLogic);
+
+  // ---- validation ----
+  function setInvalid(fieldId, invalid){
+    const el = document.getElementById(fieldId);
+    if(el) el.classList.toggle('invalid', invalid);
+  }
+
+  function isValidPhone(v){
+    const digits = v.replace(/\D/g,'');
+    return digits.length >= 9;
+  }
+
+  document.getElementById('driverForm').addEventListener('submit', function(e){
+    e.preventDefault();
+
+    const fullname = document.getElementById('fullname').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const experience = document.getElementById('experience').value;
+    const cert = document.getElementById('cert').value;
+    const owncarEl = document.querySelector('input[name="owncar"]:checked');
+    const planEl = document.querySelector('input[name="plan"]:checked');
+
+    let valid = true;
+
+    setInvalid('f-name', fullname.length < 3);
+    if(fullname.length < 3) valid = false;
+
+    setInvalid('f-phone', !isValidPhone(phone));
+    if(!isValidPhone(phone)) valid = false;
+
+    setInvalid('f-exp', !experience);
+    if(!experience) valid = false;
+
+    setInvalid('f-cert', !cert);
+    if(!cert) valid = false;
+
+    if(!valid){
+      const firstInvalid = document.querySelector('.field.invalid');
+      if(firstInvalid) firstInvalid.scrollIntoView({behavior:'smooth', block:'center'});
+      return;
+    }
+
+    const owncar = owncarEl ? owncarEl.value : 'Qeyd olunmayıb';
+    const plan = planEl ? planEl.value : 'Qeyd olunmayıb';
+
+    const lines = [
+      "Salam, Bolt EFER Park üçün müraciət göndərirəm:",
+      "Ad Soyad: " + fullname,
+      "Telefon: " + phone,
+      "Sürücülük stajı: " + experience,
+      "Bolt sertifikatı: " + cert,
+      "Şəxsi avtomobil: " + owncar,
+      "Seçilən şərt: " + plan
+    ];
+
+    const message = encodeURIComponent(lines.join("\n"));
+    const url = "https://wa.me/" + WA_NUMBER + "?text=" + message;
+    window.open(url, "_blank", "noopener");
+  });
+
+  // ---- scroll reveal ----
+  const observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(function(el){ observer.observe(el); });
+})();
+</script>
+
+</body>
+</html>
