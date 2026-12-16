@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adonis Watch</title>
+<meta name="claude:search" content="Adonis Watch is a watch boutique storefront written in Azerbaijani. Visitors see a live analog watch in the hero, browse watch cards, open a details dialog for each model and order through WhatsApp with a prefilled message. Forest green and brass look. Also known as saat mağazası, watch shop, online catalog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a forest-green hero built around a live analog watch showing Baku time, then a catalog of dial-plate cards. Brass is decoration, WhatsApp green is the action colour. */
+:root{--ink:#0F1412;--forest:#0C3B2E;--forest2:#082519;--brass:#B98C3C;--brass-d:#7A561A;--paper:#EEF0EC;--card:#F8F9F6;--line:rgba(15,20,18,.13);--muted:#53605A;--wa:#25D366;--f-body:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;color-scheme:light}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(238,240,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:30px;height:30px;flex:none}
+.brand b{font:800 17px/1 var(--f-body);font-stretch:125%;letter-spacing:.16em}
+.brand i{font:500 11px/1 var(--f-mono);font-style:normal;letter-spacing:.18em;color:var(--brass-d);align-self:flex-end;padding-bottom:1px}
+.nav{margin-left:auto;display:flex;gap:26px}
+.nav a{font:500 14px/1 var(--f-body);text-decoration:none;color:var(--muted);padding:8px 0}
+.nav a:hover{color:var(--ink)}
+.btn-wa{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#06210f;font:700 14px/1 var(--f-body);text-decoration:none;padding:11px 16px;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn-wa:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(37,211,102,.35)}
+.btn-wa svg{width:18px;height:18px}
+@media (max-width:720px){.nav{display:none}.btn-wa{margin-left:auto}}
+</style>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="Adonis Watch, əsas səhifə">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#0C3B2E" stroke-width="2"/><g stroke="#B98C3C" stroke-width="2" stroke-linecap="round"><path d="M16 4.5v3M27.5 16h-3M16 27.5v-3M4.5 16h3"/></g><path d="M16 16V9M16 16l5 3" stroke="#0C3B2E" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+      <b>ADONIS</b><i>WATCH</i>
+    </a>
+    <nav class="nav" aria-label="Əsas menyu">
+      <a href="#kolleksiya">Kolleksiya</a>
+      <a href="#sifaris">Necə sifariş edim</a>
+      <a href="#elaqe">Əlaqə</a>
+    </nav>
+    <a class="btn-wa" data-wa-general href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="-1 -1 26 26"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+</svg>
+
+<style>
+.hero{background:var(--forest);color:#F1EFE6;overflow:hidden;position:relative}
+.hero-in{max-width:1200px;margin:0 auto;padding:56px 20px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:center}
+.clock{display:inline-flex;align-items:center;gap:10px;font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:#CFC3A0;border:1px solid rgba(207,195,160,.35);padding:9px 13px;border-radius:999px}
+.clock i{width:7px;height:7px;border-radius:50%;background:var(--brass);animation:blink 1s steps(2,jump-none) infinite}
+@keyframes blink{50%{opacity:.25}}
+.clock b{font-weight:500;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+.hero h1{margin-top:26px;font:800 clamp(44px,7.4vw,92px)/.96 var(--f-body);font-stretch:118%;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p.lead{margin-top:22px;max-width:46ch;font-size:18px;color:#D6D9CF}
+.hero-cta{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:9px;font:700 15px/1 var(--f-body);text-decoration:none;padding:15px 22px;border-radius:999px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-brass{background:var(--brass);color:#1d1404}
+.btn-brass:hover{background:#CDA04C}
+.btn-line{border:1px solid rgba(241,239,230,.45);color:#F1EFE6}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-line svg{width:19px;height:19px;color:var(--wa)}
+.stage{position:relative;width:min(100%,430px);margin:0 auto -96px;aspect-ratio:200/260}
+.stage::before{content:"";position:absolute;left:50%;top:50%;width:128%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:repeating-conic-gradient(from -.3deg,rgba(207,195,160,.55) 0 .6deg,transparent .6deg 6deg);-webkit-mask:radial-gradient(circle,transparent 62%,#000 62.4%,#000 66%,transparent 66.4%);mask:radial-gradient(circle,transparent 62%,#000 62.4%,#000 66%,transparent 66.4%)}
+.stage::after{content:"";position:absolute;left:50%;top:50%;width:90%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(185,140,60,.28),transparent 68%)}
+.stage svg{position:relative;z-index:1;width:100%;height:100%;display:block;filter:drop-shadow(0 26px 30px rgba(0,0,0,.45))}
+@media (max-width:860px){.hero-in{grid-template-columns:1fr;padding-top:36px}.stage{width:min(78%,340px);margin-bottom:-70px}}
+</style>
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <div class="clock"><i></i>Bakı vaxtı <b id="clk">--:--:--</b></div>
+      <h1>Vaxt sənə <em>yaraşanda.</em></h1>
+      <p class="lead">Adonis Watch: seçilmiş qol saatları. Modeli seç, bir toxunuşla WhatsApp-da sifariş et.</p>
+      <div class="hero-cta">
+        <a class="btn btn-brass" href="#kolleksiya">Kolleksiyaya bax</a>
+        <a class="btn btn-line" data-wa-general href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp-da yaz</a>
+      </div>
+    </div>
+    <div class="stage" id="heroWatch" role="img" aria-label="Bakı vaxtını göstərən canlı saat"></div>
+  </div>
+</section>
+
+<style>
+.strip{background:var(--card);border-bottom:1px solid var(--line);padding-top:96px;margin-top:0}
+.strip-in{max-width:1200px;margin:0 auto;padding:22px 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.strip-in div{display:flex;flex-direction:column;gap:2px}
+.strip-in b{font:700 15px/1.3 var(--f-body)}
+.strip-in span{font:400 14px/1.4 var(--f-body);color:var(--muted)}
+@media (max-width:720px){.strip{padding-top:82px}.strip-in{grid-template-columns:1fr;gap:14px}}
+</style>
+<section class="strip" aria-label="Üstünlüklər">
+  <div class="strip-in">
+    <div><b>Bir toxunuşla sifariş</b><span>Kartdakı WhatsApp düyməsi hazır mesajı açır.</span></div>
+    <div><b>Seçilmiş modellər</b><span>Klassik, idman və gündəlik saatlar bir yerdə.</span></div>
+    <div><b>Şəxsi məsləhət</b><span>Ölçü və qayış seçimini birbaşa yazışmada həll edirik.</span></div>
+  </div>
+</section>
+
+<style>
+.catalog{max-width:1200px;margin:0 auto;padding:72px 20px 24px}
+.cat-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px}
+.cat-head h2{font:800 clamp(32px,4.6vw,52px)/1 var(--f-body);font-stretch:115%;letter-spacing:-.02em}
+.cat-head small{display:block;margin-top:10px;font:500 12px/1.5 var(--f-mono);letter-spacing:.06em;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 14px/1 var(--f-body);padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#F1EFE6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(12,59,46,.14);border-color:rgba(12,59,46,.35)}
+.card-open{all:unset;display:block;width:100%;cursor:pointer;box-sizing:border-box}
+.card-open:focus-visible{outline:2px solid var(--brass);outline-offset:-3px;border-radius:20px}
+.plate{display:block;height:270px;background:radial-gradient(circle at 50% 42%,#FFFFFF 0%,#E6EAE4 72%);position:relative;overflow:hidden}
+.plate svg{position:absolute;left:50%;top:50%;height:112%;width:auto;transform:translate(-50%,-47%);transition:transform .35s;filter:drop-shadow(0 12px 14px rgba(15,20,18,.22))}
+.card:hover .plate svg{transform:translate(-50%,-49%) scale(1.04)}
+.ref{position:absolute;left:14px;top:14px;font:500 11px/1 var(--f-mono);letter-spacing:.12em;color:var(--muted)}
+.tag{position:absolute;right:14px;top:12px;font:600 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--brass-d);border:1px solid rgba(122,86,26,.35);padding:5px 8px;border-radius:999px;background:rgba(255,255,255,.6)}
+.info{display:block;padding:16px 18px 12px}
+.name{display:block;font:650 18px/1.2 var(--f-body);font-stretch:106%}
+.kind{display:block;margin-top:5px;font:500 11.5px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:14px;font:700 22px/1 var(--f-body);font-variant-numeric:tabular-nums}
+.price small{font:500 11px/1 var(--f-mono);letter-spacing:.1em;color:var(--muted)}
+.more{display:block;margin-top:8px;font:600 13px/1 var(--f-body);color:var(--forest)}
+.wa-mini{width:calc(100% - 36px);min-height:44px;margin:0 18px 18px;padding:0 14px;border-radius:999px;background:var(--wa);color:#06210f;display:flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font:700 13px/1 var(--f-body);box-shadow:0 6px 16px rgba(37,211,102,.3);transition:transform .2s,box-shadow .2s}
+.wa-mini:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(37,211,102,.42)}
+.wa-mini svg{display:block;width:21px;height:21px;flex:none;overflow:visible}
+.note{margin-top:22px;font:400 12px/1.5 var(--f-mono);color:var(--muted)}
+.empty{grid-column:1/-1;padding:40px 0;color:var(--muted)}
+</style>
+<main>
+<section class="catalog" id="kolleksiya">
+  <div class="cat-head">
+    <div>
+      <h2>Kolleksiya</h2>
+      <small id="count">08 model</small>
+    </div>
+    <div class="chips" role="group" aria-label="Kateqoriya filtri" id="chips">
+      <button class="chip" type="button" data-f="hamısı" aria-pressed="true">Hamısı</button>
+      <button class="chip" type="button" data-f="kişi" aria-pressed="false">Kişi</button>
+      <button class="chip" type="button" data-f="qadın" aria-pressed="false">Qadın</button>
+      <button class="chip" type="button" data-f="klassik" aria-pressed="false">Klassik</button>
+      <button class="chip" type="button" data-f="idman" aria-pressed="false">İdman</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note">Nümunə məhsullardır. Model adları, qiymətlər və texniki məlumatlar real məhsullarla əvəz olunacaq.</p>
+</section>
+
+<style>
+.steps{max-width:1200px;margin:0 auto;padding:64px 20px 80px}
+.steps h2{font:800 clamp(28px,4vw,44px)/1.05 var(--f-body);font-stretch:115%;letter-spacing:-.02em;margin-bottom:30px}
+.steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.steps li{border-top:2px solid var(--ink);padding-top:16px}
+.steps li span{font:500 13px/1 var(--f-mono);letter-spacing:.14em;color:var(--brass-d)}
+.steps li b{display:block;margin-top:14px;font:700 20px/1.2 var(--f-body)}
+.steps li p{margin-top:8px;color:var(--muted);max-width:34ch}
+@media (max-width:760px){.steps ol{grid-template-columns:1fr}}
+</style>
+<section class="steps" id="sifaris">
+  <h2>Necə sifariş edim?</h2>
+  <ol>
+    <li><span>01</span><b>Saatı seç</b><p>Kartı aç, ölçü və xüsusiyyətlərə bax.</p></li>
+    <li><span>02</span><b>WhatsApp düyməsinə bas</b><p>Model adı və qiymət artıq mesaja yazılmış olur. Göndərmək qalır.</p></li>
+    <li><span>03</span><b>Təsdiqi gözlə</b><p>Cavab yazırıq, çatdırılma və ödəniş şərtlərini razılaşdırırıq.</p></li>
+  </ol>
+</section>
+</main>
+
+<style>
+.foot{background:var(--forest2);color:#D6D9CF}
+.foot-in{max-width:1200px;margin:0 auto;padding:48px 20px 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:end}
+.foot h3{font:800 28px/1 var(--f-body);font-stretch:125%;letter-spacing:.14em;color:#F1EFE6}
+.foot p{margin-top:12px;max-width:40ch;color:#AEB7AF}
+.foot .tel{font:500 22px/1.2 var(--f-mono);color:#F1EFE6;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.foot .btn-wa{margin-top:14px}
+.legal{max-width:1200px;margin:0 auto;padding:16px 20px 28px;border-top:1px solid rgba(255,255,255,.1);font:400 12px/1.4 var(--f-mono);color:#8A968E}
+@media (max-width:720px){.foot-in{grid-template-columns:1fr}}
+</style>
+<footer class="foot" id="elaqe">
+  <div class="foot-in">
+    <div>
+      <h3>ADONIS WATCH</h3>
+      <p>Qol saatları mağazası. Sifariş və suallar üçün WhatsApp-da yaz.</p>
+    </div>
+    <div>
+      <div class="tel">051 430 03 15</div>
+      <a class="btn-wa" data-wa-general href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp ilə yaz</a>
+    </div>
+  </div>
+  <div class="legal">© 2026 Adonis Watch</div>
+</footer>
+
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#06210f;text-decoration:none;font:700 15px/1 var(--f-body);padding:15px 20px 15px 16px;border-radius:999px;box-shadow:0 10px 28px rgba(6,33,15,.35);transition:transform .2s}
+.fab:hover{transform:translateY(-2px)}
+.fab svg{width:24px;height:24px}
+@media (max-width:520px){.fab span{display:none}.fab{padding:15px}}
+</style>
+<a class="fab" data-wa-general href="#" target="_blank" rel="noopener" aria-label="WhatsApp ilə yaz"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Sifariş et</span></a>
+
+<style>
+dialog.md{border:0;padding:0;border-radius:24px;width:min(940px,calc(100% - 24px));max-height:calc(100% - 24px);background:var(--paper);color:var(--ink);overflow:auto;box-shadow:0 40px 90px rgba(0,0,0,.45)}
+dialog.md::backdrop{background:rgba(6,20,15,.66);backdrop-filter:blur(4px)}
+dialog.md[open]{animation:pop .28s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}}
+.md-grid{display:grid;grid-template-columns:1fr 1fr}
+.md-plate{position:relative;background:radial-gradient(circle at 50% 45%,#14503F,var(--forest2) 75%);min-height:440px;overflow:hidden}
+.md-plate::before{content:"";position:absolute;left:50%;top:50%;width:92%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:repeating-conic-gradient(from -.3deg,rgba(207,195,160,.5) 0 .6deg,transparent .6deg 6deg);-webkit-mask:radial-gradient(circle,transparent 70%,#000 70.4%,#000 75%,transparent 75.4%);mask:radial-gradient(circle,transparent 70%,#000 70.4%,#000 75%,transparent 75.4%)}
+.md-plate svg{position:absolute;left:50%;top:50%;height:104%;width:auto;transform:translate(-50%,-50%);filter:drop-shadow(0 22px 26px rgba(0,0,0,.5))}
+.md-plate .ref{color:#CFC3A0;z-index:1}
+.md-body{padding:34px 32px 30px;display:flex;flex-direction:column;gap:14px}
+.md-body .kind{margin:0}
+.md-body h3{font:800 clamp(28px,3.4vw,38px)/1.02 var(--f-body);font-stretch:115%;letter-spacing:-.02em}
+.md-body .desc{color:var(--muted);max-width:44ch}
+.specs{margin:6px 0 0;display:grid;gap:0}
+.specs div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.specs div:last-child{border-bottom:1px solid var(--line)}
+.specs dt{font:500 12px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.specs dd{margin:0;font:600 15px/1.4 var(--f-body);text-align:right}
+.md-price{display:flex;align-items:baseline;gap:8px;margin-top:6px;font:800 36px/1 var(--f-body);font-variant-numeric:tabular-nums}
+.md-price small{font:500 12px/1 var(--f-mono);letter-spacing:.1em;color:var(--muted)}
+.md-order{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#06210f;font:700 17px/1 var(--f-body);text-decoration:none;padding:18px 22px;border-radius:16px;transition:transform .2s,box-shadow .2s}
+.md-order:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(37,211,102,.4)}
+.md-order svg{width:26px;height:26px}
+.md-hint{font:400 12px/1.5 var(--f-mono);color:var(--muted);text-align:center}
+.md-x{position:absolute;right:14px;top:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:var(--ink);font:500 22px/1 var(--f-body);cursor:pointer;display:grid;place-items:center;transition:transform .2s}
+.md-x:hover{transform:rotate(90deg)}
+html.lock{overflow:hidden}
+@media (max-width:760px){.md-grid{grid-template-columns:1fr}.md-plate{min-height:320px}.md-body{padding:24px 20px 22px}}
+</style>
+<dialog class="md" id="dlg" aria-label="Saat haqqında ətraflı məlumat"></dialog>
+
+<script>
+(function(){
+  var WA_NUM='994514300315', PHONE='051 430 03 15';
+  var U=0;
+  var BAKU=function(){return new Date(Date.now()+4*36e5)};
+  var TODAY=BAKU().getUTCDate();
+
+  var STEEL={c1:'#F4F6F7',c2:'#B9C0C6',c3:'#6F7880'};
+  var GOLD={c1:'#F7E6B0',c2:'#C99B3F',c3:'#7B5716'};
+  var ROSE={c1:'#F8DED2',c2:'#D29C86',c3:'#8B5A48'};
+  var BLACK={c1:'#707880',c2:'#2A2F34',c3:'#0D0F11'};
+
+  function pal(base,o){var r={};for(var k in base)r[k]=base[k];for(var j in o)r[j]=o[j];return r}
+
+  var M=[
+    {id:'classic',ref:'AW-01',name:'Adonis Classic 40',kind:'Klassik · Avtomatik',price:389,tags:['kişi','klassik'],style:'dress',date:'r',dtext:'AUTOMATIC',
+     desc:'Sadə ciferblat, nazik əqrəblər və tikişli dəri qayış. Kostyumla da, gündəlik geyimlə də yaraşır.',
+     specs:[['Mexanizm','Avtomatik'],['Korpus','40 mm'],['Şüşə','Safir'],['Su keçirməzliyi','5 ATM'],['Qayış','Təbii dəri']],
+     p:pal(STEEL,{bz:'#D5DADE',d1:'#FBFBF7',d2:'#E4E2D8',mark:'#1B1F23',hand:'#1B1F23',acc:'#B23A2E',s1:'#5A3A22',s2:'#7B5232',st:'#D9B98A'})},
+    {id:'diver',ref:'AW-02',name:'Xəzər Diver 300',kind:'İdman · Dalğıc',price:549,tags:['kişi','idman'],style:'diver',date:'b',dtext:'DIVER 300 M',bracelet:true,
+     desc:'Fırlanan çərçivə, işıq saxlayan nöqtələr və polad bilərzik. Dəniz, hovuz və hər gün üçün.',
+     specs:[['Mexanizm','Avtomatik'],['Korpus','42 mm'],['Şüşə','Safir'],['Su keçirməzliyi','30 ATM'],['Bilərzik','Polad']],
+     p:pal(STEEL,{bz:'#0F2A4A',bt:'#EAF1F8',d1:'#2A63A3',d2:'#0C2848',mark:'#EAF1F8',lume:'#EAF1F8',hand:'#EAF1F8',acc:'#F2A33A',s1:'#9FA7AE',s2:'#E8ECEF'})},
+    {id:'chrono',ref:'AW-03',name:'Bakı Chrono',kind:'İdman · Xronoqraf',price:619,tags:['kişi','idman'],style:'chrono',
+     desc:'Üç köməkçi ciferblat və dərəcəli çərçivə. Qara korpus şəhər gecəsinə yaraşır.',
+     specs:[['Mexanizm','Kvars xronoqraf'],['Korpus','43 mm'],['Şüşə','Mineral'],['Su keçirməzliyi','10 ATM'],['Qayış','Dəri']],
+     p:pal(BLACK,{bz:'#16191C',bt:'#C9CBC6',d1:'#363C43',d2:'#101215',mark:'#F2F2EE',hand:'#F2F2EE',acc:'#E23B2E',s1:'#15171A',s2:'#2B2E32',st:'#B9BBB4'})},
+    {id:'skeleton',ref:'AW-04',name:'Qobustan Skeleton',kind:'Klassik · Skelet',price:899,tags:['kişi','klassik'],style:'skeleton',
+     desc:'Mexanizmi açıq göstərən skelet ciferblat. Qızılı korpus və tünd yaşıl qayış.',
+     specs:[['Mexanizm','Mexaniki avtomat'],['Korpus','41 mm'],['Şüşə','Safir'],['Su keçirməzliyi','5 ATM'],['Qayış','Təbii dəri']],
+     p:pal(GOLD,{bz:'#E9C97D',d1:'#18302A',d2:'#08130F',mark:'#E9C97D',gear:'#D8AE55',hand:'#F0D48A',acc:'#F2F2EE',s1:'#0F2A21',s2:'#1F4637',st:'#B98C3C'})},
+    {id:'rose',ref:'AW-05',name:'Şəfəq Rose',kind:'Qadın · Minimal',price:329,tags:['qadın','klassik'],style:'minimal',dtext:'ŞƏFƏQ',
+     desc:'Gül qızılı korpus və incə ciferblat. Zərif, yüngül, hər geyimə uyğun.',
+     specs:[['Mexanizm','Kvars'],['Korpus','32 mm'],['Şüşə','Mineral'],['Su keçirməzliyi','3 ATM'],['Qayış','Dəri']],
+     p:pal(ROSE,{bz:'#F2D4C6',d1:'#FFF6F0',d2:'#F0DACE',mark:'#7A4F3E',hand:'#7A4F3E',acc:'#7A4F3E',s1:'#E3CDC2',s2:'#F5E8E1',st:'#FFFFFF'})},
+    {id:'maiden',ref:'AW-06',name:'Qız Qalası 36',kind:'Qadın · Gündəlik',price:279,tags:['qadın','klassik'],style:'minimal',dtext:'QUARTZ',
+     desc:'Sakit, təmiz ciferblat və yalnız dörd indeks. Hər gün taxmaq üçün.',
+     specs:[['Mexanizm','Kvars'],['Korpus','36 mm'],['Şüşə','Mineral'],['Su keçirməzliyi','3 ATM'],['Qayış','Dəri']],
+     p:pal(STEEL,{bz:'#D5DADE',d1:'#F7F9FB',d2:'#DCE2E8',mark:'#1B2430',hand:'#1B2430',acc:'#2C6BB3',s1:'#1B3350',s2:'#2C4B70',st:'#9FB6D1'})},
+    {id:'field',ref:'AW-07',name:'Alov Field',kind:'İdman · Səhra',price:349,tags:['kişi','idman'],style:'field',
+     desc:'Rəqəmli ciferblat, yaşıl ton və parça qayış. Yürüş və şəhər üçün.',
+     specs:[['Mexanizm','Avtomatik'],['Korpus','40 mm'],['Şüşə','Mineral'],['Su keçirməzliyi','10 ATM'],['Qayış','Parça']],
+     p:pal(BLACK,{bz:'#2C3329',d1:'#5A6C48',d2:'#2F3B25',mark:'#F1EFE0',hand:'#F1EFE0',acc:'#E08A2E',s1:'#7B7254',s2:'#968C6A',st:'#4B4630'})},
+    {id:'gilan',ref:'AW-08',name:'Gilan Gold',kind:'Qadın · Klassik',price:749,tags:['qadın','klassik'],style:'dress',date:'r',dtext:'QUARTZ',bracelet:true,
+     desc:'Şampan ciferblat və qızılı bilərzik. Xüsusi günlər üçün.',
+     specs:[['Mexanizm','Kvars'],['Korpus','34 mm'],['Şüşə','Safir'],['Su keçirməzliyi','5 ATM'],['Bilərzik','Metal']],
+     p:pal(GOLD,{bz:'#F2DB94',d1:'#FAF0D2',d2:'#E2CB8F',mark:'#5C4210',hand:'#5C4210',acc:'#8A2B20',s1:'#C99B3F',s2:'#F4DE9F'})}
+  ];
+  var HERO={name:'Adonis Signature',style:'dress',date:'r',dtext:'AUTOMATIC',
+    p:pal(GOLD,{bz:'#E9C97D',d1:'#FBF7EA',d2:'#E2D8B6',mark:'#1B1F23',hand:'#1B1F23',acc:'#B23A2E',s1:'#3A2616',s2:'#5B3A20',st:'#D9B98A'})};
+
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+  /* Watch illustration, 200x260, dial centre at (100,130) */
+  function watch(m,o){
+    o=o||{};
+    var id='w'+(++U), p=m.p, st=m.style, t=o.t||{h:10,m:8,s:36}, C=100, Y=130;
+    var ha=((t.h%12)+t.m/60)*30, ma=(t.m+t.s/60)*6, sa=t.s*6;
+    function pt(r,a){var q=a*Math.PI/180;return[(C+r*Math.sin(q)).toFixed(2),(Y-r*Math.cos(q)).toFixed(2)]}
+    var g='';
+    g+='<svg viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+esc(m.name)+'" '+(o.cls?'class="'+o.cls+'"':'')+'>';
+    g+='<defs>'
+      +'<linearGradient id="'+id+'c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+p.c1+'"/><stop offset=".5" stop-color="'+p.c2+'"/><stop offset="1" stop-color="'+p.c3+'"/></linearGradient>'
+      +'<radialGradient id="'+id+'d" cx=".38" cy=".3" r=".95"><stop offset="0" stop-color="'+p.d1+'"/><stop offset="1" stop-color="'+p.d2+'"/></radialGradient>'
+      +'<linearGradient id="'+id+'s" x1="0" x2="1"><stop offset="0" stop-color="'+p.s1+'"/><stop offset=".5" stop-color="'+p.s2+'"/><stop offset="1" stop-color="'+p.s1+'"/></linearGradient>'
+      +'</defs>';
+    /* strap */
+    g+='<path d="M70 -4L130 -4L124 82L76 82Z" fill="url(#'+id+'s)"/><path d="M76 178L124 178L130 264L70 264Z" fill="url(#'+id+'s)"/>';
+    var i,k,y;
+    if(m.bracelet){
+      for(y=6;y<82;y+=9){k=y/86;g+='<line x1="'+(71+k*6)+'" x2="'+(129-k*6)+'" y1="'+y+'" y2="'+y+'" stroke="#000" stroke-opacity=".28" stroke-width=".8"/>'}
+      for(y=186;y<264;y+=9){k=(y-178)/86;g+='<line x1="'+(77-k*6)+'" x2="'+(123+k*6)+'" y1="'+y+'" y2="'+y+'" stroke="#000" stroke-opacity=".28" stroke-width=".8"/>'}
+    }else{
+      g+='<g fill="none" stroke="'+p.st+'" stroke-width=".8" stroke-dasharray="2.2 2"><path d="M74.3 0L80 80M125.7 0L120 80M80 180L74.3 262M120 180L125.7 262"/></g>';
+      for(y=200;y<256;y+=12){g+='<circle cx="100" cy="'+y+'" r="1.9" fill="#000" fill-opacity=".45"/>'}
+    }
+    /* lugs, crown, pushers */
+    g+='<g fill="url(#'+id+'c)" stroke="'+p.c3+'" stroke-width=".4"><rect x="67" y="64" width="15" height="22" rx="5"/><rect x="118" y="64" width="15" height="22" rx="5"/><rect x="67" y="174" width="15" height="22" rx="5"/><rect x="118" y="174" width="15" height="22" rx="5"/>';
+    g+='<rect x="156" y="122" width="9" height="16" rx="2.5"/>';
+    if(st==='chrono'){g+='<rect x="154" y="102" width="7" height="10" rx="2"/><rect x="154" y="148" width="7" height="10" rx="2"/>'}
+    g+='</g>';
+    /* case, bezel, dial */
+    g+='<circle cx="100" cy="130" r="58" fill="url(#'+id+'c)" stroke="'+p.c3+'" stroke-width=".5"/>';
+    g+='<circle cx="100" cy="130" r="53.5" fill="'+p.bz+'" stroke="#000" stroke-opacity=".2" stroke-width=".5"/>';
+    if(st==='diver'||st==='chrono'){
+      for(i=0;i<60;i++){var mj=i%5===0,a=pt(mj?47.5:49.5,i*6),b=pt(52,i*6);g+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+p.bt+'" stroke-width="'+(mj?1.3:.5)+'"/>'}
+      if(st==='diver'){g+='<polygon points="100,47.6 96.6,52.6 103.4,52.6" fill="'+p.lume+'"/>'}
+    }
+    g+='<circle cx="100" cy="130" r="45.5" fill="url(#'+id+'d)" stroke="#000" stroke-opacity=".25" stroke-width=".6"/>';
+    /* skeleton movement */
+    if(st==='skeleton'){
+      var gear=function(x,yy,r,w,n){var cf=2*Math.PI*r,d=cf/n;return'<circle cx="'+x+'" cy="'+yy+'" r="'+r+'" fill="none" stroke="'+p.gear+'" stroke-width="'+w+'" stroke-dasharray="'+(d*.52).toFixed(2)+' '+(d*.48).toFixed(2)+'"/><circle cx="'+x+'" cy="'+yy+'" r="'+(r-w/2-.6)+'" fill="none" stroke="'+p.gear+'" stroke-width=".7"/>'};
+      g+=gear(78,114,13,4,22)+gear(122,142,15,4.4,26)+gear(100,150,8,3,14);
+      g+='<g stroke="'+p.gear+'" stroke-width=".9" stroke-linecap="round" fill="none"><path d="M78 101v26M65 114h26M122 127v30M107 142h30M100 142v16M92 150h16"/><path d="M60 128Q100 90 140 120" stroke-opacity=".6"/></g><circle cx="78" cy="114" r="2" fill="'+p.gear+'"/><circle cx="122" cy="142" r="2.2" fill="'+p.gear+'"/>';
+    }
+    /* minute track */
+    if(st!=='skeleton'){for(i=0;i<60;i++){if(i%5===0)continue;var a2=pt(44.2,i*6),b2=pt(42.6,i*6);g+='<line x1="'+a2[0]+'" y1="'+a2[1]+'" x2="'+b2[0]+'" y2="'+b2[1]+'" stroke="'+p.mark+'" stroke-opacity=".55" stroke-width=".45"/>'}}
+    /* hour markers */
+    if(st==='dress'||st==='chrono'||st==='skeleton'){
+      for(i=0;i<12;i++){var big=i%3===0,a3=pt(43,i*30),b3=pt(st==='chrono'?36:34,i*30);g+='<line x1="'+a3[0]+'" y1="'+a3[1]+'" x2="'+b3[0]+'" y2="'+b3[1]+'" stroke="'+(st==='skeleton'?p.gear:p.mark)+'" stroke-width="'+(big?2.6:1.6)+'"/>'}
+    }
+    if(st==='diver'){
+      for(i=0;i<12;i++){var q=pt(36,i*30);if(i===0){g+='<polygon points="100,86.6 95.6,95 104.4,95" fill="'+p.lume+'"/>'}else if(i===6){g+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="3.3" fill="'+p.lume+'"/>'}else{g+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="'+(i%3===0?3.3:2.3)+'" fill="'+p.lume+'"/>'}}
+    }
+    if(st==='minimal'){
+      for(i=0;i<12;i++){var mm=i%3===0,a4=pt(42,i*30),b4=pt(mm?33:38,i*30);g+='<line x1="'+a4[0]+'" y1="'+a4[1]+'" x2="'+b4[0]+'" y2="'+b4[1]+'" stroke="'+p.mark+'" stroke-width="'+(mm?1.6:.9)+'" stroke-linecap="round"/>'}
+    }
+    if(st==='field'){
+      for(i=1;i<=12;i++){var q2=pt(33,i*30);g+='<text x="'+q2[0]+'" y="'+q2[1]+'" text-anchor="middle" dominant-baseline="central" font-family="Archivo,sans-serif" font-weight="700" font-size="8" fill="'+p.mark+'">'+i+'</text>'}
+    }
+    /* chrono subdials */
+    if(st==='chrono'){
+      [[82,130,200],[118,130,330],[100,152,120]].forEach(function(s){
+        g+='<circle cx="'+s[0]+'" cy="'+s[1]+'" r="9.5" fill="#000" fill-opacity=".25" stroke="'+p.mark+'" stroke-opacity=".7" stroke-width=".5"/>';
+        for(var j=0;j<12;j++){var qa=j*30*Math.PI/180;g+='<line x1="'+(s[0]+7.3*Math.sin(qa)).toFixed(2)+'" y1="'+(s[1]-7.3*Math.cos(qa)).toFixed(2)+'" x2="'+(s[0]+9*Math.sin(qa)).toFixed(2)+'" y2="'+(s[1]-9*Math.cos(qa)).toFixed(2)+'" stroke="'+p.mark+'" stroke-width=".5"/>'}
+        var ea=s[2]*Math.PI/180;g+='<line x1="'+s[0]+'" y1="'+s[1]+'" x2="'+(s[0]+7*Math.sin(ea)).toFixed(2)+'" y2="'+(s[1]-7*Math.cos(ea)).toFixed(2)+'" stroke="'+p.acc+'" stroke-width=".8"/>';
+      });
+    }
+    /* texts */
+    if(st!=='skeleton'&&st!=='chrono'){g+='<text x="100" y="110" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="4.8" letter-spacing="1.4" fill="'+p.mark+'">ADONIS</text>'}
+    if(st==='chrono'){g+='<text x="100" y="108" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="800" font-size="4.6" letter-spacing="1.3" fill="'+p.mark+'">ADONIS</text>'}
+    if(m.dtext&&m.date!=='b'&&st!=='field'&&st!=='chrono'){g+='<text x="100" y="153" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="3.1" letter-spacing=".8" fill="'+p.mark+'" fill-opacity=".75">'+esc(m.dtext)+'</text>'}
+    if(m.dtext&&m.date==='b'){g+='<text x="100" y="146" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-size="3.1" letter-spacing=".8" fill="'+p.mark+'" fill-opacity=".75">'+esc(m.dtext)+'</text>'}
+    /* date window */
+    if(m.date==='r'){g+='<rect x="124.5" y="125.5" width="13" height="9" fill="#FBFBF7" stroke="'+p.mark+'" stroke-width=".5"/><text class="dt" x="131" y="132.4" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="500" font-size="5.4" fill="#111">'+(o.today||TODAY)+'</text>'}
+    if(m.date==='b'){g+='<rect x="93" y="154" width="14" height="9" fill="#FBFBF7" stroke="'+p.mark+'" stroke-width=".5"/><text class="dt" x="100" y="160.9" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="500" font-size="5.4" fill="#111">'+(o.today||TODAY)+'</text>'}
+    /* hands */
+    g+='<g class="hh" transform="rotate('+ha.toFixed(2)+' 100 130)"><path d="M98.3 134L99 106L100 100.5L101 106L101.7 134Z" fill="'+p.hand+'" stroke="#000" stroke-opacity=".3" stroke-width=".3"/></g>';
+    g+='<g class="mh" transform="rotate('+ma.toFixed(2)+' 100 130)"><path d="M98.9 135L99.4 92L100 88L100.6 92L101.1 135Z" fill="'+p.hand+'" stroke="#000" stroke-opacity=".3" stroke-width=".3"/></g>';
+    g+='<g class="sh" transform="rotate('+sa.toFixed(2)+' 100 130)"><line x1="100" y1="142" x2="100" y2="86.5" stroke="'+p.acc+'" stroke-width=".8"/><circle cx="100" cy="140" r="1.9" fill="'+p.acc+'"/></g>';
+    g+='<circle cx="100" cy="130" r="2.6" fill="'+p.hand+'" stroke="'+p.acc+'" stroke-width=".8"/>';
+    /* glass */
+    g+='<path d="M62 104Q100 72 138 100Q100 88 62 104Z" fill="#fff" fill-opacity=".13"/>';
+    g+='</svg>';
+    return g;
+  }
+
+  function waUrl(m){
+    var txt=m?('Salam! Adonis Watch saytından sifariş vermək istəyirəm.\nModel: '+m.name+'\nQiymət: '+m.price+' AZN\nKod: '+m.ref):'Salam! Adonis Watch saytından yazıram. Saatlar haqqında məlumat almaq istəyirəm.';
+    return 'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(txt);
+  }
+  var ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>';
+
+  document.querySelectorAll('[data-wa-general]').forEach(function(a){a.href=waUrl(null)});
+
+  /* grid */
+  var grid=document.getElementById('grid'), cnt=document.getElementById('count'), cur='hamısı';
+  function render(){
+    var list=M.filter(function(m){return cur==='hamısı'||m.tags.indexOf(cur)>-1});
+    cnt.textContent=(list.length<10?'0':'')+list.length+' model';
+    if(!list.length){grid.innerHTML='<p class="empty">Bu kateqoriyada model yoxdur.</p>';return}
+    grid.innerHTML=list.map(function(m){
+      return '<article class="card">'
+        +'<button class="card-open" type="button" data-id="'+m.id+'" aria-label="'+esc(m.name)+' haqqında ətraflı">'
+        +'<span class="plate">'+watch(m)+'<span class="ref">'+m.ref+'</span><span class="tag">'+m.tags[0]+'</span></span>'
+        +'<span class="info"><span class="name">'+esc(m.name)+'</span><span class="kind">'+esc(m.kind)+'</span>'
+        +'<span class="price">'+m.price+' <small>AZN</small></span><span class="more">Ətraflı bax →</span></span>'
+        +'</button>'
+        +'<a class="wa-mini" href="'+waUrl(m)+'" target="_blank" rel="noopener" aria-label="'+esc(m.name)+' üçün WhatsApp ilə sifariş et" title="WhatsApp ilə sifariş et">'+ICON+'<span>WhatsApp ilə sifariş et</span></a>'
+        +'</article>';
+    }).join('');
+  }
+  render();
+
+  document.getElementById('chips').addEventListener('click',function(e){
+    var b=e.target.closest('.chip');if(!b)return;
+    cur=b.getAttribute('data-f');
+    this.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===b?'true':'false')});
+    render();
+  });
+
+  /* details dialog */
+  var dlg=document.getElementById('dlg'), root=document.documentElement;
+  function openDetails(id){
+    var m=M.filter(function(x){return x.id===id})[0];if(!m)return;
+    dlg.innerHTML='<div class="md-grid">'
+      +'<div class="md-plate"><span class="ref" style="position:absolute;left:18px;top:18px;font:500 11px/1 var(--f-mono);letter-spacing:.12em">'+m.ref+'</span>'+watch(m,{t:{h:10,m:9,s:30}})+'</div>'
+      +'<div class="md-body">'
+      +'<span class="kind">'+esc(m.kind)+'</span>'
+      +'<h3>'+esc(m.name)+'</h3>'
+      +'<p class="desc">'+esc(m.desc)+'</p>'
+      +'<dl class="specs">'+m.specs.map(function(s){return '<div><dt>'+s[0]+'</dt><dd>'+s[1]+'</dd></div>'}).join('')+'</dl>'
+      +'<div class="md-price">'+m.price+' <small>AZN</small></div>'
+      +'<a class="md-order" href="'+waUrl(m)+'" target="_blank" rel="noopener">'+ICON+'WhatsApp ilə sifariş et</a>'
+      +'<p class="md-hint">Mesaj hazır açılır. Nömrə: '+PHONE+'</p>'
+      +'</div></div>'
+      +'<button class="md-x" type="button" aria-label="Bağla" data-close>×</button>';
+    root.classList.add('lock');
+    if(dlg.showModal){dlg.showModal()}else{dlg.setAttribute('open','')}
+  }
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('.card-open');if(b)openDetails(b.getAttribute('data-id'));
+  });
+  dlg.addEventListener('click',function(e){
+    if(e.target===dlg||e.target.closest('[data-close]')){dlg.close?dlg.close():dlg.removeAttribute('open')}
+  });
+  dlg.addEventListener('close',function(){root.classList.remove('lock')});
+
+  /* smooth in-page links */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');if(!a||a.getAttribute('href')==='#')return;
+    var el=document.querySelector(a.getAttribute('href'));if(!el)return;
+    e.preventDefault();el.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+
+  /* live hero watch, Baku time (UTC+4) */
+  var stage=document.getElementById('heroWatch');
+  stage.innerHTML=watch(HERO,{t:{h:10,m:8,s:36}});
+  var hh=stage.querySelector('.hh'), mh=stage.querySelector('.mh'), sh=stage.querySelector('.sh'), clk=document.getElementById('clk');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function p2(n){return(n<10?'0':'')+n}
+  function tick(){
+    var d=BAKU(), h=d.getUTCHours(), m=d.getUTCMinutes(), s=d.getUTCSeconds(), ms=reduce?0:d.getUTCMilliseconds();
+    var sec=s+ms/1000;
+    hh.setAttribute('transform','rotate('+(((h%12)+m/60)*30).toFixed(2)+' 100 130)');
+    mh.setAttribute('transform','rotate('+((m+sec/60)*6).toFixed(2)+' 100 130)');
+    sh.setAttribute('transform','rotate('+(sec*6).toFixed(2)+' 100 130)');
+    clk.textContent=p2(h)+':'+p2(m)+':'+p2(s);
+    if(reduce){setTimeout(tick,1000)}else{requestAnimationFrame(tick)}
+  }
+  tick();
+})();
+</script>
+</body>
+</html>

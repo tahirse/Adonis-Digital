@@ -34,7 +34,35 @@
     { id: 6, title: 'Usta Xidməti', category: 'service', categoryLabel: 'Xidmət',
       description: 'Texniki təmir və texniki problemlərə sürətli xidmət website demo.',
       price: 450, image: 'assets/img/masterteam.jpeg', demo: 'masterteam.html', badge: 'YENİ',
-      features: ['Xidmətlərin siyahısı', 'WhatsApp sifariş forması', 'Mobil uyğun dizayn', '7/24 əlaqə düymələri'] }
+      features: ['Xidmətlərin siyahısı', 'WhatsApp sifariş forması', 'Mobil uyğun dizayn', '7/24 əlaqə düymələri'] },
+    { id: 7, title: 'Geyim', category: 'business', categoryLabel: 'Geyim mağazası',
+      description: 'Qadın və kişi geyimləri, çantalar və aksesuarlar üçün onlayn mağaza demosu.',
+      price: 280,
+      image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=80',
+      imageAlt: 'Qadın geyim kolleksiyası', imageFit: 'cover',
+      demo: 'paltar.html', badge: 'ONLAYN MAĞAZA',
+      features: ['30 qadın və 30 kişi məhsulu', 'Axtarış və kateqoriya filtrləri', 'Ölçü seçimi və məhsul detalları', 'WhatsApp sifarişi'] },
+    { id: 8, title: 'Ətir', category: 'business', categoryLabel: 'Ətir mağazası',
+      description: 'Kişi, qadın və uniseks ətirlər üçün filtrlənən məhsul kataloqu və WhatsApp sifarişi.',
+      price: 450,
+      image: 'https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=1000&q=80',
+      imageAlt: 'Ətir şüşəsi və ətir kolleksiyası', imageFit: 'cover',
+      demo: 'parfumery.html', badge: 'ONLAYN MAĞAZA',
+      features: ['Kişi, qadın və uniseks kolleksiyaları', 'Kateqoriya filtrləri', 'Məhsul detalları və həcm məlumatı', 'Məhsula uyğun WhatsApp sifarişi'] },
+    { id: 9, title: 'Saat', category: 'business', categoryLabel: 'Saat mağazası',
+      description: 'Kişi və qadın saatları üçün kateqoriyalı vitrin, məhsul detalları və WhatsApp sifarişi.',
+      price: 379,
+      image: 'https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=1000&q=80',
+      imageAlt: 'Qol saatı kolleksiyası', imageFit: 'cover',
+      demo: 'watch.html', badge: 'ONLAYN MAĞAZA',
+      features: ['Kişi, qadın, klassik və idman modelləri', 'Kateqoriya filtrləri', 'Saat modeli və xüsusiyyət detalları', 'Hazır mətnli WhatsApp sifarişi'] },
+    { id: 10, title: 'Ətir', category: 'business', categoryLabel: 'Ətir mağazası',
+      description: 'ADONIS SCENT ətriyyat mağazası: məhsul kataloqu, səbət və WhatsApp-la sifariş.',
+      price: 490,
+      image: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=80',
+      imageAlt: 'Ətir məhsulu və kolleksiyası', imageFit: 'cover',
+      demo: 'etir.html', badge: 'SƏBƏT VƏ WHATSAPP',
+      features: ['Ətir kataloqu və məhsul detalları', 'Səbətə əlavə etmə və miqdar seçimi', 'Sifarişin WhatsApp-a ötürülməsi', 'Mobil uyğun mağaza dizaynı'] }
   ];
 
   const faq = [
@@ -89,8 +117,8 @@
   function render() {
     const list = visible();
     grid.innerHTML = list.map(t => `
-      <article class="tpl" data-id="${t.id}">
-        <div class="tpl-img"><img src="${esc(t.image)}" alt="${esc(t.title)} website şablonunun önizləməsi" loading="lazy" width="800" height="500"><span class="badge">${esc(t.badge)}</span></div>
+      <article class="tpl${t.imageFit === 'cover' ? ' tpl-cover' : ''}" data-id="${t.id}">
+        <div class="tpl-img"><img src="${esc(t.image)}" alt="${esc(t.imageAlt || t.title + ' website şablonunun önizləməsi')}" loading="lazy" width="800" height="500"><span class="badge">${esc(t.badge)}</span></div>
         <div class="tpl-body">
           <h3><button class="link-title" data-detail="${t.id}" style="all:inherit;cursor:pointer;text-align:left">${esc(t.title)}</button></h3>
           <p>${esc(t.description)}</p>
@@ -165,7 +193,7 @@
 
   function openDetail(id, trigger) {
     const t = templates.find(x => x.id === id); if (!t) return;
-    const img = $('#dImg'); img.src = t.image; img.alt = t.title + ' şablonunun böyük önizləməsi';
+    const img = $('#dImg'); img.src = t.image; img.alt = t.imageAlt || t.title + ' şablonunun böyük önizləməsi';
     img.onerror = () => imgFallback(img);
     $('#dCat').textContent = t.categoryLabel;
     $('#dTitle').textContent = t.title;
