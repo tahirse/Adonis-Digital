@@ -11,6 +11,12 @@
 
   /* ===== TEMPLATES — yeni şablon əlavə etmək üçün bura obyekt əlavə edin ===== */
   const templates = [
+    { id: 11, title: 'Hospital', category: 'health', categoryLabel: 'Sağlamlıq',
+      description: 'Xəstəxana xidmətləri, şöbələr və onlayn qəbul üçün müasir website.',
+      price: 750, image: 'hospital/img/DSC_9527.webp',
+      imageAlt: 'Həkim pasiyenti tibbi avadanlıqla müayinə edir', imageFit: 'cover',
+      demo: 'hospital/index.html', badge: 'SAĞLAMLIQ',
+      features: ['Xidmətlər və şöbələr üçün təqdimat', 'Təqvimlə tarix seçimi', 'Real vaxtlı qəbul saatlarının seçimi', 'WhatsApp inteqrasiyası'] },
     { id: 1, title: 'Tarix Müəllimi', category: 'teacher', categoryLabel: 'Müəllim',
       description: 'Müəllimlər və şəxsi təhsil brendləri üçün premium website.',
       price: 350, image: 'assets/img/tarixmuellimi.jpeg', demo: 'tarixmuellimi.html', badge: 'YENİ',

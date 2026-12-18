@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fa">
+  <meta name="description" content="Adonis Hospital-da qəbul üçün WhatsApp vasitəsilə qeydiyyatdan keçin.">
+  <title>Qəbul | Adonis Hospital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Əsas məzmuna keç</a>
+  <header class="site-header"><div class="header-inner wrap">
+    <a class="brand" href="./index.html" aria-label="Adonis Hospital — ana səhifə"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M21 5v32M5 21h32M9.7 9.7l22.6 22.6m0-22.6L9.7 32.3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="21" cy="21" r="5.2" fill="currentColor"/></svg></span><span class="brand-type"><strong>Adonis</strong><small>HOSPITAL</small></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Naviqasiyanı aç</span><span></span><span></span></button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Əsas naviqasiya"><a href="./index.html">Ana səhifə</a><a href="./departments.html">Şöbələrimiz</a><a href="./technology.html">Müasir texnologiyalar</a><a href="./checkup.html">Check-up paketləri</a><a href="./appointment.html" aria-current="page">Qəbula yazıl</a><a class="button button-dark nav-cta" href="https://wa.me/994514300315" data-wa="Salam, Adonis Hospital-da qəbul üçün qeydiyyatdan keçmək istəyirəm. Zəhmət olmasa, məlumat verin." target="_blank" rel="noopener noreferrer">WhatsApp qeydiyyat <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-intro"><div class="wrap page-intro-inner"><span class="eyebrow">Adonis Hospital · Qəbul üçün müraciət</span><h1>İlk addımı<br><em>birlikdə ataq.</em></h1><p>Müraciət məlumatlarınızı qeyd edin. Mesaj WhatsApp-da hazır şəkildə açılacaq və qeydiyyat komandamıza göndərilə biləcək.</p><div class="page-breadcrumb"><a href="./index.html">Ana səhifə</a><span>/</span><span>Qəbul</span></div></div></section>
+    <section class="appointment-section" aria-labelledby="appointment-title"><div class="wrap appointment-layout">
+      <div class="appointment-intro"><span class="eyebrow eyebrow-light">Qəbul üçün müraciət</span><h2 id="appointment-title">Sizə uyğun<br><em>vaxtı tapaq.</em></h2><p>Məlumatlarınızı qeyd edin, müraciətiniz WhatsApp-da hazır mesaj kimi açılsın. Qeydiyyat komandamız sizə uyğun vaxt barədə cavab versin.</p><div class="contact-note"><span class="contact-symbol" aria-hidden="true">↗</span><span><small>Qeydiyyat və məlumat</small><strong>WhatsApp · 051 430 03 15</strong></span></div><a class="text-link text-link-light appointment-departments-link" href="./departments.html">Şöbələrlə tanış olun <span aria-hidden="true">↗</span></a></div>
+      <div class="appointment-form-card"><form id="appointment-form"><div class="form-grid">
+        <label class="form-field field-full">Pasiyentin adı, soyadı<input type="text" name="patientName" autocomplete="name" placeholder="Adınızı və soyadınızı yazın" required></label>
+        <label class="form-field">Şöbə seçimi<select name="department" required><option value="">Şöbə seçin</option><option>Kardiologiya şöbəsi</option><option>Poliklinika və Terapiya</option><option>Təcili yardım</option><option>Ümumi cərrahiyyə və Anesteziologiya</option><option>Doğum şöbəsi</option><option>Pediatriya və Neonatologiya</option><option>Gündüz stasionarı və Reabilitasiya</option><option>Diaqnostika, Radiologiya və Ginekologiya</option><option>Digər</option></select></label>
+        <div class="form-field date-picker-field">
+          <label for="preferred-date">Uyğun tarix</label>
+          <div class="date-picker-control">
+            <input id="preferred-date" type="text" name="preferredDate" placeholder="Tarixi seçin" readonly required aria-required="true" aria-describedby="preferred-date-hint" aria-haspopup="dialog" aria-expanded="false" aria-controls="appointment-calendar">
+            <button class="calendar-toggle" type="button" aria-label="Təqvimi aç"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4" width="15" height="13" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M6 2.5v3M14 2.5v3M2.5 8h15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+          </div>
+          <span class="field-hint" id="preferred-date-hint">Tarixi təqvimdən seçmək vacibdir</span>
+          <div class="az-calendar" id="appointment-calendar" role="dialog" aria-label="Tarix seçimi" hidden>
+            <div class="calendar-month-nav">
+              <button type="button" data-calendar-prev aria-label="Əvvəlki ay">‹</button>
+              <strong id="calendar-month-year"></strong>
+              <button type="button" data-calendar-next aria-label="Növbəti ay">›</button>
+            </div>
+            <div class="calendar-weekdays" aria-hidden="true"><span>B.e.</span><span>Ç.a.</span><span>Ç.</span><span>C.a.</span><span>C.</span><span>Ş.</span><span>B.</span></div>
+            <div class="calendar-days" id="calendar-days"></div>
+          </div>
+        </div>
+        <div class="form-field field-full time-slot-field">
+          <div class="time-slot-title"><span>Qəbul saatı</span><strong id="selected-time" aria-live="polite">Saat seçin</strong></div>
+          <span class="field-hint" id="time-slot-hint">09:00-dan 17:00-dək</span>
+          <div class="time-slot-options" id="time-slots" role="radiogroup" aria-label="Mövcud qəbul saatları" aria-required="true" aria-describedby="time-slot-hint"></div>
+          <p class="time-slot-status" id="time-slot-status" role="status" aria-live="polite">Əvvəlcə təqvimdən tarix seçin.</p>
+        </div>
+        <label class="form-field field-full">Qısa qeyd <span class="field-optional">(istəyə görə)</span><textarea name="note" rows="3" placeholder="Müraciətiniz barədə qısa məlumat"></textarea></label>
+      </div>
+      <div class="form-actions"><button class="button button-dark" type="submit">WhatsApp-da davam et <span aria-hidden="true">↗</span></button></div><p class="privacy-note">Məlumatlarınız yalnız müraciətinizə cavab vermək üçün istifadə olunur.</p></form></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-main"><div class="footer-brand-block"><a class="brand brand-footer" href="./index.html" aria-label="Adonis Hospital — ana səhifə"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M21 5v32M5 21h32M9.7 9.7l22.6 22.6m0-22.6L9.7 32.3" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="21" cy="21" r="5.2" fill="currentColor"/></svg></span><span class="brand-type"><strong>Adonis</strong><small>HOSPITAL</small></span></a><p>Sağlamlığınıza diqqətlə yanaşırıq.</p></div><div class="footer-column"><span class="footer-label">Ünvan</span><p>Bakı / Masazır<br><span>Yerləşmə barədə məlumatı dəqiqləşdirin</span></p></div><div class="footer-column"><span class="footer-label">Qeydiyyat</span><a href="https://wa.me/994514300315" data-wa="Salam, Adonis Hospital ilə əlaqə saxlamaq istəyirəm." target="_blank" rel="noopener noreferrer">WhatsApp · 051 430 03 15 ↗</a></div><div class="footer-column"><span class="footer-label">Veb-sayt</span><a href="https://adonishospital.az" target="_blank" rel="noopener noreferrer">adonishospital.az ↗</a></div></div><div class="wrap footer-bottom"><span>© <span data-current-year></span> Adonis Hospital. Bütün hüquqlar qorunur.</span><a href="./index.html">Ana səhifəyə qayıt ↑</a></div></footer>
+</body>
+</html>
